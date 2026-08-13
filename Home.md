@@ -6,20 +6,9 @@
 - Laura Barrero - 202311190
 - Nombre - Código
 - Nombre - Código
+- Nombre - Código
+- Nombre - Código
 
-## Micro Sprint 2
+## Micro Sprints
 
-This wiki contains the results of the Micro Sprint 2 activity, including:
-
-- User interviews
-- Insights
-- Journey Maps
-- Conclusions
-
-## Navigation
-
-- [[Selected Problems]]
-- [[Interviews]]
-- [[Insights]]
-- [[Journey Maps]]
-- [[Conclusions]]
+- (Micro Sprint 2)[Micro Sprint 2]
