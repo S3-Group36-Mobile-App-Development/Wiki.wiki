@@ -11,4 +11,4 @@
 
 ## Micro Sprints
 
-- (Micro Sprint 2)[Micro Sprint 2]
+- [[Micro Sprint 2]]
