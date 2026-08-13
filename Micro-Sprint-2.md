@@ -1,4 +1,4 @@
-This wiki contains the results of the Micro Sprint 2 activity, including:
+This page contains the results of the Micro Sprint 2 activity, including:
 
 - User interviews
 - Insights
