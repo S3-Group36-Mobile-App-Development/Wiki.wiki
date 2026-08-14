@@ -176,7 +176,7 @@
 
 ---
 
-# 4. What–How–Why Situations
+# 4. What–How–Why-Who Situations
 
 ## Interview 1 – Marlon Londoño
 
