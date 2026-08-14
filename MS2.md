@@ -184,7 +184,20 @@
 ## Interview 1 – Marlon Londoño
 
 
-### Situation 1
+### Situation 1 - Difficulty Finding Saved Content
+
+**What?**  
+The user saves content from different social media platforms because she finds it useful and wants to look at it later.
+
+**How?**  
+She saves content mainly from TikTok, Instagram, and other platforms, but when she wants to find something specific, she often cannot remember where she saved it.
+
+**Why?**  
+She probably saves content whenever she finds something interesting without having a centralized place to organize it, which makes it difficult to retrieve later.
+
+**Who?**  
+A young woman who frequently uses social media and saves content that she considers useful or interesting for future use.
+
 
 
 
