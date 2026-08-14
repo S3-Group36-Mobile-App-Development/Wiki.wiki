@@ -4,7 +4,7 @@
 
 - Marlon Londoño - 202317352
 - Laura Barrero - 202311190
-- Nombre - Código
+- Estefanía Quijano - 202311445
 - Nombre - Código
 - Nombre - Código
 - Nombre - Código
