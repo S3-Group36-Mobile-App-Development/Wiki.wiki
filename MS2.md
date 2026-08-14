@@ -12,8 +12,6 @@
 
 # 2. Interview Structures
 
-Each team member conducted at least one interview. The following sections contain the questions used and the purpose of each question.
-
 ## Interview 1 – Marlon Londoño
 
 ## Interview Structure – Content Centralization
