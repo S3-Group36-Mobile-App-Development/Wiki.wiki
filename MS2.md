@@ -1,57 +1,13 @@
 # MS2 – Design Thinking Process Practice
 
-## Team Members
+# 1. Selected Problems. 
 
-| Name | Student ID | Interview |
-|---|---|---|
-| [Name] | [ID] | Interview 1 |
-| [Name] | [ID] | Interview 2 |
-| [Name] | [ID] | Interview 3 |
-| [Name] | [ID] | Interview 4 |
-| [Name] | [ID] | Interview 5 |
-
----
-
-# 1. Selected Problems
-
-## Problem 1 – [Problem Name]
-
-**Description:**  
-[Write the problem description here.]
-
-**Why did we select it?**  
-[Explain why the team found this problem interesting.]
-
----
-
-## Problem 2 – [Problem Name]
-
-**Description:**  
-[Write the problem description here.]
-
-**Why did we select it?**  
-[Explain why the team found this problem interesting.]
-
----
-
-## Problem 3 – [Problem Name]
-
-**Description:**  
-[Write the problem description here.]
-
-**Why did we select it?**  
-[Explain why the team found this problem interesting.]
-
----
-
-## Problem 4 – [Problem Name]
-
-**Description:**  
-[Write the problem description here.]
-
-**Why did we select it?**  
-[Explain why the team found this problem interesting.]
-
+|Problems | Assigned |
+|---------|----------|
+|Wellness made fun| ------|
+|[[Second hand cloting]] | Estefanía Quijano|
+|Recycling points in the city | Laura Barrero|
+|Content centralization|Marlon Londoño|
 ---
 
 # 2. Interview Structures
