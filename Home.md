@@ -5,7 +5,7 @@
 - Marlon Londoño - 202317352
 - Laura Barrero - 202311190
 - Estefanía Quijano - 202311445
-- Nombre - Código
+- Leonardo Rueda - 202123599
 - Nombre - Código
 - Nombre - Código
 
