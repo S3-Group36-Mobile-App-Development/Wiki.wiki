@@ -14,26 +14,26 @@
 
 Each team member conducted at least one interview. The following sections contain the questions used and the purpose of each question.
 
-## Interview 1 – [Interviewer Name]
+## Interview 1 – Marlon Londoño
 
-**Problem:** [Problem Name]
+## Interview Structure – Content Centralization
 
 | # | Interview Question | Purpose |
 |---|---|---|
-| 1 | [Question] | [Purpose] |
-| 2 | [Question] | [Purpose] |
-| 3 | [Question] | [Purpose] |
-| 4 | [Question] | [Purpose] |
-| 5 | [Question] | [Purpose] |
-| 6 | [Question] | [Purpose] |
-| 7 | [Question] | [Purpose] |
-| 8 | [Question] | [Purpose] |
+| 1 | **What type of content do you usually save from social media or the Internet to look at later?** | We want to understand what kind of content people find useful enough to save and why they feel the need to keep it. |
+| 2 | **Where do you currently save this content?** | We want to know how people currently manage their saved content and whether they use different places or platforms to store it. |
+| 3 | **Tell me about the last time you tried to find something you had previously saved. What happened?** | We want to hear about a real experience instead of a hypothetical situation and see if finding saved content is actually difficult. |
+| 4 | **What is the most difficult part about organizing or finding the content you save?** | We want to understand what specifically makes managing saved content frustrating or inconvenient for the user. |
+| 5 | **Have you ever saved something because you thought you would use it later, but when you needed it, you couldn't find it? Tell me what happened.** | We want to find out if people actually lose track of content they considered important and understand what happens when they cannot find it. |
+| 6 | **What do you usually do when you cannot find something that you remember saving?** | We want to understand how people deal with the problem today and what alternatives they use when they cannot find something. |
+| 7 | **If you could change one thing about the way you currently save and find content, what would you change?** | We want to hear directly from the user what they think could make the experience easier or better. |
+| 8 | **Is there anything about saving, organizing, or finding content that you find frustrating or complicated that we haven't talked about?** | We want to give the interviewee a chance to mention problems we may not have thought about ourselves. |
 
 ---
 
 ## Interview 2 – [Interviewer Name]
 
-**Problem:** [Problem Name]
+## Interview Structure – [Problem Name]
 
 | # | Interview Question | Purpose |
 |---|---|---|
@@ -50,7 +50,7 @@ Each team member conducted at least one interview. The following sections contai
 
 ## Interview 3 – [Interviewer Name]
 
-**Problem:** [Problem Name]
+## Interview Structure – [Problem Name]
 
 | # | Interview Question | Purpose |
 |---|---|---|
@@ -67,7 +67,7 @@ Each team member conducted at least one interview. The following sections contai
 
 ## Interview 4 – [Interviewer Name]
 
-**Problem:** [Problem Name]
+## Interview Structure – [Problem Name]
 
 | # | Interview Question | Purpose |
 |---|---|---|
@@ -80,20 +80,42 @@ Each team member conducted at least one interview. The following sections contai
 | 7 | [Question] | [Purpose] |
 | 8 | [Question] | [Purpose] |
 
-> Add additional interview sections according to the number of team members.
+## Interview 5 – [Interviewer Name]
 
----
+## Interview Structure – [Problem Name]
+
+| # | Interview Question | Purpose |
+|---|---|---|
+| 1 | [Question] | [Purpose] |
+| 2 | [Question] | [Purpose] |
+| 3 | [Question] | [Purpose] |
+| 4 | [Question] | [Purpose] |
+| 5 | [Question] | [Purpose] |
+| 6 | [Question] | [Purpose] |
+| 7 | [Question] | [Purpose] |
+| 8 | [Question] | [Purpose] |
+
+## Interview 6 – [Interviewer Name]
+
+## Interview Structure – [Problem Name]
+
+| # | Interview Question | Purpose |
+|---|---|---|
+| 1 | [Question] | [Purpose] |
+| 2 | [Question] | [Purpose] |
+| 3 | [Question] | [Purpose] |
+| 4 | [Question] | [Purpose] |
+| 5 | [Question] | [Purpose] |
+| 6 | [Question] | [Purpose] |
+| 7 | [Question] | [Purpose] |
+| 8 | [Question] | [Purpose] |
 
 # 3. Interview Summary and Evidence
 
 ## 3.1 Podcast-Style Summary
 
-The team conducted a podcast-style summary containing the most relevant excerpts from the interviews.
 
-**Podcast Summary:**  
-[Insert link to the podcast-style audio]
 
-**Duration:** [XX minutes]
 
 ---
 
@@ -135,71 +157,47 @@ The team conducted a podcast-style summary containing the most relevant excerpts
 
 **Transcript:** [Insert link if applicable]
 
+**Interviewee:** [General description of the interviewee]. 
+
+### Interview 5 – [Interviewer Name]
+
+**Complete Audio:** [Insert link]
+
+**Transcript:** [Insert link if applicable]
+
+**Interviewee:** [General description of the interviewee]. 
+
+
+### Interview 6 – [Interviewer Name]
+
+**Complete Audio:** [Insert link]
+
+**Transcript:** [Insert link if applicable]
+
 **Interviewee:** [General description of the interviewee]
 
 ---
 
 # 4. What–How–Why Situations
 
-For each interview, four complete situations were identified based on the information collected during the interview.
+## Interview 1 – Marlon Londoño
 
-## Interview 1 – [Interviewer Name]
 
 ### Situation 1
 
-**What?**  
-[What is the person doing?]
 
-**How?**  
-[How is the person behaving or performing the action?]
-
-**Why?**  
-[Why might the person be doing this? What could be their motivation?]
-
-**Insight:**  
-[What did we learn from this situation?]
 
 ### Situation 2
 
-**What?**  
-[What is the person doing?]
 
-**How?**  
-[How is the person behaving or performing the action?]
-
-**Why?**  
-[Why might the person be doing this?]
-
-**Insight:**  
-[What did we learn?]
 
 ### Situation 3
 
-**What?**  
-[What is the person doing?]
 
-**How?**  
-[How is the person behaving or performing the action?]
-
-**Why?**  
-[Why might the person be doing this?]
-
-**Insight:**  
-[What did we learn?]
 
 ### Situation 4
 
-**What?**  
-[What is the person doing?]
 
-**How?**  
-[How is the person behaving or performing the action?]
-
-**Why?**  
-[Why might the person be doing this?]
-
-**Insight:**  
-[What did we learn?]
 
 ---
 
@@ -207,43 +205,17 @@ For each interview, four complete situations were identified based on the inform
 
 ### Situation 1
 
-**What?** [Description]
 
-**How?** [Description]
-
-**Why?** [Description]
-
-**Insight:** [Insight]
 
 ### Situation 2
 
-**What?** [Description]
 
-**How?** [Description]
-
-**Why?** [Description]
-
-**Insight:** [Insight]
 
 ### Situation 3
 
-**What?** [Description]
-
-**How?** [Description]
-
-**Why?** [Description]
-
-**Insight:** [Insight]
 
 ### Situation 4
 
-**What?** [Description]
-
-**How?** [Description]
-
-**Why?** [Description]
-
-**Insight:** [Insight]
 
 ---
 
@@ -251,43 +223,18 @@ For each interview, four complete situations were identified based on the inform
 
 ### Situation 1
 
-**What?** [Description]
 
-**How?** [Description]
-
-**Why?** [Description]
-
-**Insight:** [Insight]
 
 ### Situation 2
 
-**What?** [Description]
 
-**How?** [Description]
-
-**Why?** [Description]
-
-**Insight:** [Insight]
 
 ### Situation 3
 
-**What?** [Description]
 
-**How?** [Description]
-
-**Why?** [Description]
-
-**Insight:** [Insight]
 
 ### Situation 4
 
-**What?** [Description]
-
-**How?** [Description]
-
-**Why?** [Description]
-
-**Insight:** [Insight]
 
 ---
 
@@ -295,183 +242,58 @@ For each interview, four complete situations were identified based on the inform
 
 ### Situation 1
 
-**What?** [Description]
-
-**How?** [Description]
-
-**Why?** [Description]
-
-**Insight:** [Insight]
 
 ### Situation 2
 
-**What?** [Description]
 
-**How?** [Description]
-
-**Why?** [Description]
-
-**Insight:** [Insight]
 
 ### Situation 3
 
-**What?** [Description]
-
-**How?** [Description]
-
-**Why?** [Description]
-
-**Insight:** [Insight]
 
 ### Situation 4
 
-**What?** [Description]
 
-**How?** [Description]
+## Interview 5 – [Interviewer Name]
 
-**Why?** [Description]
+### Situation 1
 
-**Insight:** [Insight]
 
-> Add additional interview sections according to the number of team members.
+### Situation 2
 
----
+
+
+### Situation 3
+
+
+### Situation 4
+
+
+## Interview 6 – [Interviewer Name]
+
+### Situation 1
+
+
+### Situation 2
+
+
+
+### Situation 3
+
+
+### Situation 4
+
+
 
 # 5. Journey Maps
 
-The journey maps were created using information collected from the interviews and represent the experiences of potential users.
 
-## Journey Map 1 – [Name]
-
-**Problem:** [Problem Name]
-
-**User:** [User profile]
-
-**Goal:** [What the user wants to accomplish]
-
-[Insert Journey Map image here]
-
-### Journey Description
-
-| Stage | Actions | Context | Emotions | Pain Points |
-|---|---|---|---|---|
-| 1. [Stage] | [Actions] | [Context] | [Emotions] | [Pain Point] |
-| 2. [Stage] | [Actions] | [Context] | [Emotions] | [Pain Point] |
-| 3. [Stage] | [Actions] | [Context] | [Emotions] | [Pain Point] |
-| 4. [Stage] | [Actions] | [Context] | [Emotions] | [Pain Point] |
-
-**Main Insight:**  
-[What did we learn from this journey?]
-
----
-
-## Journey Map 2 – [Name]
-
-**Problem:** [Problem Name]
-
-**User:** [User profile]
-
-**Goal:** [What the user wants to accomplish]
-
-[Insert Journey Map image here]
-
-### Journey Description
-
-| Stage | Actions | Context | Emotions | Pain Points |
-|---|---|---|---|---|
-| 1. [Stage] | [Actions] | [Context] | [Emotions] | [Pain Point] |
-| 2. [Stage] | [Actions] | [Context] | [Emotions] | [Pain Point] |
-| 3. [Stage] | [Actions] | [Context] | [Emotions] | [Pain Point] |
-| 4. [Stage] | [Actions] | [Context] | [Emotions] | [Pain Point] |
-
-**Main Insight:**  
-[What did we learn from this journey?]
 
 ---
 
 # 6. Brainstorming Process
 
-## Brainstorming Method
-
-**Participants:**  
-[List all team members]
-
-**Process:**  
-[Describe how the team conducted the brainstorming activity.]
-
-**How did the interviews and Journey Maps influence the brainstorming?**  
-[Explain how the situations, insights, and Journey Maps helped generate ideas.]
-
-## Solutions Generated
-
-### Solution 1 – [Solution Name]
-
-**Description:**  
-[Describe the solution.]
-
-**Origin:**  
-[Explain which interview, situation, insight, or Journey Map led to this solution.]
-
----
-
-### Solution 2 – [Solution Name]
-
-**Description:**  
-[Describe the solution.]
-
-**Origin:**  
-[Explain where this idea came from.]
-
----
-
-### Solution 3 – [Solution Name]
-
-**Description:**  
-[Describe the solution.]
-
-**Origin:**  
-[Explain where this idea came from.]
-
----
-
-### Solution 4 – [Solution Name]
-
-**Description:**  
-[Describe the solution.]
-
-**Origin:**  
-[Explain where this idea came from.]
 
 ---
 
 # 7. First Solution – Low-Fidelity Prototype
 
-## Selected Solution
-
-**Solution Name:** [Name]
-
-### Description
-
-[Explain the proposed solution and what it does.]
-
-### How did we arrive at this solution?
-
-[Explain how the interviews, What–How–Why situations, Journey Maps, and brainstorming led to this solution.]
-
-### Low-Fidelity Prototype
-
-[Insert prototype images, sketches, diagrams, or screenshots here.]
-
-### Prototype Video
-
-[Insert link to the prototype presentation video]
-
-## Team Contributions
-
-| Team Member | Contribution |
-|---|---|
-| [Name] | [Contribution] |
-| [Name] | [Contribution] |
-| [Name] | [Contribution] |
-| [Name] | [Contribution] |
-| [Name] | [Contribution] |
