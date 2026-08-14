@@ -157,6 +157,8 @@
 
 **Interviewee:** [General description of the interviewee]. 
 
+---
+
 ### Interview 5 – [Interviewer Name]
 
 **Complete Audio:** [Insert link]
@@ -165,6 +167,7 @@
 
 **Interviewee:** [General description of the interviewee]. 
 
+---
 
 ### Interview 6 – [Interviewer Name]
 
