@@ -1,4 +1,4 @@
-## Interview Structure – Content Centralization
+## Interview Structure – Content Centralization.   
 
 | # | Interview Question | Purpose |
 |---|---|---|
@@ -9,4 +9,15 @@
 | 5 | **Have you ever saved something because you thought you would use it later, but when you needed it, you couldn't find it? Tell me what happened.** | We want to find out if people actually lose track of content they considered important and understand what happens when they cannot find it. |
 | 6 | **What do you usually do when you cannot find something that you remember saving?** | We want to understand how people deal with the problem today and what alternatives they use when they cannot find something. |
 | 7 | **If you could change one thing about the way you currently save and find content, what would you change?** | We want to hear directly from the user what they think could make the experience easier or better. |
-| 8 | **Is there anything about saving, organizing, or finding content that you find frustrating or complicated that we haven't talked about?** | We want to give the interviewee a chance to mention problems we may not have thought about ourselves. |
+| 8 | **Is there anything about saving, organizing, or finding content that you find frustrating or complicated that we haven't talked about?** | We want to give the interviewee a chance to mention problems we may not have thought about ourselves. |.   
+
+
+## Interview Structure – Second hand cloting.  
+
+## Interview Structure – Recycling points in the city.  
+
+## Interview Structure – Wellness made fun - 1.  
+
+## Interview Structure – Wellness made fun - 2.  
+
+## Interview Structure – Wellness made fun -3.     
