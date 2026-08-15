@@ -330,21 +330,68 @@ A busy young woman who values practical, effective, and clear communication meth
 
 ---
 
-## Interview 3 – [Interviewer Name]
+## Interview 3 – Laura Barrero
 
-### Situation 1
+### Situation 1 – Unpredictable TransMilenio Waiting Times
+**What?**
+the user uses TransMilenio to travel to and from the university, but the buses do not always arrive at predictable intervals.
+
+**How?**
+Sometimes the bus arrives every two minutes, while other times she waits around ten minutes. This unpredictability has caused her to lose time and arrive late to university.
+
+**Why?**
+The irregular frequency of the buses makes it difficult for the user to estimate how long her trip will take and plan when she needs to leave.
+
+**Who?**
+Catalina, a Universidad de los Andes Design student who regularly uses TransMilenio to commute to and from university.
+
+---
+
+### Situation 2 – Choosing Transportation Based on Time and Comfort
+**What?**
+The user chooses between TransMilenio and shared rides depending on the time of day and how she feels.
+
+**How?**
+For early classes, she prefers shared rides because crowded TransMilenio stations and buses stress her. In the afternoon, especially during rush hour, she prefers TransMilenio because traffic is usually worse.
+
+**Why?**
+She prioritizes comfort and practicality over transportation cost, and she adapts her transportation choice depending on traffic, crowding, and her level of tiredness.
+
+**Who?**
+A university student who has access to several transportation options and prioritizes comfort and convenience when commuting.
+
+---
+
+### Situation 3 – Dependence on Other People When Carpooling
+**What?**
+The user frequently uses shared rides with friends or other students through Wheels.
+
+**How?**
+She finds rides by contacting close friends who live nearby or posting in university Wheels groups. Although she usually finds transportation quickly, she depends on other people's schedules.
+
+**Why?**
+Shared rides are useful, affordable, and convenient for her, but another person's delay or cancellation can directly affect her own transportation plans.
+
+**Who?**
+A Design student who lives in an area where many other students travel and therefore participates in several university Wheels groups.
 
 
-
-### Situation 2
-
+---
 
 
-### Situation 3
+### Situation 4 – Difficulty Finding Reliable Route Information
 
+**What?**
+The user sometimes has difficulty determining which TransMilenio route or bus she should take.
 
+**How?**
+When she gets lost, she asks people at TransMilenio stations for directions or uses Moovit. However, she has received incorrect directions, and she has found that some routes in Moovit were not updated because of construction. On some occasions, she gave up and took an Uber or called her parents for help.
 
-### Situation 4
+**Why?**
+Outdated or incorrect transportation information makes it difficult for her to navigate the system confidently and can lead to wasted time and additional transportation costs.
+
+**Who?**
+A university student who uses TransMilenio regularly but sometimes needs external help to determine the correct route.
 
 
 ---
