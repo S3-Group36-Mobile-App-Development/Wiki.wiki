@@ -258,7 +258,7 @@ A person who saves content for future use but has difficulty finding it when she
 ### Scenario 1 - Reuse and Redistribution of Clothing at the Locally
 
 **What?**
-The user carefully sorts her old clothes: she donates items in good condition to charities, gives damaged items a second life at home, or offers them directly to neighbors and family members.
+The user carefully sorts her old clothes, she donates items in good condition to charities, gives damaged items a second life at home, or offers them directly to neighbors and family members.
 
 **How?**
 She actively avoids throwing clothes away by using neighborhood group chats and repurposing items at home, demonstrating a very resourceful and environmentally conscious approach.
