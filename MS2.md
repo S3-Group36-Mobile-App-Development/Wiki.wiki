@@ -566,7 +566,7 @@ A university student who looks for accessible and private support when her usual
 # 5. Journey Maps
 
 ![journeymap1](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%202/JourneyMap.png)
-
+![journeymap2](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/691d95d12c7f6e654daf7d0837ca0cbd2d8352a4/Micro%20Sprints/Micro%20Sprint%202/Journey%20Map%20-%202.png)
 ---
 
 # 6. Brainstorming Process
