@@ -447,19 +447,58 @@ Because observing progress can make improvement feel more tangible and reinforce
 A person who applies or wants to apply wellness practices in his routine and needs a way to recognize and visualize their progress.
 
 
-## Interview 5 – [Interviewer Name]
+## Interview 5 – Germán Jiménez
 
-### Situation 1
+### Situation 1 - Wellness information being missunderstand
+
+**What?**  
+The student says available informations sometimes is missundestand.
+
+**How?**  
+By not having someone to give the information people can missuse and missundestand what they are learning.
+
+**Why?**  
+Because the information is not given by a professional and sometimes its not filter.
+
+**Who?**  
+The people that consumes this kind of information without guidance
+
+### Situation 2 - The gap between the information and the action
+**What?**  
+The student highlights that having the information doesnt means people are going to act acording to it
+
+**How?**  
+People have access to information but does not apply it to their context
+
+**Why?**  
+Because people dont see how the information applies for them and their context
+
+**Who?**  
+People with poor self-efficiency
 
 
-### Situation 2
+### Situation 3 - Having access to lots of information can be overwealming
+**What?**  
+The student considers that the overload of information can difficult acting acording to it.
 
+**How?**  
+By giving people information without the means to adapt it to personal interest.
 
+**Why?**  
+Because it can be difficult to have a starting point from which people can start their wellness journy.
 
-### Situation 3
+**Who?**  
+People how can gave a lot of different actions in order to improve their wellness.
 
+### Situation 4 - Personal interest and context can get no use in all the information
+**What?**  
+The student considers it is important to adapt all the information to peoples needs and contexts  
 
-### Situation 4
+**How?**  
+By having some filter at the moment of acting acording to wellness information.
+
+**Why?**  
+Because people goals must be aligned with  their own life and goals .
 
 
 ## Interview 6 – Alejandro Celis
