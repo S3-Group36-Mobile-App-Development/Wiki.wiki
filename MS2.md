@@ -63,20 +63,22 @@
 
 ---
 
-## Interview 4 – [Interviewer Name]
+## Interview 4 – Leonardo Rueda
 
-## Interview Structure – [Problem Name]
+## Interview Structure – Wellness made fun
 
 | # | Interview Question | Purpose |
 |---|---|---|
-| 1 | [Question] | [Purpose] |
-| 2 | [Question] | [Purpose] |
-| 3 | [Question] | [Purpose] |
-| 4 | [Question] | [Purpose] |
-| 5 | [Question] | [Purpose] |
-| 6 | [Question] | [Purpose] |
-| 7 | [Question] | [Purpose] |
-| 8 | [Question] | [Purpose] |
+| 1 | What is a typical day like for you when you have a lot going on at university? | [Purpose] |
+| 2 | When does that stress usually become noticeable to you?| [Purpose] |
+| 3 | Once you start feeling overwhelmed, what do you usually do to manage it? | [Purpose] |
+| 4 | Have you ever tried specific stress-relief practices, such as meditation, breathing exercises, or journaling? | [Purpose] |
+| 5 | What makes it difficult for you to maintain practices like these on a regular basis? | [Purpose] |
+| 6 | What makes you want to return to something that helps you feel better? | [Purpose] |
+| 7 | Do you think it’s difficult for students to seek professional help when they feel like they need it? | [Purpose] |
+| 8 | What do you think about encouraging someone who is struggling to reach out for professional support? | [Purpose] |
+| 9 | What could make a stress-management practice feel counterproductive or make you stop doing it? | [Purpose] |
+| 10 | If you could change one thing about the way students currently manage their mental well-being, what would it be? | [Purpose] |
 
 ## Interview 5 – [Interviewer Name]
 
