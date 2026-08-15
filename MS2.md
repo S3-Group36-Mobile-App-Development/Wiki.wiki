@@ -200,17 +200,51 @@ A young woman who frequently uses social media and saves content that she consid
 
 
 
+## Situation 2 – Having Content Distributed Across Platforms
 
-### Situation 2
+**What?**  
+She has content related to her interests saved across different platforms, such as TikTok, Instagram, and Pinterest.
 
+**How?**  
+She uses the immediate saving features provided by each platform whenever she finds content that interests her.
 
+**Why?**  
+Because the most accessible and immediate way for her to save content is by using the native saving functionality provided by each platform.
 
-### Situation 3
+**Who?**  
+A person who regularly uses different social media platforms to consume content.
 
+---
 
+## Situation 3 – Wanting to Organize Content by Categories
 
-### Situation 4
+**What?**  
+She wants to organize the content she saves into different categories.
 
+**How?**  
+She wants to have each saved piece of content organized by category instead of having it distributed without any specific order.
+
+**Why?**  
+Because she believes that organizing her content this way would help her find content related to a specific interest more easily.
+
+**Who?**  
+A person who regularly saves content and wants to have more organization and control over the content she saves.
+
+---
+
+## Situation 4 – Saving Something With the Intention of Using It Later
+
+**What?**  
+She wants to save content that interests her so that she can consult or use it in the future.
+
+**How?**  
+She saves content that she may want to see or use in the future, but when she wants to find it again, she does not remember which specific platform she saved it on.
+
+**Why?**  
+Because she believes that saving content natively within each application will allow her to find it later, but the process becomes tedious when she cannot remember where she saved it.
+
+**Who?**  
+A person who saves content for future use but has difficulty finding it when she needs it.
 
 
 ---
