@@ -627,4 +627,5 @@ In order to hace the brainstorm we decided to make a canvas board where each par
 ---
 
 # 7. First Solution – Low-Fidelity Prototype
+[Exposition protoype](https://youtu.be/UgCqpYBJRwc?si=JeYy9GBVOysrxMaA)
 
