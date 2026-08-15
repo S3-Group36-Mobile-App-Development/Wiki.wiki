@@ -160,7 +160,7 @@
 
 **Interviewee:** The interviewee was Catalina Garzón, a eighth-semester Desing student at Universidad de los Andes. 
 
-**Transcript:** [Insert link if applicable]
+**Transcript:** [Transcript of the interview](Micro Sprints/Micro Sprint 2/Transcript Interview Laura Barrero.txt)
 
 ---
 
