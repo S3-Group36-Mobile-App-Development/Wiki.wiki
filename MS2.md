@@ -133,7 +133,7 @@
 
 **Complete Audio:** [Listen Audio](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/6cc33a39a471a52a1b53ab36a0f5e858a3a9a118/Micro%20Sprints/Micro%20Sprint%202/Interview%20-%20Estefan%C3%ADa%20Quijano.mp4)
 
-**Transcript:** [Insert link if applicable]
+**Transcript:** [Transcript of the interview](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/125aa39cd161914e37dbb13d2f7cc2bc6381da9b/Micro%20Sprints/Micro%20Sprint%202/Transcript%20of%20the%20interview%20-%20Estefan%C3%ADa%20Quijano.txt)
 
 **Interviewee:** [General description of the interviewee]
 
