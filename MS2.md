@@ -143,8 +143,6 @@
 
 **Summary:** [Summary interview](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/6b3ca60b560615694ae0f4818cfe36d9b185eef0/Micro%20Sprints/Micro%20Sprint%202/Summary%20Interview%20-%20Estefan%C3%ADa%20Quijano.mp4)
 
-
-
 ---
 
 ### Interview 3 – Laura Barrero
@@ -255,20 +253,69 @@ A person who saves content for future use but has difficulty finding it when she
 
 ---
 
-## Interview 2 – [Interviewer Name]
+## Interview 2 – Estefanía Quijano
 
-### Situation 1
+### Scenario 1 - Reuse and Redistribution of Clothing at the Locally
 
+**What?**
+The user carefully sorts her old clothes: she donates items in good condition to charities, gives damaged items a second life at home, or offers them directly to neighbors and family members.
 
+**How?**
+She actively avoids throwing clothes away by using neighborhood group chats and repurposing items at home, demonstrating a very resourceful and environmentally conscious approach.
 
-### Situation 2
+**Why?**
+She is deeply concerned about the environmental impact of textile waste, specifically, how landfilled clothing degrades ground quality and pollutes rivers, and she wants to prevent both ecological and visual damage to local water sources.
 
+**Who?**
+A proactive, environmentally conscious college student who takes personal responsibility for her textile waste and seeks alternative solutions before discarding anything.
 
+---
 
-### Situation 3
+### Situation 2 - Dealing with Restrictive Donation Policies
 
+**What?**
+She tries to donate clothes in good condition but finds that organizations reject the items because they don’t fit their specific target audience.
 
-### Situation 4
+**How?**
+She feels frustrated and uncomfortable because the rejection of her clothes forces her to start her search all over again.
+
+**Why?**
+She believes that charities that operate donation centers should be more inclusive and accept a variety of clothing styles, sizes, and genders to help different types of families, especially given current social needs.
+
+**Who?**
+A generous and willing contributor who feels discouraged by the logistical barriers and lack of inclusivity at some donation centers.
+
+---
+
+### Situation 3 - Checking Out Charities Through Social Media
+
+**What?**
+She searches online for nearby charities and thoroughly reviews their reviews on social media platforms like Instagram, Facebook, and TikTok before deciding to donate.
+
+**How?**
+She carefully reads other people’s donation experiences to verify that the charity is legitimate, that the donation process is straightforward, and that the clothing is actually used for social causes.
+
+**Why?**
+She wants to feel secure and be certain that her donation truly makes an impact and reaches the right people, so she relies heavily on community feedback and social proof to build trust.
+
+**Who?**
+A cautious, digitally native user who trusts online transparency and other people’s experiences before committing to a social organization.
+
+---
+
+### Situation 4 - Searching for Direct Communication Channels
+
+**What?**
+She tries to contact charities to learn about their donation requirements and scheduling, but clearly prefers those that offer customer service via WhatsApp rather than just phone calls or web forms.
+
+**How?**
+She looks for a direct, asynchronous communication channel where she can leave a message, ask specific questions about donation rules, and receive clear instructions once staff are available to respond.
+
+**Why?**
+She finds website forms too complicated and phone calls too restrictive, due to conflicting schedules or because she doesn’t know the hours of operation, so text messaging is the most effective way for her to coordinate her donation.
+
+**Who?**
+A busy young woman who values practical, effective, and clear communication methods for organizing her daily tasks and volunteer activities.
 
 
 ---
