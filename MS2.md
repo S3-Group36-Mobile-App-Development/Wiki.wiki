@@ -525,7 +525,7 @@ A university student who looks for accessible and private support when her usual
 
 # 5. Journey Maps
 
-
+![journeymap1](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%202/JourneyMap.png)
 
 ---
 
