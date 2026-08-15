@@ -4,7 +4,7 @@
 
 |Problems | Assigned |
 |---------|----------|
-|Wellness made fun| Leonardo Rueda, German Jimenez, |
+|Wellness made fun| Leonardo Rueda, German Jimenez, Alejandro Celis|
 |Second hand cloting | Estefanía Quijano|
 |Carpooling | Laura Barrero|
 |Content centralization| Marlon Londoño|
@@ -97,20 +97,29 @@
 | 5 | [Question] | [Purpose] |
 | 6 | [Question] | [Purpose] |
 
-## Interview 6 – [Interviewer Name]
+## Interview 6 – Alejandro Celis
 
-## Interview Structure – [Problem Name]
+## Interview Structure – Wellness made fun
 
 | # | Interview Question | Purpose |
 |---|---|---|
-| 1 | [Question] | [Purpose] |
-| 2 | [Question] | [Purpose] |
-| 3 | [Question] | [Purpose] |
-| 4 | [Question] | [Purpose] |
-| 5 | [Question] | [Purpose] |
-| 6 | [Question] | [Purpose] |
-| 7 | [Question] | [Purpose] |
-| 8 | [Question] | [Purpose] |
+| 1 | Tell me a little about yourself. What do you study, and what is a typical week at university like for you? | We want to understand the interviewee's general context, routine, and academic workload. |
+| 2 | What moments of your week are usually the most demanding or difficult? | We want to identify situations in the interviewee's routine that may affect their well-being. |
+| 3 | What situations at university usually make you feel stressed, anxious, or mentally tired? | We want to understand the main situations that negatively affect the interviewee's mental well-being. |
+| 4 | How frequently do you experience these situations, and what usually causes them? | We want to understand how often these situations occur and identify possible causes or patterns. |
+| 5 | Think about the last time you felt particularly stressed or overwhelmed because of university. Can you tell me what happened? | We want to obtain a concrete and recent experience instead of relying only on general or hypothetical answers. |
+| 6 | What did you do at that moment to try to manage the situation or feel better? | We want to discover the strategies the interviewee currently uses to deal with stressful situations. |
+| 7 | Why did you decide to do that, and do you feel that it helped you? | We want to understand the motivations behind the interviewee's actions and how effective they perceive their current strategies to be. |
+| 8 | In your daily life, do you do anything specifically to take care of your mental well-being or reduce stress? | We want to identify existing self-care practices and wellness habits in the interviewee's routine. |
+| 9 | Is there any activity that you know helps you feel better but that is difficult for you to do consistently? | We want to identify useful wellness practices that the interviewee has difficulty turning into regular habits. |
+| 10 | What usually makes it difficult for you to maintain these activities or habits? | We want to identify barriers such as lack of time, motivation, changes in routine, or other factors that affect consistency. |
+| 11 | Have you ever used an application, website, video, exercise, therapy, or another resource to help you manage stress or take care of your well-being? | We want to learn about the tools and resources the interviewee currently uses or has tried. |
+| 12 | Tell me about the last time you used one of those resources. What was the experience like? | We want to understand a concrete experience with an existing wellness resource and how the interviewee perceived it. |
+| 13 | What did you like or dislike about the resources or strategies you have tried? | We want to identify positive aspects, limitations, and opportunities for improvement in existing alternatives. |
+| 14 | Have you ever felt stressed or emotionally uncomfortable without knowing what to do or who to talk to? What did you do in that situation? | We want to explore how the interviewee looks for support when their usual strategies are not enough. |
+| 15 | When you are very busy with exams, assignments, or other responsibilities, what happens to the activities you normally use to take care of yourself? | We want to understand how periods of high workload affect the interviewee's wellness and self-care habits. |
+| 16 | What characteristics make an activity enjoyable or useful enough for you to want to repeat it? | We want to understand what factors could motivate the interviewee to maintain a wellness activity over time. |
+| 17 | Is there anything about stress, mental well-being, or self-care as a university student that you consider important and that we have not discussed? | We want to give the interviewee an opportunity to mention experiences, needs, or concerns that were not covered by the previous questions. |
 
 # 3. Interview Summary and Evidence
 
