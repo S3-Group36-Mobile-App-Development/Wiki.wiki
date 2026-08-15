@@ -159,7 +159,7 @@
 
 **Transcript:** [Interview.docx](https://github.com/user-attachments/files/31091398/Interview.docx)
 
-**Interviewee:*The interviewee was Nicolás Gómez, a tenth-semester Literature student at Universidad de los Andes* . 
+**Interviewee:** The interviewee was Nicolás Gómez, a tenth-semester Literature student at Universidad de los Andes . 
 
 ---
 
