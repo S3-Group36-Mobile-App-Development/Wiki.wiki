@@ -181,11 +181,11 @@
 
 ---
 
-### Interview 6 – [Interviewer Name]
+### Interview 6 – Alejandro Celis
 
-**Complete Audio:** [Insert link]
+**Complete Audio:** [link](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%202/MS2-6%20Alejandro%20Celis%20-%20Audio.mp3)
 
-**Transcript:** [Insert link if applicable]
+**Transcript:** [link](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%202/MS2-6%20Alejandro%20Celis%20-%20Transcripcion.txt)
 
 **Interviewee:** [General description of the interviewee]
 
