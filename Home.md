@@ -6,7 +6,7 @@
 - Laura Barrero - 202311190
 - Estefanía Quijano - 202311445
 - Leonardo Rueda - 202123599
-- Nombre - Código
+- Germán Jiménez - 201817214
 - Nombre - Código
 
 ## Micro Sprints
