@@ -7,7 +7,7 @@
 - Estefanía Quijano - 202311445
 - Leonardo Rueda - 202123599
 - Germán Jiménez - 201817214
-- Nombre - Código
+- Alejandro Celis - 201816654
 
 ## Micro Sprints
 
