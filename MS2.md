@@ -135,7 +135,9 @@
 
 **Transcript:** [Transcript of the interview](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/125aa39cd161914e37dbb13d2f7cc2bc6381da9b/Micro%20Sprints/Micro%20Sprint%202/Transcript%20of%20the%20interview%20-%20Estefan%C3%ADa%20Quijano.txt)
 
-**Interviewee:** [General description of the interviewee]
+**Summary:** [Summary interview](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/3cd79dada538aed763b783e5bb91da1cc42add55/Micro%20Sprints/Micro%20Sprint%202/Summary%20Interview%20-%20Estefan%C3%ADa%20Quijano.mp3)
+
+**Interviewee:** The interview focused on the practices and barriers surrounding the donation of used clothing to mitigate the environmental impact of the textile industry. During the conversation, our colleague Laura explains how she manages her unwanted clothing, warns about the visual and environmental pollution caused by textile waste, and discusses the logistical challenges of delivering donations to charities. Finally, she suggests more streamlined communication channels (such as WhatsApp) and highlights the use of community networks as a direct alternative to prevent clothing from ending up in the trash.
 
 ---
 
