@@ -127,8 +127,9 @@
 
 ## 3.1 Podcast-Style Summary
 
+The following podcast presents a summary of the most relevant findings from the interviews conducted by the team.
 
-
+**Podcast:** [link](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%202/MS2%20Podcast.mp3)
 
 ---
 
