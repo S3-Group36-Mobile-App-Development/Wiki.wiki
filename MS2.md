@@ -200,64 +200,64 @@ The following podcast presents a summary of the most relevant findings from the 
 
 ### Situation 1 - Difficulty Finding Saved Content
 
-**What?**  
+**What?**
 The user saves content from different social media platforms because she finds it useful and wants to look at it later.
 
-**How?**  
+**How?**
 She saves content mainly from TikTok, Instagram, and other platforms, but when she wants to find something specific, she often cannot remember where she saved it.
 
-**Why?**  
+**Why?**
 She probably saves content whenever she finds something interesting without having a centralized place to organize it, which makes it difficult to retrieve later.
 
-**Who?**  
+**Who?**
 A young woman who frequently uses social media and saves content that she considers useful or interesting for future use.
 
 ---
 
 ### Situation 2 – Having Content Distributed Across Platforms
 
-**What?**  
+**What?**
 She has content related to her interests saved across different platforms, such as TikTok, Instagram, and Pinterest.
 
-**How?**  
+**How?**
 She uses the immediate saving features provided by each platform whenever she finds content that interests her.
 
-**Why?**  
+**Why?**
 Because the most accessible and immediate way for her to save content is by using the native saving functionality provided by each platform.
 
-**Who?**  
+**Who?**
 A person who regularly uses different social media platforms to consume content.
 
 ---
 
 ### Situation 3 – Wanting to Organize Content by Categories
 
-**What?**  
+**What?**
 She wants to organize the content she saves into different categories.
 
-**How?**  
+**How?**
 She wants to have each saved piece of content organized by category instead of having it distributed without any specific order.
 
-**Why?**  
+**Why?**
 Because she believes that organizing her content this way would help her find content related to a specific interest more easily.
 
-**Who?**  
+**Who?**
 A person who regularly saves content and wants to have more organization and control over the content she saves.
 
 ---
 
 ### Situation 4 – Saving Something With the Intention of Using It Later
 
-**What?**  
+**What?**
 She wants to save content that interests her so that she can consult or use it in the future.
 
-**How?**  
+**How?**
 She saves content that she may want to see or use in the future, but when she wants to find it again, she does not remember which specific platform she saved it on.
 
-**Why?**  
+**Why?**
 Because she believes that saving content natively within each application will allow her to find it later, but the process becomes tedious when she cannot remember where she saved it.
 
-**Who?**  
+**Who?**
 A person who saves content for future use but has difficulty finding it when she needs it.
 
 
@@ -334,13 +334,13 @@ A busy young woman who values practical, effective, and clear communication meth
 
 ### Situation 1 – Unpredictable TransMilenio Waiting Times
 **What?**
-the user uses TransMilenio to travel to and from the university, but the buses do not always arrive at predictable intervals.
+The student uses TransMilenio to travel to and from the university, but the buses do not always arrive at predictable intervals.
 
 **How?**
-Sometimes the bus arrives every two minutes, while other times she waits around ten minutes. This unpredictability has caused her to lose time and arrive late to university.
+Sometimes the bus arrives every two minutes, while other times she waits around ten minutes. This unpredictability has caused her to lose time and arrive late to class.
 
 **Why?**
-The irregular frequency of the buses makes it difficult for the user to estimate how long her trip will take and plan when she needs to leave.
+The irregular frequency of the buses makes it difficult for the interviewee to estimate how long her trip will take and plan when she needs to leave.
 
 **Who?**
 Catalina, a Universidad de los Andes Design student who regularly uses TransMilenio to commute to and from university.
@@ -349,7 +349,7 @@ Catalina, a Universidad de los Andes Design student who regularly uses TransMile
 
 ### Situation 2 – Choosing Transportation Based on Time and Comfort
 **What?**
-The user chooses between TransMilenio and shared rides depending on the time of day and how she feels.
+The student chooses between TransMilenio and shared rides depending on the time of day and how she feels.
 
 **How?**
 For early classes, she prefers shared rides because crowded TransMilenio stations and buses stress her. In the afternoon, especially during rush hour, she prefers TransMilenio because traffic is usually worse.
@@ -358,13 +358,13 @@ For early classes, she prefers shared rides because crowded TransMilenio station
 She prioritizes comfort and practicality over transportation cost, and she adapts her transportation choice depending on traffic, crowding, and her level of tiredness.
 
 **Who?**
-A university student who has access to several transportation options and prioritizes comfort and convenience when commuting.
+Catalina, a university student who has access to several transportation options and prioritizes comfort and convenience when commuting.
 
 ---
 
 ### Situation 3 – Dependence on Other People When Carpooling
 **What?**
-The user frequently uses shared rides with friends or other students through Wheels.
+The student frequently uses shared rides with friends or other students through Wheels.
 
 **How?**
 She finds rides by contacting close friends who live nearby or posting in university Wheels groups. Although she usually finds transportation quickly, she depends on other people's schedules.
@@ -373,7 +373,7 @@ She finds rides by contacting close friends who live nearby or posting in univer
 Shared rides are useful, affordable, and convenient for her, but another person's delay or cancellation can directly affect her own transportation plans.
 
 **Who?**
-A Design student who lives in an area where many other students travel and therefore participates in several university Wheels groups.
+Catalina, a Design student who lives in an area where many other students travel and therefore participates in several university Wheels groups.
 
 
 ---
@@ -382,16 +382,16 @@ A Design student who lives in an area where many other students travel and there
 ### Situation 4 – Difficulty Finding Reliable Route Information
 
 **What?**
-The user sometimes has difficulty determining which TransMilenio route or bus she should take.
+The student sometimes has difficulty determining which TransMilenio route or bus she should take.
 
 **How?**
-When she gets lost, she asks people at TransMilenio stations for directions or uses Moovit. However, she has received incorrect directions, and she has found that some routes in Moovit were not updated because of construction. On some occasions, she gave up and took an Uber or called her parents for help.
+When she gets lost, she asks people at TransMilenio stations for directions or uses Moovit. However, she has received incorrect directions, and she has found that some routes in Moovit have not been updated during the constructions. On some occasions, she gave up and took an Uber or called her parents for help.
 
 **Why?**
 Outdated or incorrect transportation information makes it difficult for her to navigate the system confidently and can lead to wasted time and additional transportation costs.
 
 **Who?**
-A university student who uses TransMilenio regularly but sometimes needs external help to determine the correct route.
+Catalina, a university student who uses TransMilenio regularly but sometimes needs external help to determine the correct route.
 
 
 ---
@@ -400,96 +400,96 @@ A university student who uses TransMilenio regularly but sometimes needs externa
 
 ### Situation 1 - Academic stress due to overthinking
 
-**What?**  
+**What?**
 The student experiences academic stress in the form of overthinking, high expectations, and difficulty starting a task.
 
-**How?**  
+**How?**
 The stress appears especially when dealing with tasks that require extensive reading, research, and reflection, particularly when facing a blank page and not knowing where to start.
 
-**Why?**  
+**Why?**
 Because having many possibilities and high expectations for the result can lead to uncertainty and a lack of confidence.
 
-**Who?**  
+**Who?**
 A student whose main academic activities are related to reading, writing, research, and analysis.
 
 ---
 
 ### Situation 2 - Need to take pauses to relieve stress
 
-**What?**  
+**What?**
 The student needs to take pauses and give himself space to reduce pressure when feeling overwhelmed.
 
-**How?**  
+**How?**
 By taking breaks between long studying/working sessions, getting some fresh air, watching videos, or doing activities that allow him to detach from his work for a moment.
 
-**Why?**  
+**Why?**
 Because taking some space from study/work allows the student to reduce pressure, clear his mind, and reassure himself that he can take some time to breathe and pause.
 
-**Who?**  
+**Who?**
 A student who experiences long periods of mental stress while studying/working.
 
 ---
 
 ### Situation 3 - Difficulty maintaining wellness practices
 
-**What?**  
+**What?**
 The student finds it difficult to maintain wellness practices when they start to feel like another obligation.
 
-**How?**  
+**How?**
 By maintaining some regularity while still being able to establish his own goals and go at his own pace.
 
-**Why?**  
+**Why?**
 Because a very rigid and demanding practice can increase pressure instead of helping to relieve stress.
 
-**Who?**  
+**Who?**
 A person who is trying to incorporate wellness practices into their routine without making them feel overwhelming.
 
 ---
 
 ### Situation 4 - Need for activities to be stimulating
 
-**What?**  
+**What?**
 The student considers that a wellness activity should be stimulating and pleasant in order to encourage the development of a habit.
 
-**How?**  
+**How?**
 The activities should offer a moment to detach and catch a breath while interacting with something stimulating.
 
-**Why?**  
+**Why?**
 Because if a practice feels like an obligation, it canlead to more stress instead of providing relief.
 
-**Who?**  
+**Who?**
 A person who is looking for wellness practices that can provide relief without feeling like another burden in their schedule.
 
 ---
 
 ### Situation 5 - Need for reassurance and encouragement to seek help
 
-**What?**  
+**What?**
 The student believes that people may need reassurance and encouragement to overcome the stigma surrounding mental health and feel comfortable seeking professional help.
 
-**How?**  
+**How?**
 By reassuring people that it is okay to ask for help and encouraging them to reach out when they are struggling, rather than feeling that they have to deal with everything on their own.
 
-**Why?**  
+**Why?**
 Because mental health can still be a taboo topic, and the pressure to handle problems independently can make people feel isolated and prevent them from seeking the support they need.
 
-**Who?**  
+**Who?**
 A student who may be struggling with their mental well-being.
 
 ---
 
 ### Situation 6 - Need to visualize progress
 
-**What?**  
+**What?**
 The student considers it important to be able to track and see their own progress.
 
-**How?**  
+**How?**
 By having some type of log, activity tracker, or progress visualizer, possibly complemented by journaling practices.
 
-**Why?**  
+**Why?**
 Because observing progress can make improvement feel more tangible and reinforce motivation.
 
-**Who?**  
+**Who?**
 A person who applies or wants to apply wellness practices in his routine and needs a way to recognize and visualize their progress.
 
 
@@ -497,53 +497,53 @@ A person who applies or wants to apply wellness practices in his routine and nee
 
 ### Situation 1 - Wellness information being missunderstand
 
-**What?**  
+**What?**
 The student says available informations sometimes is missundestand.
 
-**How?**  
+**How?**
 By not having someone to give the information people can missuse and missundestand what they are learning.
 
-**Why?**  
+**Why?**
 Because the information is not given by a professional and sometimes its not filter.
 
-**Who?**  
+**Who?**
 The people that consumes this kind of information without guidance
 
 ### Situation 2 - The gap between the information and the action
-**What?**  
+**What?**
 The student highlights that having the information doesnt means people are going to act acording to it
 
-**How?**  
+**How?**
 People have access to information but does not apply it to their context
 
-**Why?**  
+**Why?**
 Because people dont see how the information applies for them and their context
 
-**Who?**  
+**Who?**
 People with poor self-efficiency
 
 
 ### Situation 3 - Having access to lots of information can be overwealming
-**What?**  
+**What?**
 The student considers that the overload of information can difficult acting acording to it.
 
-**How?**  
+**How?**
 By giving people information without the means to adapt it to personal interest.
 
-**Why?**  
+**Why?**
 Because it can be difficult to have a starting point from which people can start their wellness journy.
 
-**Who?**  
+**Who?**
 People how can gave a lot of different actions in order to improve their wellness.
 
 ### Situation 4 - Personal interest and context can get no use in all the information
-**What?**  
+**What?**
 The student considers it is important to adapt all the information to peoples needs and contexts  
 
-**How?**  
+**How?**
 By having some filter at the moment of acting acording to wellness information.
 
-**Why?**  
+**Why?**
 Because people goals must be aligned with  their own life and goals .
 
 
@@ -551,64 +551,64 @@ Because people goals must be aligned with  their own life and goals .
 
 ### Situation 1 - Managing academic overload through prioritization
 
-**What?**  
+**What?**
 During a period of high academic workload, the student had several assignments to complete around the same time and became extremely stressed by the amount of work she had to manage.
 
-**How?**  
+**How?**
 She stayed longer at the university to work in the library, talked with a friend, reviewed the deadlines of her assignments, and organized her tasks according to priority.
 
-**Why?**  
+**Why?**
 Because the amount of work, combined with her long university schedule and travel time, made it difficult to complete everything at home. Organizing her assignments by priority helped her regain a sense of control and focus on the most urgent tasks first.
 
-**Who?**  
+**Who?**
 A university student with long academic days and multiple responsibilities who becomes overwhelmed when several deadlines accumulate at the same time.
 
 ---
 
 ### Situation 2 - Using meditation to manage academic stress
 
-**What?**  
+**What?**
 During a stressful period with several academic responsibilities, the student experienced anxiety, nervousness, and even physical discomfort such as a headache.
 
-**How?**  
+**How?**
 She listened to music and practiced meditation before continuing with her assignments. She had previously learned how to meditate through activities offered by her university.
 
-**Why?**  
+**Why?**
 Because meditation helped her calm her nerves, reduce anxiety, and focus more clearly on the priorities she needed to address.
 
-**Who?**  
+**Who?**
 A university student who already knows some wellness practices and uses them to regain focus during moments of academic stress.
 
 ---
 
 ### Situation 3 - Sacrificing wellness activities because of academic workload
 
-**What?**  
+**What?**
 During a period of high academic workload, the student wanted to exercise to relieve stress but decided not to go to the gym so she could focus on completing her assignments.
 
-**How?**  
+**How?**
 She prioritized academic work over physical activity, even though exercise was one of the activities she normally used to feel better and release accumulated stress.
 
-**Why?**  
+**Why?**
 Because she felt that the limited time available needed to be dedicated to completing urgent assignments. As a result, an activity that could help her manage stress became secondary precisely when her workload and stress levels were higher.
 
-**Who?**  
+**Who?**
 An active university student who values physical activity as a way to manage stress but struggles to maintain it during periods of high academic pressure.
 
 ---
 
 ### Situation 4 - Looking for private support through artificial intelligence
 
-**What?**  
+**What?**
 After a particularly stressful day in which her usual strategies were not enough, the student did not know what else to do to feel better and wanted to talk about what she was experiencing.
 
-**How?**  
+**How?**
 She used artificial intelligence tools such as ChatGPT or Gemini to describe her situation, ask for advice, receive suggestions, and sometimes organize her time and responsibilities.
 
-**Why?**  
+**Why?**
 Because she feels more comfortable discussing certain personal matters privately and worries that another person might minimize what she is feeling. She also values receiving quick and structured guidance when she does not know what else to do.
 
-**Who?**  
+**Who?**
 A university student who looks for accessible and private support when her usual coping strategies are not enough or when she does not feel comfortable discussing a situation with someone else.
 
 # 5. Journey Maps
