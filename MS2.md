@@ -573,7 +573,9 @@ A university student who looks for accessible and private support when her usual
 
 In order to hace the brainstorm we decided to make a canvas board where each participant added postits from their own account, this way every idea gets register by name of the acount, we also decided that each member should hace their own postit color so no ideas get mixed
 
-[Brainstorm Board](https://www.canva.com/design/DAHSUze-SvI/klfwI4Tg9bfwQ5S8i1cHCg/edit)
+<img width="2065" height="1419" alt="Marlon Estefania Laura Leonardo Germán Alejandro" src="https://github.com/user-attachments/assets/83e1e64d-9838-459d-86f7-fccec4bec2b5" />
+
+[Brainstorm Board](https://canva.link/vcxynwgq1zpo5yi)
 ---
 
 # 7. First Solution – Low-Fidelity Prototype
