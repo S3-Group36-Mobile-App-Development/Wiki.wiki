@@ -6,7 +6,7 @@
 |---------|----------|
 |Wellness made fun| ------|
 |Second hand cloting | Estefanía Quijano|
-|Recycling points in the city | Laura Barrero|
+|Carpooling | Laura Barrero|
 |Content centralization|Marlon Londoño|
 ---
 
@@ -46,9 +46,9 @@
 
 ---
 
-## Interview 3 – [Interviewer Name]
+## Interview 3 – Laura Barrero
 
-## Interview Structure – [Problem Name]
+## Interview Structure – Carpooling
 
 | # | Interview Question | Purpose |
 |---|---|---|
