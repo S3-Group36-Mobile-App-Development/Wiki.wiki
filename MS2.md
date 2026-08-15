@@ -93,10 +93,11 @@
 |---|---|---|
 | 1 | How easy is to get wellness information? | We want to validate if people can usualy get information about wellness |
 | 2 | How good is the wellness information people usualy finds? | We want to know the quality of the wellness information available|
-| 3 | [Question] | [Purpose] |
-| 4 | [Question] | [Purpose] |
-| 5 | [Question] | [Purpose] |
-| 6 | [Question] | [Purpose] |
+| 3 | Is the information enough to reach wellness? | We want to know the necesary elements to have complete wellness satisfaction |
+| 4 | What is the importance of putting wellness advice into action? | We want to know if action makes easier to reach wellness |
+| 5 | It’s possible to make wellness fun actions and how this can impact wellness? | We want to know if fun is the way wellness can increase in young people |
+| 6 | How does the community impact wellness activities? | We want to know how the community affects wellness activities. |
+
 
 ## Interview 6 – Alejandro Celis
 
