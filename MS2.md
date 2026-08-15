@@ -4,7 +4,7 @@
 
 |Problems | Assigned |
 |---------|----------|
-|Wellness made fun| Leonardo Rueda, |
+|Wellness made fun| Leonardo Rueda, German Jimenez, |
 |Second hand cloting | Estefanía Quijano|
 |Carpooling | Laura Barrero|
 |Content centralization| Marlon Londoño|
@@ -52,14 +52,18 @@
 
 | # | Interview Question | Purpose |
 |---|---|---|
-| 1 | [Question] | [Purpose] |
-| 2 | [Question] | [Purpose] |
-| 3 | [Question] | [Purpose] |
-| 4 | [Question] | [Purpose] |
-| 5 | [Question] | [Purpose] |
-| 6 | [Question] | [Purpose] |
-| 7 | [Question] | [Purpose] |
-| 8 | [Question] | [Purpose] |
+| 1 | How do you usually travel to and from university? | We want to understand the interviewee's current transportation habits |
+| 2 | How long do you usually take to arrive to university? | We want to understand how much time transportation takes and whether it's a relevant problem |
+| 3 | What is the biggest difficulty you experience when going to university? | We want to identify the maint transportation problem the interviewee experiments daily |
+| 4 | How do you decide which transportation option you are using each day? | We want to understand what factors influence transportation decisions |
+| 5 | How important is the cost of transportation when deciding how to get to the campus? | We want to understand how much cost influences the interviewee's opinion |
+| 6 | How important is travel time when choosing the transportation to  the campus? | We want to understand how much saving time influences the interviewee's opinion |
+| 7 | Have you ever shared a ride with another student or friend to get to university? Tell me about the experience. | We want to undesrtand the interviewee's previous experience with carpooling or ride sharing |
+| 8 | If you have shared a ride before, what did you like and dislike about it? | We want to identify the benefits and difficulties of carpooling |
+| 9 | How would you normally find someone to share a ride with? | We want to understand what methods students currently use to coordinate rides |
+| 10 | Have you ever been unsure about which bus, route, or transportation option to take? What did you do? | We want to identify problems with finding or understanding public transportation information |
+| 11 | How useful would real-time information about transportation schedules and delays be for you? When would you use it? | We want to understand whether real-time transportation information would solve a real problem |
+| 12 | If you could have one feature (tool or help in some form) that made your transportation to university easier, what would it be? | We want the interviewee to describe their ideal solution without limiting them to an especific group of features |
 
 ---
 
@@ -121,11 +125,11 @@
 
 ### Interview 1 – Marlon Londoño
 
+**Interviewee:** The interviewee was Estefania Durán, a fifth-semester Psychology student at Universidad de los Andes. 
+
 **Complete Audio:** [Insert link]
 
-**Transcript:** [Insert link if applicable]
 
-**Interviewee:** [General description of the interviewee]
 
 ---
 
@@ -141,13 +145,11 @@
 
 ---
 
-### Interview 3 – [Interviewer Name]
+### Interview 3 – Laura Barrero
 
-**Complete Audio:** [Insert link]
+**Interviewee:** The interviewee was Catalina Garzón, a eighth-semester Desing student at Universidad de los Andes. 
 
 **Transcript:** [Insert link if applicable]
-
-**Interviewee:** [General description of the interviewee]
 
 ---
 
