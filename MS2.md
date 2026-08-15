@@ -73,17 +73,17 @@
 
 | # | Interview Question | Purpose |
 |---|---|---|
-| 1 | What is a typical day like for you when you have a lot going on at university? | Understand how academic stress manifests in the student's daily life and which situations are the most stressful for him. |
-| 2 | When does that stress usually become noticeable to you? | Identify the student's specific stress triggers and how they affect his well-being. |
-| 3 | Once you start feeling overwhelmed, what do you usually do to manage it? | Discover the strategies that the student uses to manage or reduce stress. |
-| 4 | Have you ever tried specific stress-relief practices, such as meditation, breathing exercises, or journaling? | Identify which wellness practices the student has tried. |
-| 5 | What makes it difficult for you to maintain practices like these on a regular basis? | Understand the barriers that make it difficult to incorporate wellness practices into a routine. |
-| 6 | What makes you want to return to something that helps you feel better? | Identify which characteristics make a wellness practice attractive, useful, and engaging. |
-| 7 | Do you think it’s difficult for students to seek professional help when they feel like they need it? | Explore the main barriers students with mental health concerns face when seeking professional help. |
-| 8 | What do you think about encouraging someone who is struggling to reach out for professional support? | Understand the role that reassurance and encouragement can play in helping someone seek professional support. |
-| 9 | What helps you recognize that you’re actually making progress? | Understand how students recognize and evaluate their progress when managing their well-being. |
-| 10 | What could make a stress-management practice feel counterproductive or make you stop doing it? | Identify which characteristics can make a wellness practice feel ineffective, overwhelming, or burdensome. |
-| 11 | If you could change one thing about the way students currently manage their mental well-being, what would it be? | Identify the main change the student believes is needed. |
+| 1 | What is a typical day like for you when you have a lot going on at university? | We want to understand how academic stress manifests in the student's daily life and which situations are the most stressful for him. |
+| 2 | When does that stress usually become noticeable to you? | We want to identify the student's specific stress triggers and how they affect his well-being. |
+| 3 | Once you start feeling overwhelmed, what do you usually do to manage it? | We want to discover the strategies that the student uses to manage or reduce stress. |
+| 4 | Have you ever tried specific stress-relief practices, such as meditation, breathing exercises, or journaling? | We want to identify which wellness practices the student has tried. |
+| 5 | What makes it difficult for you to maintain practices like these on a regular basis? | We want to understand the barriers that make it difficult to incorporate wellness practices into a routine. |
+| 6 | What makes you want to return to something that helps you feel better? | We want to identify which characteristics make a wellness practice attractive, useful, and engaging. |
+| 7 | Do you think it’s difficult for students to seek professional help when they feel like they need it? | We want to explore the main barriers students with mental health concerns face when seeking professional help. |
+| 8 | What do you think about encouraging someone who is struggling to reach out for professional support? | We want to understand the role that reassurance and encouragement can play in helping someone seek professional support. |
+| 9 | What helps you recognize that you’re actually making progress? | We want to understand how students recognize and evaluate their progress when managing their well-being. |
+| 10 | What could make a stress-management practice feel counterproductive or make you stop doing it? | We want to identify which characteristics can make a wellness practice feel ineffective, overwhelming, or burdensome. |
+| 11 | If you could change one thing about the way students currently manage their mental well-being, what would it be? | We want to identify the main change the student believes is needed. |
 
 ## Interview 5 – German Jimenez
 
