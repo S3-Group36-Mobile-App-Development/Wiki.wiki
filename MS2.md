@@ -619,7 +619,7 @@ A university student who looks for accessible and private support when her usual
 
 # 6. Brainstorming Process
 
-In order to hace the brainstorm we decided to make a canvas board where each participant added postits from their own account, this way every idea gets register by name of the acount, we also decided that each member should hace their own postit color so no ideas get mixed
+In order to hace the brainstorm we decided to make a canvas board where each participant added postits with ideas they came up with related with the problem we focused on, from their own account this way every idea gets register by name of the acount. We also decided that each member should have their own postit color so no ideas get mixed and this way we could analize and differentiate the topics and features proposed by each member of the group.
 
 ![Brainstorm Board](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%202/Marlon%20Estefania%20Laura%20Leonardo%20Germa%CC%81n%20Alejandro%20(1).png)
 
