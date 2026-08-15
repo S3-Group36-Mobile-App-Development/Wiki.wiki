@@ -458,21 +458,69 @@ A person who applies or wants to apply wellness practices in his routine and nee
 ### Situation 4
 
 
-## Interview 6 – [Interviewer Name]
+## Interview 6 – Alejandro Celis
 
-### Situation 1
+### Situation 1 - Managing academic overload through prioritization
 
+**What?**  
+During a period of high academic workload, the student had several assignments to complete around the same time and became extremely stressed by the amount of work she had to manage.
 
-### Situation 2
+**How?**  
+She stayed longer at the university to work in the library, talked with a friend, reviewed the deadlines of her assignments, and organized her tasks according to priority.
 
+**Why?**  
+Because the amount of work, combined with her long university schedule and travel time, made it difficult to complete everything at home. Organizing her assignments by priority helped her regain a sense of control and focus on the most urgent tasks first.
 
+**Who?**  
+A university student with long academic days and multiple responsibilities who becomes overwhelmed when several deadlines accumulate at the same time.
 
-### Situation 3
+---
 
+### Situation 2 - Using meditation to manage academic stress
 
-### Situation 4
+**What?**  
+During a stressful period with several academic responsibilities, the student experienced anxiety, nervousness, and even physical discomfort such as a headache.
 
+**How?**  
+She listened to music and practiced meditation before continuing with her assignments. She had previously learned how to meditate through activities offered by her university.
 
+**Why?**  
+Because meditation helped her calm her nerves, reduce anxiety, and focus more clearly on the priorities she needed to address.
+
+**Who?**  
+A university student who already knows some wellness practices and uses them to regain focus during moments of academic stress.
+
+---
+
+### Situation 3 - Sacrificing wellness activities because of academic workload
+
+**What?**  
+During a period of high academic workload, the student wanted to exercise to relieve stress but decided not to go to the gym so she could focus on completing her assignments.
+
+**How?**  
+She prioritized academic work over physical activity, even though exercise was one of the activities she normally used to feel better and release accumulated stress.
+
+**Why?**  
+Because she felt that the limited time available needed to be dedicated to completing urgent assignments. As a result, an activity that could help her manage stress became secondary precisely when her workload and stress levels were higher.
+
+**Who?**  
+An active university student who values physical activity as a way to manage stress but struggles to maintain it during periods of high academic pressure.
+
+---
+
+### Situation 4 - Looking for private support through artificial intelligence
+
+**What?**  
+After a particularly stressful day in which her usual strategies were not enough, the student did not know what else to do to feel better and wanted to talk about what she was experiencing.
+
+**How?**  
+She used artificial intelligence tools such as ChatGPT or Gemini to describe her situation, ask for advice, receive suggestions, and sometimes organize her time and responsibilities.
+
+**Why?**  
+Because she feels more comfortable discussing certain personal matters privately and worries that another person might minimize what she is feeling. She also values receiving quick and structured guidance when she does not know what else to do.
+
+**Who?**  
+A university student who looks for accessible and private support when her usual coping strategies are not enough or when she does not feel comfortable discussing a situation with someone else.
 
 # 5. Journey Maps
 
