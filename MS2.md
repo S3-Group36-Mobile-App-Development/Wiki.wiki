@@ -190,7 +190,7 @@
 
 **Summary:** [link](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%202/MS2-6%20Alejandro%20Celis%20-%20Summary.mp3)
 
-**Interviewee:** The interviewee was Catherine Silva a university student.
+**Interviewee:** The interviewee was Catherine Silva an university student.
 
 ---
 
