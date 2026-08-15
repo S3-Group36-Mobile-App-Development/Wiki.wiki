@@ -152,15 +152,13 @@
 
 **Transcript:** [Transcript of the interview](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/125aa39cd161914e37dbb13d2f7cc2bc6381da9b/Micro%20Sprints/Micro%20Sprint%202/Transcript%20of%20the%20interview%20-%20Estefan%C3%ADa%20Quijano.txt)
 
-**Summary:** [Summary interview](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/6b3ca60b560615694ae0f4818cfe36d9b185eef0/Micro%20Sprints/Micro%20Sprint%202/Summary%20Interview%20-%20Estefan%C3%ADa%20Quijano.mp4)
-
 ---
 
 ### Interview 3 – Laura Barrero
 
 **Interviewee:** The interviewee was Catalina Garzón, a eighth-semester Desing student at Universidad de los Andes. 
 
-**Transcript:** [Transcript of the interview](Micro Sprints/Micro Sprint 2/Transcript Interview Laura Barrero.txt)
+**Transcript:** [Transcript of the interview](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%202/Transcript%20Interview%20Laura%20Barrero.txt)
 
 ---
 
