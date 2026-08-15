@@ -623,9 +623,9 @@ In order to hace the brainstorm we decided to make a canvas board where each par
 
 ![Brainstorm Board](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%202/Marlon%20Estefania%20Laura%20Leonardo%20Germa%CC%81n%20Alejandro%20(1).png)
 
-### [Brainstorm Board](https://canva.link/vcxynwgq1zpo5yi)
+[Brainstorm Board](https://canva.link/vcxynwgq1zpo5yi)
 ---
 
 # 7. First Solution – Low-Fidelity Prototype
-[Exposition protoype](https://youtu.be/UgCqpYBJRwc?si=JeYy9GBVOysrxMaA)
+## [Exposition protoype](https://youtu.be/UgCqpYBJRwc?si=JeYy9GBVOysrxMaA)
 
