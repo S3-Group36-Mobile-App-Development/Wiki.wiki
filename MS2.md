@@ -339,19 +339,101 @@ A busy young woman who values practical, effective, and clear communication meth
 
 ---
 
-## Interview 4 – [Interviewer Name]
+## Interview 4 – Leonardo Rueda
 
-### Situation 1
+### Situation 1 - Academic stress due to overthinking
 
+**What?**  
+The student experiences academic stress in the form of overthinking, high expectations, and difficulty starting a task.
 
-### Situation 2
+**How?**  
+The stress appears especially when dealing with tasks that require extensive reading, research, and reflection, particularly when facing a blank page and not knowing where to start.
 
+**Why?**  
+Because having many possibilities and high expectations for the result can lead to uncertainty and a lack of confidence.
 
+**Who?**  
+A student whose main academic activities are related to reading, writing, research, and analysis.
 
-### Situation 3
+---
 
+### Situation 2 - Need to take pauses to relieve stress
 
-### Situation 4
+**What?**  
+The student needs to take pauses and give himself space to reduce pressure when feeling overwhelmed.
+
+**How?**  
+By taking breaks between long studying/working sessions, getting some fresh air, watching videos, or doing activities that allow him to detach from his work for a moment.
+
+**Why?**  
+Because taking some space from study/work allows the student to reduce pressure, clear his mind, and reassure himself that he can take some time to breathe and pause.
+
+**Who?**  
+A student who experiences long periods of mental stress while studying/working.
+
+---
+
+### Situation 3 - Difficulty maintaining wellness practices
+
+**What?**  
+The student finds it difficult to maintain wellness practices when they start to feel like another obligation.
+
+**How?**  
+By maintaining some regularity while still being able to establish his own goals and go at his own pace.
+
+**Why?**  
+Because a very rigid and demanding practice can increase pressure instead of helping to relieve stress.
+
+**Who?**  
+A person who is trying to incorporate wellness practices into their routine without making them feel overwhelming.
+
+---
+
+### Situation 4 - Need for activities to be stimulating
+
+**What?**  
+The student considers that a wellness activity should be stimulating and pleasant in order to encourage the development of a habit.
+
+**How?**  
+The activities should offer a moment to detach and catch a breath while interacting with something stimulating.
+
+**Why?**  
+Because if a practice feels like an obligation, it canlead to more stress instead of providing relief.
+
+**Who?**  
+A person who is looking for wellness practices that can provide relief without feeling like another burden in their schedule.
+
+---
+
+### Situation 5 - Need for reassurance and encouragement to seek help
+
+**What?**  
+The student believes that people may need reassurance and encouragement to overcome the stigma surrounding mental health and feel comfortable seeking professional help.
+
+**How?**  
+By reassuring people that it is okay to ask for help and encouraging them to reach out when they are struggling, rather than feeling that they have to deal with everything on their own.
+
+**Why?**  
+Because mental health can still be a taboo topic, and the pressure to handle problems independently can make people feel isolated and prevent them from seeking the support they need.
+
+**Who?**  
+A student who may be struggling with their mental well-being.
+
+---
+
+### Situation 6 - Need to visualize Progress
+
+**What?**  
+The student considers it important to be able to track and see their own progress.
+
+**How?**  
+By having some type of log, activity tracker, or progress visualizer, possibly complemented by journaling practices.
+
+**Why?**  
+Because observing progress can make improvement feel more tangible and reinforce motivation.
+
+**Who?**  
+A person who applies or wants to apply wellness practices in his routine and needs a way to recognize and visualize their progress.
 
 
 ## Interview 5 – [Interviewer Name]
