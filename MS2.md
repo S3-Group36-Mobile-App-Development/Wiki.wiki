@@ -135,13 +135,15 @@
 
 ### Interview 2 – Estefanía Quijano
 
+**Interviewee:** The interview was with Laura, a seventh-semester design student. The main topic is the handling of secondhand clothing.
+
 **Complete Audio:** [Listen Audio](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/6cc33a39a471a52a1b53ab36a0f5e858a3a9a118/Micro%20Sprints/Micro%20Sprint%202/Interview%20-%20Estefan%C3%ADa%20Quijano.mp4)
 
 **Transcript:** [Transcript of the interview](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/125aa39cd161914e37dbb13d2f7cc2bc6381da9b/Micro%20Sprints/Micro%20Sprint%202/Transcript%20of%20the%20interview%20-%20Estefan%C3%ADa%20Quijano.txt)
 
 **Summary:** [Summary interview](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/6b3ca60b560615694ae0f4818cfe36d9b185eef0/Micro%20Sprints/Micro%20Sprint%202/Summary%20Interview%20-%20Estefan%C3%ADa%20Quijano.mp4)
 
-**Interviewee:** The interview was with Laura, a seventh-semester design student. The main topic is the handling of secondhand clothing.
+
 
 ---
 
