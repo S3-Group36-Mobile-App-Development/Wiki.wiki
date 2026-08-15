@@ -80,20 +80,18 @@
 | 9 | What could make a stress-management practice feel counterproductive or make you stop doing it? | [Purpose] |
 | 10 | If you could change one thing about the way students currently manage their mental well-being, what would it be? | [Purpose] |
 
-## Interview 5 – [Interviewer Name]
+## Interview 5 – German Jimenez
 
-## Interview Structure – [Problem Name]
+## Interview Structure – Wellness made fun
 
 | # | Interview Question | Purpose |
 |---|---|---|
-| 1 | [Question] | [Purpose] |
-| 2 | [Question] | [Purpose] |
+| 1 | How easy is to get wellness information? | We want to validate if people can usualy get information about wellness |
+| 2 | How good is the wellness information people usualy finds? | We want to know the quality of the wellness information available|
 | 3 | [Question] | [Purpose] |
 | 4 | [Question] | [Purpose] |
 | 5 | [Question] | [Purpose] |
 | 6 | [Question] | [Purpose] |
-| 7 | [Question] | [Purpose] |
-| 8 | [Question] | [Purpose] |
 
 ## Interview 6 – [Interviewer Name]
 
