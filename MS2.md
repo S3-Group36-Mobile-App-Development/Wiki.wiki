@@ -4,7 +4,7 @@
 
 |Problems | Assigned |
 |---------|----------|
-|Wellness made fun| ------|
+|Wellness made fun| Leonardo Rueda, |
 |Second hand cloting | Estefanía Quijano|
 |Carpooling | Laura Barrero|
 |Content centralization| Marlon Londoño|
@@ -153,13 +153,13 @@
 
 ---
 
-### Interview 4 – [Interviewer Name]
+### Interview 4 – Leonardo Rueda
 
 **Complete Audio:** [Insert link]
 
-**Transcript:** [Insert link if applicable]
+**Transcript:** [Interview.docx](https://github.com/user-attachments/files/31091398/Interview.docx)
 
-**Interviewee:** [General description of the interviewee]. 
+**Interviewee:*The interviewee was Nicolás Gómez, a tenth-semester Literature student at Universidad de los Andes* . 
 
 ---
 
