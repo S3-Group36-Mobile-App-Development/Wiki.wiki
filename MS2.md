@@ -419,7 +419,7 @@ A student who may be struggling with their mental well-being.
 
 ---
 
-### Situation 6 - Need to visualize Progress
+### Situation 6 - Need to visualize progress
 
 **What?**  
 The student considers it important to be able to track and see their own progress.
