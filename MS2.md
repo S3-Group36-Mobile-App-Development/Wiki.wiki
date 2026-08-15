@@ -7,7 +7,7 @@
 |Wellness made fun| ------|
 |Second hand cloting | Estefanía Quijano|
 |Carpooling | Laura Barrero|
-|Content centralization|Marlon Londoño|
+|Content centralization| Marlon Londoño|
 ---
 
 # 2. Interview Structures
@@ -198,9 +198,9 @@ She probably saves content whenever she finds something interesting without havi
 **Who?**  
 A young woman who frequently uses social media and saves content that she considers useful or interesting for future use.
 
+---
 
-
-## Situation 2 – Having Content Distributed Across Platforms
+### Situation 2 – Having Content Distributed Across Platforms
 
 **What?**  
 She has content related to her interests saved across different platforms, such as TikTok, Instagram, and Pinterest.
@@ -216,7 +216,7 @@ A person who regularly uses different social media platforms to consume content.
 
 ---
 
-## Situation 3 – Wanting to Organize Content by Categories
+### Situation 3 – Wanting to Organize Content by Categories
 
 **What?**  
 She wants to organize the content she saves into different categories.
@@ -232,7 +232,7 @@ A person who regularly saves content and wants to have more organization and con
 
 ---
 
-## Situation 4 – Saving Something With the Intention of Using It Later
+### Situation 4 – Saving Something With the Intention of Using It Later
 
 **What?**  
 She wants to save content that interests her so that she can consult or use it in the future.
