@@ -13,7 +13,8 @@
 #### 3.1 Empathy Map 1 – [User Profile]
 
 #### 3.2 Empathy Map 2 – Laura
-![Empathy Map - Laura](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/745ea0db9afb70cb90ef054a8a2d6e47b641c6b6/Micro%20Sprints/Micro%20Sprint%203/Empathy%20Map%20-%20Estefan%C3%ADa.png)
+
+![Empathy Map - Laura](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/2dd5f06c5c64b09ed0868921d2a6d2becc8a2ddd/Micro%20Sprints/Micro%20Sprint%203/Empathy%20Map%20-%20Estefan%C3%ADa.png)
 
 #### 3.3 Empathy Map 3 – [User Profile]
 
