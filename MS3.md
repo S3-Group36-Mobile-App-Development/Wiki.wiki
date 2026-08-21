@@ -10,7 +10,8 @@
 
 ### 3. Empathy Maps
 
-#### 3.1 Empathy Map 1 – [User Profile]
+#### 3.1 Empathy Map 1 – Student who has little information but doesn't know how to act
+![EmpathyMap](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/EmpathyMap-Marlon.png)
 
 #### 3.2 Empathy Map 2 – Laura
 
