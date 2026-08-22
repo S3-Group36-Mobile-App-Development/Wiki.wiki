@@ -17,8 +17,8 @@
 
 ![Empathy Map - Laura](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/2dd5f06c5c64b09ed0868921d2a6d2becc8a2ddd/Micro%20Sprints/Micro%20Sprint%203/Empathy%20Map%20-%20Estefan%C3%ADa.png)
 
-#### 3.3 Empathy Map 3 – Literature student experiencing academic stress wanting to manage their well-being
-![Empathy Map - Leonardo](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/wellness%20made%20fun%20em.png)
+#### 3.3 Empathy Map 3 – Student experiencing academic stress wanting to manage their well-being
+![Empathy Map - Leonardo](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/wellnes%20made%20fun%20em.png)
 
 #### 3.4 Empathy Map 4 – Natalia
 [Natalia](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/Empathy%20Map-German.jpg)
