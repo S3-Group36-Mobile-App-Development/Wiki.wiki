@@ -26,8 +26,8 @@
 #### 3.5 Empathy Map 5 – Natalia, Student who is well informed and knows strategies, but hasn´t been able to put it in practice
 ![EmpathyMap - German](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/Empathy%20Map-German.jpg)
 
-#### 3.6 Empathy Map 6 – [User Profile]
-
+#### 3.6 Empathy Map 6 – Student who has close friends who experience these situations
+![EmpathyMap - Alejandro](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/11fde92db7f25af6b4b88557e13ca2f22e983395/Micro%20Sprints/Micro%20Sprint%203/MS3-6%20Empathy%20Map%20-%20Alejandro.png)
 ---
 
 ### 4. Personas
