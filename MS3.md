@@ -2,7 +2,10 @@
 
 ### 1. Brainstorming Process and Generated Solutions
 Taking as a starting point the brainstorm carried out for MS2, we first complemented some ideas and added some new ones.
-![New BrainStorm]()
+![New BrainStorm](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/More%20BrainStorm.png)
+
+After this, we did the strategy of convergence with the four categories
+![Convergence BrainStorm](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/Convergence%20BrainStorm.png)
 
 
 ---
