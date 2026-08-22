@@ -4,7 +4,9 @@
 Taking as a starting point the brainstorm carried out for MS2, we first complemented some ideas and added some new ones.
 ![New BrainStorm](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/More%20BrainStorm.png)
 
-After this, we did the strategy of convergence with the four categories
+After this, we did the strategy of convergence with the four categories: the rational choice, the most likely to delight, the darling and the long shot. Each member of the group classified different ideas from above that hey considered applied to the definition of the category and that could be applied or implemented in the solution.
+
+
 ![Convergence BrainStorm](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/Convergence%20BrainStorm.png)
 
 
