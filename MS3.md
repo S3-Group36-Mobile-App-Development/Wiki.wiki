@@ -1,6 +1,9 @@
 # MS3 -  Defining a solution: problem, solution, empathy maps, and personas
 
 ### 1. Brainstorming Process and Generated Solutions
+Taking as a starting point the brainstorm carried out for MS2, we first complemented some ideas and added some new ones.
+![New BrainStorm]()
+
 
 ---
 
