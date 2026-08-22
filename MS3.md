@@ -32,7 +32,8 @@
 
 ### 4. Personas
 
-#### 4.1 Persona 1: [Persona Name]
+#### 4.1 Persona 1: Kevin
+![Persona 1](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/PersonaCluster.png)
 
 #### 4.2 Persona 2: [Persona Name] 
 
