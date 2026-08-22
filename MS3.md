@@ -54,7 +54,7 @@ This allowed us to visualize, in a more structured way, the ideas we wanted to i
 ![Persona 2](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/be51bf399ab98d03ed85d23d0298b63da80873b4/Micro%20Sprints/Micro%20Sprint%203/Person%20-%20Estefania.png)
 
 #### 4.3 Persona 3: Users who are close to people that may struggle but have no information nor tools to help correctly
-
+![Persona 3](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/8f0fb39ac3a3558a7aae3c0cbb53fb1c7ffd737d/Micro%20Sprints/Micro%20Sprint%203/MS3-6%20Persona%203.png)
 ---
 
 ### 5. Solution Description
