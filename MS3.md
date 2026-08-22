@@ -8,7 +8,7 @@ After this, we did the strategy of convergence with the four categories: the rat
 
 
 ![Convergence BrainStorm](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/Convergence%20BrainStorm.png)
-
+[BrainStorm Canvas](https://canva.link/vcxynwgq1zpo5yi)
 
 ---
 
