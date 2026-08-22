@@ -17,13 +17,13 @@
 
 ![Empathy Map - Estefania](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/2dd5f06c5c64b09ed0868921d2a6d2becc8a2ddd/Micro%20Sprints/Micro%20Sprint%203/Empathy%20Map%20-%20Estefan%C3%ADa.png)
 
-#### 3.3 Empathy Map 3 - Maria, Student and sister of who can be struggling with mental-health in campus
+#### 3.3 Empathy Map 3 - Maria, Student and sister of who struggles with mental-health in campus
 ![EmpathyMap - Laura](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/EmpathyMap-Laura.png)
 
 #### 3.4 Empathy Map 4 – Student experiencing academic stress wanting to manage their well-being
 ![Empathy Map - Leonardo](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/wellnes%20made%20fun%20em.png)
 
-#### 3.5 Empathy Map 5 – Natalia
+#### 3.5 Empathy Map 5 – Natalia, Student who is well informed and knows strategies, but hasn´t been able to put it in practice
 ![EmpathyMap - German](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/Empathy%20Map-German.jpg)
 
 #### 3.6 Empathy Map 6 – [User Profile]
