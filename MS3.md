@@ -13,7 +13,11 @@ After this, we did the strategy of convergence with the four categories: the rat
 ---
 
 ### 2. Problem Description and Decision Process
+Having chosen the problem of well-being and mental health at the university, for the selection of the main idea of ​​the application to implement a solution we combined the strategy of post-its on a board with convergence in the four categories. 
 
+Initially, each member of the group chose a color of sticky note and began posting ideas related to strategies or methods they believed would help with stress management, discomfort, mental health, and self-care. These ideas represented small solutions to the chosen topic.
+
+Next, to analyze and classify the brainstorming ideas, we used convergence with the four categories to organize and understand how these ideas could be implemented and what priorities and challenges we would face with each idea. In this part, we divided the board into four quadrants, and each team member classified different ideas into the category they felt they belonged to. This allowed us to visualize, in a more structured way, the ideas we wanted to implement and incorporate into our solution.
 ---
 
 ### 3. Empathy Maps
