@@ -32,12 +32,12 @@
 
 ### 4. Personas
 
-#### 4.1 Persona 1: Kevin
-![Persona 1](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/PersonaCluster.png)
+#### 4.1 Persona 1: Users who are or want to be informed but don't know how to act
+![Persona 1](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/PersonaCluster1.png)
 
-#### 4.2 Persona 2: [Persona Name] 
+#### 4.2 Persona 2: Users who are vulnerable to struggle with stress and difficult situations related to mental-health 
 
-#### 4.3 Persona 3: [Persona Name]
+#### 4.3 Persona 3: Users who are close to people that may struggle but have no information nor tools to help correctly
 
 ---
 
