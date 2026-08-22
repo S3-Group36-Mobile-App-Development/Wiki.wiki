@@ -1,4 +1,4 @@
-# ISIS-3510 - Micro Sprint 2
+# ISIS-3510 - Documentation of MicroSprints
 
 ## Team
 
