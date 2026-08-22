@@ -44,6 +44,7 @@ After this, we did the strategy of convergence with the four categories: the rat
 ![Persona 1](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/PersonaCluster1.png)
 
 #### 4.2 Persona 2: Users who are vulnerable to struggle with stress and difficult situations related to mental-health 
+![Persona 2] (https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/be51bf399ab98d03ed85d23d0298b63da80873b4/Micro%20Sprints/Micro%20Sprint%203/Person%20-%20Estefania.png)
 
 #### 4.3 Persona 3: Users who are close to people that may struggle but have no information nor tools to help correctly
 
