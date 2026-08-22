@@ -58,7 +58,7 @@ This allowed us to visualize, in a more structured way, the ideas we wanted to i
 ---
 
 ### 5. Solution Description
-# Mental Health App for Students
+# Wellness and Mental Health App in College
 
 We decided to develop a mobile mental health and well-being app specifically designed for students who experience anxiety, academic stress, or moments of emotional crisis.
 
