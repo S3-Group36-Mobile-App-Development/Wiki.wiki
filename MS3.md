@@ -51,3 +51,22 @@ After this, we did the strategy of convergence with the four categories: the rat
 ---
 
 ### 5. Solution Description
+# Mental Health App for Students
+
+We decided to develop a mobile mental health and well-being app specifically designed for students who experience anxiety, academic stress, or moments of emotional crisis.
+
+Many students may not know how to respond to these situations or where to find reliable information about mental health, self-care, and how to support others. Rather than being just a static information platform, the app aims to become a **daily companion** that provides accessible, evidence-based self-care tools through a warm, engaging, and intuitive design — never clinical, cold, or overly "gamey."
+The app will also serve as a trustworthy source of mental health information and provide a direct gateway to professional support when it is needed.
+
+## Main Features
+Based on the ideas identified during the brainstorming process, we aim to implement features such as:
+
+- **Guided breathing exercises** to help students manage stress and anxiety in the moment.
+- **A private journal** where students can freely write down their thoughts and emotions without judgment.
+- **Personalized well-being activities** that can be completed daily or weekly, adapting to each student's routine.
+- **Mental health information cards or pop-ups** providing brief, reliable, and evidence-based information.
+- **Daily reminders** to encourage healthy habits and self-care practices, without becoming overbearing.
+- **Access to professional support**, including university mental-health resources and a quick way to reach a trusted contact when a situation requires specialized help.
+
+These features and more of the selected and categorized in the convergence strategy are intended to make the app practical, engaging, and useful as part of students' everyday routines.
+
