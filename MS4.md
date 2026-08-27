@@ -14,8 +14,20 @@ _(Short description of the proposed solution)_
 ---
 
 ## 3. PAS (Problem – Alternative – Solution)
-
-
+|No.|Problem | Alternative | Solution |
+|---|---|---|---|
+|1| | | |
+|2| | | |
+|3| | | | 
+|4| | | |
+|5| | | |
+|6| | | |
+|7| | | |
+|8| | | |
+|9| | | |
+|10| | | |
+|11| | | |
+|12| | | |
 ---
 
 ## 4. Context Canvas
