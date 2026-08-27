@@ -1,0 +1,51 @@
+# MS4 – Integrating Analytics
+
+## 1. Problem and Solution Description
+### Problem
+_(Short description of the selected problem)_
+
+### Proposed Solution
+_(Short description of the proposed solution)_
+
+---
+
+## 2. Analytics Persona
+
+---
+
+## 3. PAS (Problem – Alternative – Solution)
+
+
+---
+
+## 4. Context Canvas
+
+
+---
+
+## 5. Business Questions
+
+### Type 1 (1 question)
+1.
+
+### Type 2 (4 questions)
+1.
+2.
+3.
+4.
+
+### Type 3 (3 questions)
+1.
+2.
+3.
+
+### Type * (1 question)
+1.
+
+---
+
+## 6. VD Map (Visualization–Data Map)
+
+
+---
+
