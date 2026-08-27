@@ -51,6 +51,9 @@ _(Short description of the proposed solution)_
 2.
 3.
 
+### Type 4 (1 question)
+1.
+
 ### Type * (1 question)
 1.
 
