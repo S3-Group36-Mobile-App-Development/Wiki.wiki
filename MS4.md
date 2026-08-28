@@ -41,7 +41,7 @@ _(Short description of the proposed solution)_
 1. What screen has the highest crash rate in the app's navigation flow?
 
 ### Type 2 (4 questions)
-1. Are the information cards presented in a useful order?
+1. Are the information cards presented in a logical order?
 2. 
 3. 
 4.
