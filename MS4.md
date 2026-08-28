@@ -38,16 +38,16 @@ _(Short description of the proposed solution)_
 ## 5. Business Questions
 
 ### Type 1 (1 question)
-1.
+1. What screen has the highest crash rate in the app's navigation flow?
 
 ### Type 2 (4 questions)
-1.
-2.
-3.
+1. 
+2. 
+3. 
 4.
 
 ### Type 3 (3 questions)
-1.
+1. How frequently is the guided breathing feature used?
 2.
 3.
 
@@ -55,7 +55,7 @@ _(Short description of the proposed solution)_
 1.
 
 ### Type * (1 question)
-1.
+1. 
 
 ---
 
