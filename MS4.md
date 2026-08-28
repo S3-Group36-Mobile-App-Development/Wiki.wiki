@@ -38,24 +38,39 @@ _(Short description of the proposed solution)_
 ## 5. Business Questions
 
 ### Type 1 (1 question)
-1. What screen has the highest crash rate in the app's navigation flow?
+_1. What screen has the highest crash rate in the app's navigation flow?_  
+This question is classified in this type because it is related to crashes and telemetry of the app.
+
 
 ### Type 2 (4 questions)
-1. How can I respond correctly to attend a psychological emergency?
-2. Where can I found advices or recommended habits to care for my mental health?
-3. How can I quickly contact someone for help when I'm struggling?
-4. Can I release my stress through calm or fun activities?
+_1. How can I respond correctly to attend a psychological emergency?_  
+This question is classified in this type because it is answered through what the app will show and have in it for the user to interact with.
+
+_2. Where can I found advices or recommended habits to care for my mental health?_  
+This question is classified in this type because it is answered through what the app will show and have in it for the user to interact with.  
+
+_3. How can I quickly contact someone for help when I'm struggling?_  
+This question is classified in this type because it is answered through what the app will show and have in it for the user to interact with.  
+
+_4. Can I release my stress through calm or fun activities?_  
+This question is classified in this type because it is answered through what the app will show and have in it for the user to interact with.
+
 
 ### Type 3 (3 questions)
-1. How frequently is the guided breathing feature used?
-2. Does the user truly completes the daily check every single day?
-3. How long does the user listen to an audio clip during each session? 
+_1. How frequently is the guided breathing feature used?_  
+This question is classified in this type because it involves the frequency of usage of a feature in the app, so that the developer team can improve the feature for the users interacting with it.
+
+_2. Does the user truly completes the daily check every single day?_  
+This question is classified in this type because it involves the success of the feature of the daily check.
+
+_3. How long does the user listen to an audio clip during each session?_  
 
 ### Type 4 (1 question)
 1. 
 
 ### Type * (1 question)
-1. 
+_1. What are the features/functionalities that help the user the most?_  
+This question is classified in this type because it includes type 2 relating the questions of the users when it comes to their interaction with the app and type 3 relating to the usage of the features in the app.
 
 ---
 
