@@ -48,7 +48,7 @@ _(Short description of the proposed solution)_
 
 ### Type 3 (3 questions)
 1. How frequently is the guided breathing feature used?
-2.
+2. Does the user truly completes the daily check every single day?
 3.
 
 ### Type 4 (1 question)
