@@ -19,12 +19,12 @@ _(Short description of the proposed solution)_
 ## 3. PAS (Problem – Alternative – Solution)
 |No.|Problem | Alternative | Solution |
 |---|---|---|---|
-|1| Some students struggle to maintain well-being activities when their academic workload increases, as they may prioritize assignments, exams, and deadlines over these activities. |They currently try to manage the situation by reorganizing their tasks, listening to music, meditating, exercising when they have enough time, or temporarily putting these activities aside to focus on academic responsibilities. | The app provides short and flexible well-being activities, such as guided breathing exercises, personalized activities, and reminders that students can incorporate into their routines according to their available time. |
-|2|The users has an anxiety attack due to the load of work in university | | |
-|3|The user does not know how to help a friend that's having a panic attack| | | 
-|4|The user does not know how to control his breathing under stress situations| | |
-|5|The user tends to forget to regularly practice self-care habits| | |
-|6| | | |
+|1| Some students stop doing activities that help them feel better when they have many assignments, exams, or deadlines. | They try to organize their time better, listen to music, meditate, exercise when they can, or simply stop these activities to focus on their studies. | The app offers short well-being activities, such as breathing exercises, personalized activities, and reminders, so students can do them when they have time. |
+|2|When some students feel very stressed or overwhelmed, they do not always know what to do or who to ask for help. | They try to deal with it on their own, talk to friends, or look for guidance using digital tools. | The app offers reliable well-being information, access to university support resources, and an option to contact a trusted person when needed. |
+|3|The users has an anxiety attack due to the load of work in university | | |
+|4|The user does not know how to help a friend that's having a panic attack| | | 
+|5|The user does not know how to control his breathing under stress situations| | |
+|6|The user tends to forget to regularly practice self-care habits| | |
 |7| | | |
 |8| | | |
 |9| | | |
