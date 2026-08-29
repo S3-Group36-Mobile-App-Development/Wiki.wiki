@@ -63,10 +63,10 @@ _1. How frequently is the guided breathing feature used?_
 This question is classified in this type because it involves the frequency of usage of a feature in the app, so that the developer team can improve the feature for the users interacting with it.
 
 _2. Does the user truly completes the daily check every single day?_  
-This question is classified in this type because it involves the success of the feature of the daily check.
+This question is classified in this type because it refers to verifying whether the feature of the daily check is fulfilling its purpose.
 
 _3. How long does the user listen to an audio clip during each session?_  
-This question is classified in this type because it involves the frequency of usage of a feature in the app, so that the developer team can improve the feature for the users interacting with it.
+This question is classified in this type because it analyzes the frequency of usage of the audios on the app, so that the developer team can understand and search for more, different or longer audios to display for the users interacting with them.
 
 ### Type 4 (1 question)
 _1. During which weeks of the semester is usage most frequent, grouped by the student's major?_
