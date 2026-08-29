@@ -21,7 +21,7 @@ This is a mobile application that helps university students incorporate mental w
 |---|---|---|---|
 |1| Some students stop doing activities that help them feel better when they have many assignments, exams, or deadlines. | They try to organize their time better, listen to music, meditate, exercise when they can, or simply stop these activities to focus on their studies. | The app offers short well-being activities, such as breathing exercises, personalized activities, and reminders, so students can do them when they have time. |
 |2|When some students feel very stressed or overwhelmed, they do not always know what to do or who to ask for help. | They try to deal with it on their own, talk to friends, or look for guidance using digital tools. | The app offers reliable well-being information, access to university support resources, and an option to contact a trusted person when needed. |
-|3|The users has an anxiety attack due to the load of work in university | | |
+|3|A student has an anxiety attack due to the load of work in university | The student stops working on what they are doing and go for a walk for a few minutes. | The app shows the student some recommendations such as stop working on what they are doing and make guided breathing exercises, wash their hands with cold water and distract their mind with soft sounds or music to release stress.|
 |4|The user does not know how to help a friend that's having a panic attack| | | 
 |5|The user does not know how to control his breathing under stress situations| | |
 |6|The user tends to forget to regularly practice self-care habits| | |
