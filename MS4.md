@@ -66,7 +66,7 @@ This question is classified in this type because it involves the success of the 
 _3. How long does the user listen to an audio clip during each session?_  
 
 ### Type 4 (1 question)
-1. 
+1. During which weeks of the semester is usage most frequent, grouped by the student's major?
 
 ### Type * (1 question)
 _1. What are the features/functionalities that help the user the most?_  
