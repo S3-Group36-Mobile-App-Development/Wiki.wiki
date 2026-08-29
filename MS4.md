@@ -26,7 +26,7 @@ _(Short description of the proposed solution)_
 |5|The user does not know how to control his breathing under stress situations| | |
 |6|The user tends to forget to regularly practice self-care habits| | |
 |7|Some students feel guilty about resting or taking breaks, because they think they should be studying instead, so they keep pushing through exhaustion. |They keep working despite feeling tired, try to take short breaks but end up cutting them off early, or feel bad when they do rest. | The app frames well-being activities as short and purposeful (just a few minutes), so students can feel like resting is a valid use of their time instead of "wasting time."|
-|8|Some students who are far from their family feel like they don't have anyone nearby to talk to when they feel overwhelmed. |They call or message family/friends back home despite time differences, or they isolate themselves when those people aren't available. |The app gives quick access to well-being resources and the option to contact a trusted person, so students have somewhere to turn even when their usual support network isn't reachable. |
+|8|Some students who are far from their family feel like they don't have anyone nearby to talk to when they feel overwhelmed.|They call or message family/friends back home despite time differences, or they isolate themselves when those people aren't available.|The app gives quick access to well-being resources and the option to contact a trusted person, so students have somewhere to turn even when their usual support network isn't reachable.|
 |9| | | |
 |10| | | |
 |11| | | |
