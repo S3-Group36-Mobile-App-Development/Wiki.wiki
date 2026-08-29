@@ -19,7 +19,7 @@ _(Short description of the proposed solution)_
 ## 3. PAS (Problem – Alternative – Solution)
 |No.|Problem | Alternative | Solution |
 |---|---|---|---|
-|1| | | |
+|1| Some students struggle to maintain well-being activities when their academic workload increases, as they may prioritize assignments, exams, and deadlines over these activities. |They currently try to manage the situation by reorganizing their tasks, listening to music, meditating, exercising when they have enough time, or temporarily putting these activities aside to focus on academic responsibilities. | The app provides short and flexible well-being activities, such as guided breathing exercises, personalized activities, and reminders that students can incorporate into their routines according to their available time. |
 |2| | | |
 |3| | | | 
 |4| | | |
