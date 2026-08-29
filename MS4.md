@@ -41,7 +41,6 @@ _(Short description of the proposed solution)_
 _1. What screen has the highest crash rate in the app's navigation flow?_  
 This question is classified in this type because it is related to crashes and telemetry of the app.
 
-
 ### Type 2 (4 questions)
 _1. How can I respond correctly to attend a psychological emergency?_  
 This question is classified in this type because it is answered through what the app will show and have in it for the user to interact with.
@@ -64,9 +63,11 @@ _2. Does the user truly completes the daily check every single day?_
 This question is classified in this type because it involves the success of the feature of the daily check.
 
 _3. How long does the user listen to an audio clip during each session?_  
+This question is classified in this type because it involves the frequency of usage of a feature in the app, so that the developer team can improve the feature for the users interacting with it.
 
 ### Type 4 (1 question)
-1. During which weeks of the semester is usage most frequent, grouped by the student's major?
+_1. During which weeks of the semester is usage most frequent, grouped by the student's major?
+This question was classified as Type 4 because the information obtained is useful for educational institutions in focusing their efforts on mental health care based on usage data.
 
 ### Type * (1 question)
 _1. What are the features/functionalities that help the user the most?_  
