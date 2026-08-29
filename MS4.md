@@ -35,7 +35,7 @@ _(Short description of the proposed solution)_
 
 ## 4. Context Canvas
 
-
+![ContexCanvas](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%204/ContexCanvas.png)
 ---
 
 ## 5. Business Questions
