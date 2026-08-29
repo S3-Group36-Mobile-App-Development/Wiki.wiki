@@ -2,10 +2,10 @@
 
 ## 1. Problem and Solution Description
 ### Problem
-_(Short description of the selected problem)_
+University students often experience stress and emotional difficulties, but many don't know how to manage them or where to begin. Available mental wellness resources can be complicated, boring, or unrelated to students' daily routines, making it difficult to develop consistent self-care habits.
 
 ### Proposed Solution
-_(Short description of the proposed solution)_
+This is a mobile application that helps university students incorporate mental wellness practices into their daily routines through short, intuitive, and personalized activities, while also providing guidance on obtaining professional support when needed and displaying important information about self-care.
 
 ---
 
