@@ -69,7 +69,7 @@ _3. How long does the user listen to an audio clip during each session?_
 This question is classified in this type because it involves the frequency of usage of a feature in the app, so that the developer team can improve the feature for the users interacting with it.
 
 ### Type 4 (1 question)
-_1. During which weeks of the semester is usage most frequent, grouped by the student's major?
+_1. During which weeks of the semester is usage most frequent, grouped by the student's major?_
 This question was classified as Type 4 because the information obtained is useful for educational institutions in focusing their efforts on mental health care based on usage data.
 
 ### Type * (1 question)
