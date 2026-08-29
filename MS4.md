@@ -79,7 +79,10 @@ This question is classified in this type because it includes type 2 relating the
 ---
 
 ## 6. VD Map (Visualization–Data Map)
-![VD-Map](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/60c07989327b0671bdc2f5365a4d0cbe331ef8aa/Micro%20Sprints/Micro%20Sprint%204/VD%20-%20Map.png)
+
+
 
 ---
+<img width="1094" height="1417" alt="VD - Mapa" src="https://github.com/user-attachments/assets/4ce2c94e-bdc1-4d4e-b303-e4fd45f4c79e" />
+
 
