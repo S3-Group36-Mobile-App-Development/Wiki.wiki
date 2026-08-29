@@ -20,10 +20,10 @@ _(Short description of the proposed solution)_
 |No.|Problem | Alternative | Solution |
 |---|---|---|---|
 |1| Some students struggle to maintain well-being activities when their academic workload increases, as they may prioritize assignments, exams, and deadlines over these activities. |They currently try to manage the situation by reorganizing their tasks, listening to music, meditating, exercising when they have enough time, or temporarily putting these activities aside to focus on academic responsibilities. | The app provides short and flexible well-being activities, such as guided breathing exercises, personalized activities, and reminders that students can incorporate into their routines according to their available time. |
-|2| | | |
-|3| | | | 
-|4| | | |
-|5| | | |
+|2|The users has an anxiety attack due to the load of work in university | | |
+|3|The user does not know how to help a friend that's having a panic attack| | | 
+|4|The user does not know how to control his breathing under stress situations| | |
+|5|The user tends to forget to regularly practice self-care habits| | |
 |6| | | |
 |7| | | |
 |8| | | |
