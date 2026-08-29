@@ -27,8 +27,8 @@ This is a mobile application that helps university students incorporate mental w
 |6|The user tends to forget to regularly practice self-care habits| | |
 |7|Some students feel guilty for resting or taking pauses because they believe they should be studying instead; therefore, they keep working through exhaustion.|They keep working despite feeling tired, try taking short breaks but end up cutting them off early, or feel bad when they actually rest.|The app presents well-being activities as short actions (of a few minutes) with a defined purpose so students can perceive rest as a valid use of their time instead of a waste.|
 |8|Some students who are far from their family feel they don't have anyone to talk to when feeling overwhelmed.|They call or message family and friends back home despite the time difference, or they isolate themselves when these people aren't available.|The app offers quick access to well-being resources and the option of contacting a trusted person, providing students with somewhere to turn even when their usual network isn't available.|
-|9| | | |
-|10| | | |
+|9| The user tends to forget to reach a streak of well being activities | | |
+|10| The user does not know which physical activities should do when thinking about wellbeing | | |
 |11| | | |
 |12| | | |
 ---
