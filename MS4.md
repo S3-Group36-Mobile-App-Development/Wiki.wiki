@@ -11,6 +11,9 @@ _(Short description of the proposed solution)_
 
 ## 2. Analytics Persona
 
+### Student Support Staff — Decanatura de Estudiantes
+
+![Analytics Persona](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/3472cf5f2963793393df603c3c4193a15023621a/Micro%20Sprints/Micro%20Sprint%204/MS4-2%20Analytics%20Persona.png)
 ---
 
 ## 3. PAS (Problem – Alternative – Solution)
