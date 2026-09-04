@@ -157,7 +157,7 @@ Daniel, a supportive friend, receives a message from a friend who sounds very di
 
 ### Functional scenario--Using the panic button during a panic attack
 
-Camila is a student who struggles with stress and difficult mental-health situations. She starts having a panic attack alone in her dorm room and can barely use her phone normally. She just needs to reach someone from her support network, fast and without complicated steps. She opens the app and sees the panic button right on the home screen. She taps it once, and the app calls her trusted contact immediately, while showing a short breathing prompt on screen while the call connects. This matters because in an emergency, every extra tap adds risk, so the app needs to get her help with just one action.
+Camila is a student who struggles with stress and difficult mental-health situations. She starts having a panic attack alone in her room and can barely use her phone normally. She just needs to reach someone from her support network, fast and without complicated steps. She opens the app and sees the panic button right on the home screen. She taps it once, and the app calls her trusted contact immediately, while showing a short breathing prompt on screen while the call connects. This matters because in an emergency, every extra tap adds risk, so the app needs to get her help with just one action.
 
 ---
 
