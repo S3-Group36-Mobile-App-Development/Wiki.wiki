@@ -69,5 +69,12 @@
 
 ## 9. Quality Scenarios
 
-
+--
+|**Scenario name**||
+|---|---|
+|**Quality attributes involved in the scenario**||
+|**App status and context**||
+|**Changes in the context**||
+|**System reaction to the changes in the context**||
+---
 ---
