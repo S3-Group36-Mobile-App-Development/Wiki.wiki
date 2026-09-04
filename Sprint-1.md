@@ -73,7 +73,8 @@ Our proposed solution is a mobile application that helps university students inc
 ---
 ### Empathy Map 3 – [Persona/Problem]
 ---
-### Empathy Map 4 – [Persona/Problem]
+### Empathy Map 4 – Student experiencing academic stress wanting to manage their well-being
+![Empathy Map - Leonardo](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/wellnes%20made%20fun%20em.png)
 ---
 ### Empathy Map 5 – [Persona/Problem]
 ---
