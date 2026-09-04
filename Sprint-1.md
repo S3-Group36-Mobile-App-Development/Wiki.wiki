@@ -12,10 +12,10 @@ University students often experience stress, constant pressure and emotional dif
 Our proposed solution is a mobile application that helps university students incorporate mental wellness practices into their daily routines through short, intuitive, and personalized activities, while also providing guidance on obtaining professional support when needed and displaying important information about self-care. Also an app that will increase community awareness and will promote wellbeing, mental health care, support networks and community support.
 
 **Revenue model:**
-> 
 
-**Value proposition:**
-> 
+
+**Value proposal:**
+
 
 ---
 
