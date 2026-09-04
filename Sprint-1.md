@@ -57,8 +57,8 @@ Our proposed solution is a mobile application that helps university students inc
 
 ### Persona 3 – [Name]
 
-### Analytics Persona – [Name]
-
+### Analytics Persona – Student Support Staff — Decanatura de Estudiantes
+![Analytics Persona](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%201/MS4-2_Analytics_Persona.png)
 ---
 
 ## 5. Empathy Maps
