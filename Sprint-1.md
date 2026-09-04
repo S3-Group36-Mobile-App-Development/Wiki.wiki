@@ -217,7 +217,7 @@ Germán is a student who knows good self-care strategies but struggles to keep t
 
 * **App status and context:** A student who has used the app for months, logging mood check-ins and journal entries, decides to delete their account after graduating.
 
-* **Changes in the context:** The user expects their data to actually be gone, not left sitting on university servers.
+* **Changes in the context:** The user expects their data to actually be gone, not left sitting on servers.
 
 * **System reaction to the changes in the context:** The app immediately ends the user's session, deletes their personal data and activity history, and keeps only anonymous, aggregated stats that can't be traced back to them.
   
