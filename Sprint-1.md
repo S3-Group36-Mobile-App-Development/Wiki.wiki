@@ -68,21 +68,17 @@ Our value proposition is to offer university students, and those supporting them
 ### Empathy Map 1 – Student who has little information but doesn't know how to act
 ![EmpathyMap - Marlon](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/EmpathyMap.png)
 
----
 ### Empathy Map 2 – Maria, Student and sister of who struggles with mental-health in campus
 ![EmpathyMap - Laura](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/Empathy%20Map%20-%20Laura.png)
 
 ### Empathy Map 3 – Laura, Student who can be in situations of struggle with stress and mental-health
 ![EmpathyMap - Estefania](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/98b506fbe894f7bedf01b402ccfbf96b67268c57/Micro%20Sprints/Micro%20Sprint%203/Empathy%20Map%20-%20Estefan%C3%ADa.png)
 
----
 ### Empathy Map 4 – Student experiencing academic stress wanting to manage their well-being
 ![Empathy Map - Leonardo](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/wellnes%20made%20fun%20em.png)
 
----
 ### Empathy Map 5 – [Persona/Problem]
 
----
 ### Empathy Map 6 – Student who has close friends who experience these situations
 ![EmpathyMap - Alejandro](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/11fde92db7f25af6b4b88557e13ca2f22e983395/Micro%20Sprints/Micro%20Sprint%203/MS3-6%20Empathy%20Map%20-%20Alejandro.png)
 
@@ -95,8 +91,7 @@ _1. What screen has the highest crash rate in the app's navigation flow?_
 This question is classified in this type because it is related to crashes and telemetry of the app.
 
 _2. How long does it take to make the call after pressing the option?_
-
-This question is classified as Type 1 because it relates to the application's response time.
+This question is classified in this type because it relates to the application's response time.
 
 ### Type 2 
 _1. How can I respond correctly to attend a psychological emergency?_  
@@ -122,7 +117,6 @@ _3. How long does the user listen to an audio clip during each session?_
 This question is classified in this type because it analyzes the frequency of usage of the audios on the app, so that the developer team can understand and search for more, different or longer audios to display for the users interacting with them.
 
 _4. Which information cards have the lowest usefulness ratings?_
-
 This question falls into this category because it allows us to identify what type of information is most useful to users based on their own ratings, allowing us to optimize the information provided in the app and determine how it can be enhanced.
 
 ### Type 4 
@@ -137,7 +131,6 @@ _1. What are the features/functionalities that help the user the most?_
 This question is classified in this type because it includes type 2 relating the questions of the users when it comes to their interaction with the app and type 3 relating to the usage of the features in the app.
 
 _2. Who is most likely to answer emergency calls?_
-
 This question combines Type 4 because the user is the primary beneficiary of the information, as it allows them to prioritize their emergency contacts based on past activity. In this sense, it is also related to Type 2.
 
 ---
