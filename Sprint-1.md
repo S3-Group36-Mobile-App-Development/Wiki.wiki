@@ -26,7 +26,7 @@
 
 ## 3. Context Canvas
 
-![ContextCanvas](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%201/ContexCanvas.png)
+![ContextCanvas](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%201/ContexCanvas%20(1).png)
 ---
 
 ## 4. Personas
