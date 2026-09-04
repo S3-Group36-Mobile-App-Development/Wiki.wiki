@@ -82,7 +82,8 @@ Our proposed solution is a mobile application that helps university students inc
 ### Empathy Map 5 – [Persona/Problem]
 
 ---
-### Empathy Map 6 – [Persona/Problem]
+### Empathy Map 6 – Student who has close friends who experience these situations
+![EmpathyMap - Alejandro](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/11fde92db7f25af6b4b88557e13ca2f22e983395/Micro%20Sprints/Micro%20Sprint%203/MS3-6%20Empathy%20Map%20-%20Alejandro.png)
 
 ---
 
