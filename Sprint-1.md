@@ -141,17 +141,16 @@ _2. ---?_
 
 ## 8. Functional Scenarios
 
----
+
 
 ### -Breathing Exercise for Stressful Moments
 
-Sofia, a student experiencing this problem, has 10 free minutes between classes and feels her anxiety rising due to an upcoming exam. To quickly calm down without complicated steps, she opens the app using the shortcut on her home screen, without needing to log in since her session is already active. Without navigating through menus, she taps directly on the 2-minute guided breathing activity. The app shows her a relaxing animation and vibrates gently at the end of each breathing cycle. When finished, it asks her how she feels. This scenario is important because the brief, stressful moments between classes are one of the few times students have to take care of their mental well-being, so the app should be helpful in those moments, quickly and easily.
-
+Sofia, a student experiencing this problem, has 10 free minutes between classes and feels her anxiety rising due to an upcoming exam. To quickly calm down without complicated steps, she opens the app using the shortcut on her home screen, without needing to log in since her session is already active. Without navigating menus, she directly taps the 2-minute guided breathing activity. The app shows her a relaxing animation and vibrates gently at the end of each breathing cycle. This helps the person rely on guided breathing without needing an external person.
 
 
 ### -Helping a Friend in Crisis
 
-Daniel, a supportive friend, receives a message from a friend who sounds very distressed and doesn't know what to say. Looking for clear guidance on how to support his friend without making things worse, he opens the app and taps the information cards. The app shows you concrete steps and suggested phrases, and at the end, it offers the option to directly share a link to professional support resources with your friend. It also accompanies your friend and uses some of the strategies you read in the app. This scenario is important because friends who provide support often feel unprepared and afraid of saying something inappropriate, so the app should offer immediate and practical guidance, as well as a safe way to seek professional help when needed.
+Daniel, a supportive friend, receives a message from a friend who sounds very distressed and doesn't know what to say. Looking for clear guidance on how to support his friend without making things worse, he opens the app and taps the information cards. The app shows him concrete steps and suggested phrases, and at the end, offers the option to directly share a link to professional support resources with his friend. Furthermore, he accompanies his friend and uses some of the strategies found in the app. This allows Daniel to help his friend in the best and most conscious way.
 
 
 
