@@ -153,7 +153,23 @@ Sofia, a student experiencing this problem, has 10 free minutes between classes 
 
 Daniel, a supportive friend, receives a message from a friend who sounds very distressed and doesn't know what to say. Looking for clear guidance on how to support his friend without making things worse, he opens the app and taps the information cards. The app shows you concrete steps and suggested phrases, and at the end, it offers the option to directly share a link to professional support resources with your friend. It also accompanies your friend and uses some of the strategies you read in the app. This scenario is important because friends who provide support often feel unprepared and afraid of saying something inappropriate, so the app should offer immediate and practical guidance, as well as a safe way to seek professional help when needed.
 
+---
 
+### Functional scenario--Using the panic button during a panic attack
+
+Camila is a student who struggles with stress and difficult mental-health situations. She starts having a panic attack alone in her dorm room and can barely use her phone normally. She just needs to reach someone from her support network, fast and without complicated steps. She opens the app and sees the panic button right on the home screen. She taps it once, and the app calls her trusted contact immediately, while showing a short breathing prompt on screen while the call connects. This matters because in an emergency, every extra tap adds risk, so the app needs to get her help with just one action.
+
+---
+
+### Functional scenario--Using the panic button during a panic attack
+
+Camila is a student who struggles with stress and difficult mental-health situations. She starts having a panic attack alone and can barely use her phone normally. She just needs to reach someone from her support network, fast and without complicated steps. She opens the app and sees the panic button right on the home screen. She taps it once, and the app calls her trusted contact immediately, while showing a short breathing prompt on screen while the call connects. This matters because in an emergency, every extra tap adds risk, so the app needs to get her help with just one action.
+
+---
+
+### Functional scenario--Building a self-care streak
+
+Germán is a student who knows good self-care strategies but struggles to keep them up. He has done a short breathing exercise every day for the past five days. He wants to see his progress so he stays motivated to keep going. When he opens the app on day six, the home screen shows his current streak with a small celebration animation. He completes today's activity, the streak updates automatically. This matters because students who already know what helps often stop doing it if they can't see their progress, so the app needs to make that progress visible and rewarding.
 
 ---
 
@@ -184,5 +200,18 @@ Daniel, a supportive friend, receives a message from a friend who sounds very di
 * **Changes in the context:** The user declines the permission, preferring to use the app without their data being stored or synced.
 
 * **System reaction to the changes in the context:** The application immediately respects the choice: it disables calls to the User Account Service and the Context Data Service for that session, keeps all activity data only in local in-memory storage, which is erased when the application is closed, and allows the user to access all main features without affecting functionality; however, they will not be able to access features that require their data.
+  
+---
+### Quality scenario--Response time when triggering the panic button
+
+* **Scenario name:** Response time when triggering the panic button
+
+* **Quality attributes involved in the scenario:** Performance, Reliability.
+
+* **App status and context:** A student is having a panic attack and taps the panic button to reach their trusted contact.
+
+* **Changes in the context:** The connection is weak or unstable, and any delay could make the situation worse.
+
+* **System reaction to the changes in the context:** The app first tries to call directly; if that fails within a few seconds, it automatically sends an SMS with the student's situation and last known location instead, so help reaches someone quickly no matter the connection.
   
 ---
