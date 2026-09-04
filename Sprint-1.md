@@ -37,6 +37,9 @@ Our proposed solution is a mobile application that helps university students inc
 
 ### Persona 2 – [Name]
 
+
+### Persona 3 – [Name]
+
 ### Analytics Persona – [Name]
 
 ---
