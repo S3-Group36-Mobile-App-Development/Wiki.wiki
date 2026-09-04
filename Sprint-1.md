@@ -198,7 +198,7 @@ Germán is a student who knows good self-care strategies but struggles to keep t
 ---
 ### Quality scenario--Response time when triggering the panic button
 
-* **Scenario name:** Response time when triggering the panic button
+* **Scenario name:** Response time when triggering the panic button.
 
 * **Quality attributes involved in the scenario:** Performance, Reliability.
 
