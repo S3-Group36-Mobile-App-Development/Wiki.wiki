@@ -88,13 +88,13 @@ Our proposed solution is a mobile application that helps university students inc
 
 ## 6. Business Questions
 
-### Type 1 (1 question)
+### Type 1 
 _1. What screen has the highest crash rate in the app's navigation flow?_  
 This question is classified in this type because it is related to crashes and telemetry of the app.
 
 _2. ----?_
 
-### Type 2 (4 questions)
+### Type 2 
 _1. How can I respond correctly to attend a psychological emergency?_  
 This question is classified in this type because it is answered through what the app will show and have in it for the user to interact with.
 
@@ -107,7 +107,7 @@ This question is classified in this type because it is answered through what the
 _4. Can I release my stress through calm or fun activities?_  
 This question is classified in this type because it is answered through what the app will show and have in it for the user to interact with.
 
-### Type 3 (3 questions)
+### Type 3  
 _1. How frequently is the guided breathing feature used?_  
 This question is classified in this type because it involves the frequency of usage of a feature in the app, so that the developer team can improve the feature for the users interacting with it.
 
@@ -119,13 +119,13 @@ This question is classified in this type because it analyzes the frequency of us
 
 _4. ---?_
 
-### Type 4 (1 question)
+### Type 4 
 _1. During which weeks of the semester is usage most frequent, grouped by the student's major?_  
 This question was classified in this type because the information collected interests educational institutions and is useful for them when focusing their efforts on mental health care based on usage data.
 
 _2. ---?_
 
-### Type * (1 question)
+### Type *  
 _1. What are the features/functionalities that help the user the most?_  
 This question is classified in this type because it includes type 2 relating the questions of the users when it comes to their interaction with the app and type 3 relating to the usage of the features in the app.
 
@@ -143,27 +143,34 @@ _2. ---?_
 
 ---
 
-### Functional scenario--Breathing Exercise for Stressful Moments
+### -Breathing Exercise for Stressful Moments
 
 Sofia, a student experiencing this problem, has 10 free minutes between classes and feels her anxiety rising due to an upcoming exam. To quickly calm down without complicated steps, she opens the app using the shortcut on her home screen, without needing to log in since her session is already active. Without navigating through menus, she taps directly on the 2-minute guided breathing activity. The app shows her a relaxing animation and vibrates gently at the end of each breathing cycle. When finished, it asks her how she feels. This scenario is important because the brief, stressful moments between classes are one of the few times students have to take care of their mental well-being, so the app should be helpful in those moments, quickly and easily.
 
----
 
-### Functional scenario--Helping a Friend in Crisis
+
+### -Helping a Friend in Crisis
 
 Daniel, a supportive friend, receives a message from a friend who sounds very distressed and doesn't know what to say. Looking for clear guidance on how to support his friend without making things worse, he opens the app and taps the information cards. The app shows you concrete steps and suggested phrases, and at the end, it offers the option to directly share a link to professional support resources with your friend. It also accompanies your friend and uses some of the strategies you read in the app. This scenario is important because friends who provide support often feel unprepared and afraid of saying something inappropriate, so the app should offer immediate and practical guidance, as well as a safe way to seek professional help when needed.
 
----
 
-### Functional scenario--Using the panic button during a panic attack
+
+### -Using the panic button during a panic attack
 
 Camila is a student who struggles with stress and difficult mental-health situations. She starts having a panic attack alone in her room and can barely use her phone normally. She just needs to reach someone from her support network, fast and without complicated steps. She opens the app and sees the panic button right on the home screen. She taps it once, and the app calls her trusted contact immediately, while showing a short breathing prompt on screen while the call connects. This matters because in an emergency, every extra tap adds risk, so the app needs to get her help with just one action.
 
----
 
-### Functional scenario--Building a self-care streak
+
+### -Building a self-care streak
 
 Germán is a student who knows good self-care strategies but struggles to keep them up. He has done a short breathing exercise every day for the past five days. He wants to see his progress so he stays motivated to keep going. When he opens the app on day six, the home screen shows his current streak with a small celebration animation. He completes today's activity, the streak updates automatically. This matters because students who already know what helps often stop doing it if they can't see their progress, so the app needs to make that progress visible and rewarding.
+
+
+
+### -Overcoming panic attack with the self-care flashcard
+
+Camila, a student who is starting to have a panic attack, wants clear, simple guidance the moment anxiety starts, because she doesn't know where to begin. Camila starts feeling anxious while studying alone in the library and freezes, unsure of what to do next. She opens the app and taps the self-care flashcard feature. The app immediately shows her one short, concrete action to try (like breathing exercises), without asking her to choose from a long list of options. After she completes it, the app offers a second flashcard only if she wants to continue. Because when she is already overwhelmed and starting to go through this situation, too many choices increase stress or anxiety — the app needs to reduce decision-making to a single, guided next step.
+
 
 ---
 
