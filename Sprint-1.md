@@ -179,6 +179,17 @@ Germán is a student who knows good self-care strategies but struggles to keep t
 Lucia, a student who is starting to have a panic attack, wants clear, simple guidance the moment anxiety starts, because she doesn't know where to begin. Camila starts feeling anxious while studying alone in the library and freezes, unsure of what to do next. She opens the app and taps the self-care flashcard feature. The app immediately shows her one short, concrete action to try (like breathing exercises), without asking her to choose from a long list of options. After she completes it, the app offers a second flashcard only if she wants to continue. Because when she is already overwhelmed and starting to go through this situation, too many choices increase stress or anxiety — the app needs to reduce decision-making to a single, guided next step.
 
 
+
+### -Rating an information card after use
+
+Laura, a student exploring the app’s content for the first time, reads an information sheet on how to recognize the early signs of burnout. As she explores each sheet, Laura has the option to “like” or “dislike” it. She selects the option indicating approval, and the app discreetly stores this feedback without interrupting her workflow. Over time, this rating data helps the team identify which cards truly help students and which ones aren’t read or are marked as unhelpful. This is important because gathering feedback without creating friction is essential for improving content relevance, while respecting students’ limited time and attention.
+
+
+
+### -Customizing an emergency protocol
+
+Sara is a student with anxiety who knows that generic advice doesn't always work for her specific triggers. She goes into the app's emergency protocol settings and finds a default step-by-step protocol already in place, based on psychological first aid guidelines. Instead of using it as is, she edits it: she reorders the steps so that listening to a specific calming playlist comes before the breathing exercise. She saves the changes. The next time she opens the emergency protocol flow during a stressful moment, the app follows her customized protocol instead of the default one. This matters because a single generic protocol doesn't work equally well for everyone, so the app needs to let students adapt trusted guidance to what actually helps them, without losing the safety net of a solid default for those who don't customize it.
+
 ---
 
 ## 9. Quality Scenarios
