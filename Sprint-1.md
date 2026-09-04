@@ -247,3 +247,26 @@ Sara is a student with anxiety who knows that generic advice doesn't always work
 * **System reaction to the changes in the context:** The app immediately ends the user's session, deletes their personal data and activity history, and keeps only anonymous, aggregated stats that can't be traced back to them.
   
 ---
+### Quality scenario--High simultaneous usage during exam week
+
+* **Scenario name:** High simultaneous usage during exam week.
+
+* **Quality attributes involved in the scenario:** Scalability, Performance.
+
+* **App status and context:** It is the final week of the semester, and thousands of students across the university are opening the app at similar times to use breathing exercises and check their support resources.
+
+* **Changes in the context:** The number of concurrent users spikes far above the app's typical daily load.
+
+* **System reaction to the changes in the context:** The application prioritizes serving locally cached content and core offline features (breathing exercises, panic button) without delay, while non-critical requests to the Context Data Service are queued and processed as server capacity allows, ensuring no student experiences a slowdown during time-sensitive features.
+
+---
+### Quality scenario--Accessibility for a student with limited motor precision during a panic attack
+* **Scenario name:** Accessibility for a student with limited motor precision during a panic attack.
+
+* **Quality attributes involved in the scenario:** Usability, Accessibility.
+
+* **App status and context:** A student is experiencing a panic attack, and their hands are shaking, making it difficult to tap small or precisely placed buttons.
+
+* **Changes in the context:** The student repeatedly mistaps or fails to hit the intended button on the first few attempts.
+
+* **System reaction to the changes in the context:** The app detects the pattern of failed taps near the panic button's location and automatically enlarges the tap target area and increases spacing from nearby elements, allowing the student to successfully activate the panic button on a subsequent attempt without needing precise accuracy.
