@@ -31,7 +31,7 @@ Our proposed solution is a mobile application that helps university students inc
 
 ## 4. Personas
 
-### Persona 1 – Users who are or want to be informed but don't know how to act
+### Persona 1 – Users who are or want to be informed but don't know how to act. 
 ![Persona 1](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/PersonaCluster1.png)
 
 
