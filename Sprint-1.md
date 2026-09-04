@@ -58,6 +58,8 @@ Our value proposition is to offer university students, and those supporting them
 
 ### Analytics Persona – Student Support Staff — Decanatura de Estudiantes
 ![Analytics Persona](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%201/MS4-2_Analytics_Persona.png)
+
+
 ---
 
 ## 5. Empathy Maps
@@ -189,13 +191,23 @@ Laura, a student exploring the app’s content for the first time, reads an info
 
 Sara is a student with anxiety who knows that generic advice doesn't always work for her specific triggers. She goes into the app's emergency protocol settings and finds a default step-by-step protocol already in place, based on psychological first aid guidelines. Instead of using it as is, she edits it: she reorders the steps so that listening to a specific calming playlist comes before the breathing exercise. She saves the changes. The next time she opens the emergency protocol flow during a stressful moment, the app follows her customized protocol instead of the default one. This matters because a single generic protocol doesn't work equally well for everyone, so the app needs to let students adapt trusted guidance to what actually helps them, without losing the safety net of a solid default for those who don't customize it.
 
+
+
 ### -Writing in the Private Journal
 
 Juan is a university student who feels overwhelmed after a week with many assignments and exams. He wants to express what he is thinking, but he is not ready to talk to someone else. He opens the app, goes to the private journal, and writes about the situations that are causing him stress. The app saves the entry in his journal so he can read it again later. This gives Juan a private space to express and organize his thoughts without feeling judged.
 
+
+
 ### -Doing an Activity After Receiving a Reminder
 
 Daniela is a university student who often forgets to take care of herself when she has many assignments. During a break between classes, she receives a daily reminder from the app to complete a well-being activity. She opens the notification, looks at the available short activities, and chooses one. The app shows her the instructions, and Daniela follows them until she finishes the activity. This helps her include a small self-care activity in her day, even when she does not have much free time.
+
+
+
+### -Reviewing tendencies before a wellness campaign
+
+The Deca, an area that has direct intrest in student's well-being, wants to see aggregated, anonymized tendencies in student engagement and mood to decide where to focus the university's next wellness campaign. A week before finals, the coordinator logs into the analytics dashboard from her laptop. She filters engagement data by department and time period, and sees a spike in mood check-ins reporting stress in the engineering department during exam weeks. She exports the summary to share with the student wellness office. This because program decisions need to be based on real usage patterns, not assumptions, and the coordinator needs an accessible, non-invasive way to view trends without ever seeing individual student data.
 
 ---
 
