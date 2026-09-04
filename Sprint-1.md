@@ -20,6 +20,20 @@ Our proposed solution is a mobile application that helps university students inc
 ---
 
 ## 2. PAS – Problems, Alternatives & Solutions
+|No.|Problem | Alternative | Solution |
+|---|---|---|---|
+|1| Some students stop doing activities that help them feel better when they have many assignments, exams, or deadlines. | They try to organize their time better, listen to music, meditate, exercise when they can, or simply stop these activities to focus on their studies. | The app offers short well-being activities, such as breathing exercises, personalized activities, and reminders, so students can do them when they have time. |
+|2|When some students feel very stressed or overwhelmed, they do not always know what to do or who to ask for help. | They try to deal with it on their own, talk to friends. | The app offers reliable well-being information, access to university support resources, and an option to contact a trusted person when needed. |
+|3|A student has an anxiety attack due to the load of work in university | The student stops working on what they are doing and go for a walk for a few minutes. | The app shows the student some recommendations such as stop working on what they are doing and make guided breathing exercises, wash their hands with cold water and distract their mind with soft sounds or music to release stress.|
+|4|A student does not know how to help a friend that's having a panic attack.| They try to find information about how to help on the internet or go to find help from usually someone older like a teacher or and psychologist.|The app shows the recommended steps to follow when reacting to this situations. Also has relevant information and strategies based on the psychological first aid protocol so that the user has immediately access to reliable and certificated information to correctly respond to the situation. | 
+|5|Students do not know how to control their breathing under stress situations.| They try without success to calm down and slow their breathing.|The app has a feature completely dedicated to guided breathing exercises that follow the strategies recommended by doctors and psychologist, this way the user does not make an extra effort to find a strategy for this situation on their own and reduces the probability of getting worse or fainting. |
+|6|Students tend to forget to regularly practice self-care habits.| They try to practice the habit that they eventually remember or they pospone the activity which usually ends up undone.| The app has a functionality that provides the user notifications about daily habits that constantly reminds them to implement self-care and gives strategies to successfully combine their student’s schedule with these activities.|
+|7|Some students feel guilty for resting or taking pauses because they believe they should be studying instead; therefore, they keep working through exhaustion.|They keep working despite feeling tired, try taking short breaks but end up cutting them off early, or feel bad when they actually rest.|The app presents well-being activities as short actions (of a few minutes) with a defined purpose so students can perceive rest as a valid use of their time instead of a waste.|
+|8|Some students who are far from their family feel they don't have anyone to talk to when feeling overwhelmed.|They call or message family and friends back home despite the time difference, or they isolate themselves when these people aren't available.|The app offers quick access to well-being resources and the option of contacting a trusted person, providing students with somewhere to turn even when their usual network isn't available.|
+|9| The students tend to forget to reach a streak of well being activities. | Having an analog agenda where they can mark every time they make a wellness activity. | The app register every time the user makes an activity in order to have a record of the activities, also this tracking motivates students to be consistent and improve habits.|
+|10| The students don't know which physical activities should do regarding to their wellbeing. | They can look for trainers that can make a personal set of physical activities. | The app have a set of activities and suggestions that settle to the user own routines, time available and preferences.|
+|11| A student who is starting to experience a panic attack is not able to call someone for help because he can not interact with their phone normally and execute the same amount of steps as if he wasn’t in this situation.| The student usually tries to handle the situation on their own because asking anyone else near them does not give them trust.| The app has the functionality to set a panic button that gives easy access to call a close person in their support network when this situations happen. Also, one of the app's purpose is to generate awareness in the community, increasing the knowledge about how to respond to this situation, empathy and willingness to help others, this way it will be safer and more reliable to ask for help from anyone nearby.|
+|12| Students frequently don’t know how to prevent panic or anxiety attacks when they know the are under a lot of pressure.| They end up trying to calm themselves wrongly and dealing with a more complicated situation that affects directly their well-being at campus.| The app has different features that include reliable information about self-care and strategies to prevent this situation, how to identify and act before it starts and how to correctly respond to one in case the situation has already progressed.|
 
 
 ---
@@ -27,6 +41,8 @@ Our proposed solution is a mobile application that helps university students inc
 ## 3. Context Canvas
 
 ![ContextCanvas](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%201/ContexCanvas%20(1).png)
+
+
 ---
 
 ## 4. Personas
