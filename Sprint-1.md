@@ -51,13 +51,19 @@ Our proposed solution is a mobile application that helps university students inc
 ![EmpathyMap - Marlon](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/EmpathyMap.png)
 
 ---
-### Empathy Map – [Persona/Problem]
+### Empathy Map 2 – [Persona/Problem]
 ---
-### Empathy Map – [Persona/Problem]
----
-### Empathy Map – [Persona/Problem]
+### Empathy Map 3 – Maria, Student and sister of who struggles with mental-health in campus
+![EmpathyMap - Laura](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/Empathy%20Map%20-%20Laura.png)
 
 ---
+### Empathy Map 4 – [Persona/Problem]
+---
+### Empathy Map 5 – [Persona/Problem]
+---
+### Empathy Map 6 – [Persona/Problem]
+---
+
 
 ## 6. Business Questions
 
