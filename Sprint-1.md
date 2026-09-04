@@ -169,13 +169,13 @@ Germán is a student who knows good self-care strategies but struggles to keep t
 
 ### -Overcoming panic attack with the self-care flashcard
 
-Camila, a student who is starting to have a panic attack, wants clear, simple guidance the moment anxiety starts, because she doesn't know where to begin. Camila starts feeling anxious while studying alone in the library and freezes, unsure of what to do next. She opens the app and taps the self-care flashcard feature. The app immediately shows her one short, concrete action to try (like breathing exercises), without asking her to choose from a long list of options. After she completes it, the app offers a second flashcard only if she wants to continue. Because when she is already overwhelmed and starting to go through this situation, too many choices increase stress or anxiety — the app needs to reduce decision-making to a single, guided next step.
+Lucia, a student who is starting to have a panic attack, wants clear, simple guidance the moment anxiety starts, because she doesn't know where to begin. Camila starts feeling anxious while studying alone in the library and freezes, unsure of what to do next. She opens the app and taps the self-care flashcard feature. The app immediately shows her one short, concrete action to try (like breathing exercises), without asking her to choose from a long list of options. After she completes it, the app offers a second flashcard only if she wants to continue. Because when she is already overwhelmed and starting to go through this situation, too many choices increase stress or anxiety — the app needs to reduce decision-making to a single, guided next step.
 
 
 ---
 
 ## 9. Quality Scenarios
----
+
 
 ### Quality scenario--Poor connectivity during activity
 
