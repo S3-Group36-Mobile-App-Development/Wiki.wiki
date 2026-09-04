@@ -43,7 +43,9 @@ Our proposed solution is a mobile application that helps university students inc
 ## 5. Empathy Maps
 
 
-### Empathy Map – [Persona/Problem]
+### Empathy Map 1 – Student who has little information but doesn't know how to act
+![EmpathyMap - Marlon](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/EmpathyMap.png)
+
 ---
 ### Empathy Map – [Persona/Problem]
 ---
@@ -65,15 +67,12 @@ Our proposed solution is a mobile application that helps university students inc
 ## 8. Functional Scenarios
 
 ### Functional scenario 1:
-**1. Breathing exercise during a stressful moment - Sofía (Student Experiencing the Problem)**. 
 
-* Sofia is between classes, with 10 free minutes, and she feels her exam anxiety rising. She opens the app from the quick access on the home screen (no extra login required, since she was already logged in). Without navigating through menus, she swipes directly to the 2-minute guided breathing activity. The app displays a calming animation and vibrates gently at the end of each breath cycle. When she finishes, the app asks her how she feels.
 
 ---
 
 ## 9. Quality Scenarios
 
---
 |||
 |---|---|
 |**Scenario name**||
