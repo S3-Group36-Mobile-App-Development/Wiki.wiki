@@ -86,13 +86,50 @@ Our proposed solution is a mobile application that helps university students inc
 
 ---
 
-
 ## 6. Business Questions
+
+### Type 1 (1 question)
+_1. What screen has the highest crash rate in the app's navigation flow?_  
+This question is classified in this type because it is related to crashes and telemetry of the app.
+
+### Type 2 (4 questions)
+_1. How can I respond correctly to attend a psychological emergency?_  
+This question is classified in this type because it is answered through what the app will show and have in it for the user to interact with.
+
+_2. Where can I found advices or recommended habits to care for my mental health?_  
+This question is classified in this type because it is answered through what the app will show and have in it for the user to interact with.  
+
+_3. How can I quickly contact someone for help when I'm struggling?_  
+This question is classified in this type because it is answered through what the app will show and have in it for the user to interact with.  
+
+_4. Can I release my stress through calm or fun activities?_  
+This question is classified in this type because it is answered through what the app will show and have in it for the user to interact with.
+
+
+### Type 3 (3 questions)
+_1. How frequently is the guided breathing feature used?_  
+This question is classified in this type because it involves the frequency of usage of a feature in the app, so that the developer team can improve the feature for the users interacting with it.
+
+_2. Does the user truly completes the daily check every single day?_  
+This question is classified in this type because it refers to verifying whether the feature of the daily check is fulfilling its purpose.
+
+_3. How long does the user listen to an audio clip during each session?_  
+This question is classified in this type because it analyzes the frequency of usage of the audios on the app, so that the developer team can understand and search for more, different or longer audios to display for the users interacting with them.
+
+### Type 4 (1 question)
+_1. During which weeks of the semester is usage most frequent, grouped by the student's major?_  
+This question was classified in this type because the information collected interests educational institutions and is useful for them when focusing their efforts on mental health care based on usage data.
+
+### Type * (1 question)
+_1. What are the features/functionalities that help the user the most?_  
+This question is classified in this type because it includes type 2 relating the questions of the users when it comes to their interaction with the app and type 3 relating to the usage of the features in the app.
 
 
 ---
 
 ## 7. VD Map 
+
+<img width="1094" height="1417" alt="VD - Mapa" src="https://github.com/user-attachments/assets/4ce2c94e-bdc1-4d4e-b303-e4fd45f4c79e" />
 
 ---
 
