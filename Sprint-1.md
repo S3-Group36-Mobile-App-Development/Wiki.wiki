@@ -90,7 +90,7 @@ Our value proposition is to offer university students, and those supporting them
 _1. What screen has the highest crash rate in the app's navigation flow?_  
 This question is classified in this type because it is related to crashes and telemetry of the app.
 
-_2. How long does it take to make the call after pressing the option?_
+_2. How long does it take to make the call after pressing the option?_  
 This question is classified in this type because it relates to the application's response time.
 
 ### Type 2 
@@ -116,21 +116,21 @@ This question is classified in this type because it refers to verifying whether 
 _3. How long does the user listen to an audio clip during each session?_  
 This question is classified in this type because it analyzes the frequency of usage of the audios on the app, so that the developer team can understand and search for more, different or longer audios to display for the users interacting with them.
 
-_4. Which information cards have the lowest usefulness ratings?_
+_4. Which information cards have the lowest usefulness ratings?_  
 This question falls into this category because it allows us to identify what type of information is most useful to users based on their own ratings, allowing us to optimize the information provided in the app and determine how it can be enhanced.
 
 ### Type 4 
 _1. During which weeks of the semester is usage most frequent, grouped by the student's major?_  
 This question was classified in this type because the information collected interests educational institutions and is useful for them when focusing their efforts on mental health care based on usage data.
 
-_2. Which majors experience the most anxiety and stress during the semester?_
+_2. Which majors experience the most anxiety and stress during the semester?_  
 This question was categorized in this type because the information obtained is of interest to institutions of higher education and is useful for them when focusing their efforts on mental health care based on usage data.
 
 ### Type *  
 _1. What are the features/functionalities that help the user the most?_  
 This question is classified in this type because it includes type 2 relating the questions of the users when it comes to their interaction with the app and type 3 relating to the usage of the features in the app.
 
-_2. Who is most likely to answer emergency calls?_
+_2. Who is most likely to answer emergency calls?_  
 This question combines Type 4 because the user is the primary beneficiary of the information, as it allows them to prioritize their emergency contacts based on past activity. In this sense, it is also related to Type 2.
 
 ---
