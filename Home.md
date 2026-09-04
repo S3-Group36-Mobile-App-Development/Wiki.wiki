@@ -9,7 +9,7 @@
 - Germán Jiménez - 201817214
 - Alejandro Celis - 201816654
 
-## Micro Sprints
+## Micro Sprints (S1)
 
 - [[MS2]]
 - [[MS3]]
