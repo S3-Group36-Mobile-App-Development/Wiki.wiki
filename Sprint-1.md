@@ -161,12 +161,6 @@ Camila is a student who struggles with stress and difficult mental-health situat
 
 ---
 
-### Functional scenario--Using the panic button during a panic attack
-
-Camila is a student who struggles with stress and difficult mental-health situations. She starts having a panic attack alone and can barely use her phone normally. She just needs to reach someone from her support network, fast and without complicated steps. She opens the app and sees the panic button right on the home screen. She taps it once, and the app calls her trusted contact immediately, while showing a short breathing prompt on screen while the call connects. This matters because in an emergency, every extra tap adds risk, so the app needs to get her help with just one action.
-
----
-
 ### Functional scenario--Building a self-care streak
 
 Germán is a student who knows good self-care strategies but struggles to keep them up. He has done a short breathing exercise every day for the past five days. He wants to see his progress so he stays motivated to keep going. When he opens the app on day six, the home screen shows his current streak with a small celebration animation. He completes today's activity, the streak updates automatically. This matters because students who already know what helps often stop doing it if they can't see their progress, so the app needs to make that progress visible and rewarding.
@@ -213,5 +207,18 @@ Germán is a student who knows good self-care strategies but struggles to keep t
 * **Changes in the context:** The connection is weak or unstable, and any delay could make the situation worse.
 
 * **System reaction to the changes in the context:** The app first tries to call directly; if that fails within a few seconds, it automatically sends an SMS with the student's situation and last known location instead, so help reaches someone quickly no matter the connection.
+  
+---
+### Quality scenario--Data privacy when a user deletes their account
+
+* **Scenario name:** Data privacy when a user deletes their account.
+
+* **Quality attributes involved in the scenario:** Security, Privacy.
+
+* **App status and context:** A student who has used the app for months, logging mood check-ins and journal entries, decides to delete their account after graduating.
+
+* **Changes in the context:** The user expects their data to actually be gone, not left sitting on university servers.
+
+* **System reaction to the changes in the context:** The app immediately ends the user's session, deletes their personal data and activity history, and keeps only anonymous, aggregated stats that can't be traced back to them.
   
 ---
