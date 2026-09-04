@@ -64,6 +64,10 @@
 
 ## 8. Functional Scenarios
 
+### Functional scenario 1:
+**1. Breathing exercise during a stressful moment - Sofía (Student Experiencing the Problem)**. 
+
+* Sofia is between classes, with 10 free minutes, and she feels her exam anxiety rising. She opens the app from the quick access on the home screen (no extra login required, since she was already logged in). Without navigating through menus, she swipes directly to the 2-minute guided breathing activity. The app displays a calming animation and vibrates gently at the end of each breath cycle. When she finishes, the app asks her how she feels.
 
 ---
 
