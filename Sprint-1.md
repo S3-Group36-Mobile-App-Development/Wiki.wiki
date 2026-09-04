@@ -15,7 +15,7 @@ Our proposed solution is a mobile application that helps university students inc
 
 
 **Value proposal:**
-
+Our value proposition is to offer university students, and those supporting them, an accessible, reliable, and user-friendly mobile tool to manage academic stress, develop consistent self-care habits, and respond effectively to moments of anxiety or emotional crisis. Unlike the scattered information found online or wellness apps that can feel generic, clinical, or difficult to integrate into daily life, our solution combines short, personalized activities, guided breathing exercises, practical mental health information, progress tracking, and quick access to trusted contacts and university support resources into a warm, intuitive experience. This enables students to receive helpful guidance when they need it, build healthier routines, and be better prepared to care for themselves and support others.
 
 ---
 
