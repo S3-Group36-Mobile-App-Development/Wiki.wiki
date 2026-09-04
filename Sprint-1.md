@@ -98,9 +98,13 @@ Our proposed solution is a mobile application that helps university students inc
 
 ## 8. Functional Scenarios
 
+---
+
 ### Functional scenario--Breathing Exercise for Stressful Moments
 
 Sofia, a student experiencing this problem, has 10 free minutes between classes and feels her anxiety rising due to an upcoming exam. To quickly calm down without complicated steps, she opens the app using the shortcut on her home screen, without needing to log in since her session is already active. Without navigating through menus, she taps directly on the 2-minute guided breathing activity. The app shows her a relaxing animation and vibrates gently at the end of each breathing cycle. When finished, it asks her how she feels. This scenario is important because the brief, stressful moments between classes are one of the few times students have to take care of their mental well-being, so the app should be helpful in those moments, quickly and easily.
+
+---
 
 ### Functional scenario--Helping a Friend in Crisis
 
@@ -111,29 +115,31 @@ Daniel, a supportive friend, receives a message from a friend who sounds very di
 ---
 
 ## 9. Quality Scenarios
+---
 
 ### Quality scenario--Poor connectivity during activity
 
-**Scenario name:** Poor connectivity during activity.
+* **Scenario name:** Poor connectivity during activity.
 
-**Quality attributes involved in the scenario:** Eventual connectivity, Resilience.
+* **Quality attributes involved in the scenario:** Eventual connectivity, Resilience.
 
-**App status and context:** The user is in a university basement, performing a 5-minute mindfulness activity.
+* **App status and context:** The user is in a university basement, performing a 5-minute mindfulness activity.
 
-**Changes in the context:** The internet connection is completely lost mid-activity.
+* **Changes in the context:** The internet connection is completely lost mid-activity.
 
-**System reaction to the changes in the context:** The application continues the activity without interruption, as it does not depend on a real-time server. It saves progress locally and automatically synchronizes with the Context Data Service in the background once connectivity is restored, without the user having to repeat anything.  
+* **System reaction to the changes in the context:** The application continues the activity without interruption, as it does not depend on a real-time server. It saves progress locally and automatically synchronizes with the Context Data Service in the background once connectivity is restored, without the user having to repeat anything.  
 
-
+---
 ### Quality scenario--User declines data-saving permission during onboarding
 
-**Scenario name:** User declines data-saving permission during onboarding.
+* **Scenario name:** User declines data-saving permission during onboarding.
 
-**Quality attributes involved in the scenario:** Security, Privacy.
+* **Quality attributes involved in the scenario:** Security, Privacy.
 
-**App status and context:** A new user is going through onboarding for the first time and reaches the screen asking for permission to save their mood and activity history to their account.
+* **App status and context:** A new user is going through onboarding for the first time and reaches the screen asking for permission to save their mood and activity history to their account.
 
-**Changes in the context:** The user declines the permission, preferring to use the app without their data being stored or synced.
+* **Changes in the context:** The user declines the permission, preferring to use the app without their data being stored or synced.
 
-**System reaction to the changes in the context:** The application immediately respects the choice: it disables calls to the User Account Service and the Context Data Service for that session, keeps all activity data only in local in-memory storage, which is erased when the application is closed, and allows the user to access all main features without affecting functionality; however, they will not be able to access features that require their data.
+* **System reaction to the changes in the context:** The application immediately respects the choice: it disables calls to the User Account Service and the Context Data Service for that session, keeps all activity data only in local in-memory storage, which is erased when the application is closed, and allows the user to access all main features without affecting functionality; however, they will not be able to access features that require their data.
+  
 ---
