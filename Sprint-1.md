@@ -49,12 +49,12 @@ Our value proposition is to offer university students, and those supporting them
 ### Persona 1 – Users who are or want to be informed but don't know how to act. 
 ![Persona 1](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/PersonaCluster1.png)
 
-
 ### Persona 2: Users who are vulnerable to struggle with stress and difficult situations related to mental-health
 ![Persona 2](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/98b506fbe894f7bedf01b402ccfbf96b67268c57/Micro%20Sprints/Micro%20Sprint%203/Person%20-%20Estefania.png)
 
 
-### Persona 3 – [Name]
+### Persona 3: Users who are close to people that may struggle but have no information nor tools to help correctly
+![Persona 3](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/8f0fb39ac3a3558a7aae3c0cbb53fb1c7ffd737d/Micro%20Sprints/Micro%20Sprint%203/MS3-6%20Persona%203.png)
 
 ### Analytics Persona – Student Support Staff — Decanatura de Estudiantes
 ![Analytics Persona](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%201/MS4-2_Analytics_Persona.png)
