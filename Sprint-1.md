@@ -284,7 +284,7 @@ The Deca, an area that has direct intrest in student's well-being, wants to see 
 * **System reaction to the changes in the context:** The app detects the pattern of failed taps near the panic button's location and automatically enlarges the tap target area and increases spacing from nearby elements, allowing the student to successfully activate the panic button on a subsequent attempt without needing precise accuracy.
 
 ---
-### Quality scenario — Reminders that are not annoying
+### Quality scenario--Reminders that are not annoying
 
 * **Scenario name:** Reminders that are not annoying.
 
@@ -297,7 +297,7 @@ The Deca, an area that has direct intrest in student's well-being, wants to see 
 * **System reaction:** The app does not send the same notification again and waits until the next scheduled reminder. Germán can still open the app and do an activity whenever he wants.
 
 ---
-### Quality scenario — Privacy when filtering analytics data
+### Quality scenario--Privacy when filtering analytics data
 
 * **Scenario name:** Privacy when filtering analytics data.
 
