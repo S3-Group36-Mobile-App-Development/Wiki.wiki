@@ -314,16 +314,15 @@ Esteban knows that physical activity is really important to wellness but he has 
 
 --
 
-### Scenario 9 - Traffic spike during finals week
+### Scenario 9 – Growing historical data slows down progress view
 
 * **Quality attributes:** Scalability, Performance
 
-* **App status and context:** It's the first day of finals week, and thousands of students across campus open the app within the same hour to log a mood check-in.
+* **App status and context:** A student has been using the app consistently for 8 months, accumulating hundreds of mood check-ins and completed activities in their history.
 
-* **Changes in the context:** The backend receives a sudden, sustained spike in concurrent write requests to the Context Data Service.
+* **Changes in the context:** The student opens the "Progress" screen to see their wellness trends over time, requiring the app to load and render months of accumulated historical data.
 
-* **System reaction:** The backend queues and batches incremental writes instead of processing each one synchronously, auto-scales the affected service, and the mobile app shows an optimistic local confirmation to the user immediately, even if the server-side write is still processing.
-
+* **System reaction:** Instead of loading the full history at once, the app paginates the data and only fetches recent entries first (in the last 30 days), lazy-loading older records as the user scrolls back, and the Context Data Service pre-aggregates monthly summaries server-side so trend charts render instantly without recalculating from raw data every time.
 --
 
 ### Scenario 10 - Displaying Content in the User's Preferred Language
