@@ -287,16 +287,24 @@ The Deca, an area that has direct intrest in student's well-being, wants to see 
 ### Quality scenario — Reminders that are not annoying
 
 * **Scenario name:** Reminders that are not annoying.
+
 * **Quality attributes involved:** Usability.
+
 * **App status and context:** Germán has a daily reminder enabled because he sometimes forgets to do his self-care activities. He is studying for his exams when the notification appears.
+
 * **Changes in the context:** Germán is busy, so he dismisses the notification and continues studying.
+
 * **System reaction:** The app does not send the same notification again and waits until the next scheduled reminder. Germán can still open the app and do an activity whenever he wants.
 
 ---
 ### Quality scenario — Privacy when filtering analytics data
 
 * **Scenario name:** Privacy when filtering analytics data.
+
 * **Quality attributes involved:** Privacy, Security.
+
 * **App status and context:** A member of the Student Support Staff is checking anonymous information about students’ moods and use of the app.
+
 * **Changes in the context:** The staff member filters the information by department and date, and only a few students appear in the results.
+
 * **System reaction:** The dashboard only shows group results. It does not show names, individual answers, or information that could identify a student.
