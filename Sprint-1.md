@@ -360,3 +360,5 @@ Esteban knows that physical activity is really important to wellness but he has 
 * **System reaction to the changes in the context:** The app continuously auto-saves draft inputs in secure local temporary storage; upon relaunching, it detects the ungraceful exit, seamlessly restores the unsaved text, and presents a non-intrusive prompt allowing the user to resume right where they left off.
 
 ## 10. Ethics video
+https://youtu.be/rNSrV4ayvpE
+
