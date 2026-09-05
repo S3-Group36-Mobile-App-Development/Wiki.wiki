@@ -77,7 +77,9 @@ Our value proposition is to offer university students, and those supporting them
 ### Empathy Map 4 – Student experiencing academic stress wanting to manage their well-being
 ![Empathy Map - Leonardo](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%203/wellnes%20made%20fun%20em.png)
 
-### Empathy Map 5 – [Persona/Problem]
+### Empathy Map 5 – Natalia, Student who is well informed and knows strategies, but hasn´t been able to put it in practice
+<img width="2041" height="1959" alt="image" src="https://github.com/user-attachments/assets/f7555bb8-8000-4193-88fe-d48565adc36a" />
+
 
 ### Empathy Map 6 – Student who has close friends who experience these situations
 ![EmpathyMap - Alejandro](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/11fde92db7f25af6b4b88557e13ca2f22e983395/Micro%20Sprints/Micro%20Sprint%203/MS3-6%20Empathy%20Map%20-%20Alejandro.png)
