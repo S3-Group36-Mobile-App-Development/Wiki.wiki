@@ -338,7 +338,14 @@ Esteban knows that physical activity is really important to wellness but he has 
 
 --
 
-### Scenario 11 - Name
+### Scenario 11 - Changing the color palette for users with color blindness
+* **Quality attributes involved in the scenario:** Usability, Accessibility.
+
+* **App status and context:** A student has color blindness and cannot distinguish the colors on the buttons and the use of the app gets harder.
+
+* **Changes in the context:** The student activates the color blindness option in the settings.
+
+* **System reaction to the changes in the context:** The app detects the change and the buttons and colors in the labels so the palette can be easily distinguish for the user.
 
 --
 
