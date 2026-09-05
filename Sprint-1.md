@@ -207,9 +207,7 @@ The Deca, an area that has direct intrest in student's well-being, wants to see 
 ## 9. Quality Scenarios
 
 
-### Quality scenario--Poor connectivity during activity
-
-* **Scenario name:** Poor connectivity during activity.
+### Scenario 1 - Poor connectivity during activity
 
 * **Quality attributes involved in the scenario:** Eventual connectivity, Resilience.
 
@@ -219,10 +217,8 @@ The Deca, an area that has direct intrest in student's well-being, wants to see 
 
 * **System reaction to the changes in the context:** The application continues the activity without interruption, as it does not depend on a real-time server. It saves progress locally and automatically synchronizes with the Context Data Service in the background once connectivity is restored, without the user having to repeat anything.  
 
----
-### Quality scenario--User declines data-saving permission during onboarding
-
-* **Scenario name:** User declines data-saving permission during onboarding.
+--
+### Scenario 2 - User declines data-saving permission during onboarding
 
 * **Quality attributes involved in the scenario:** Security, Privacy.
 
@@ -232,10 +228,9 @@ The Deca, an area that has direct intrest in student's well-being, wants to see 
 
 * **System reaction to the changes in the context:** The application immediately respects the choice: it disables calls to the User Account Service and the Context Data Service for that session, keeps all activity data only in local in-memory storage, which is erased when the application is closed, and allows the user to access all main features without affecting functionality; however, they will not be able to access features that require their data.
   
----
-### Quality scenario--Response time when triggering the panic button
+--
 
-* **Scenario name:** Response time when triggering the panic button.
+### Scenario 3 - Response time when triggering the panic button
 
 * **Quality attributes involved in the scenario:** Performance, Reliability.
 
@@ -245,10 +240,9 @@ The Deca, an area that has direct intrest in student's well-being, wants to see 
 
 * **System reaction to the changes in the context:** The app first tries to call directly; if that fails within a few seconds, it automatically sends an SMS with the student's situation and last known location instead, so help reaches someone quickly no matter the connection.
   
----
-### Quality scenario--Data privacy when a user deletes their account
+--
 
-* **Scenario name:** Data privacy when a user deletes their account.
+### Scenario 4 - Data privacy when a user deletes their account
 
 * **Quality attributes involved in the scenario:** Security, Privacy.
 
@@ -258,10 +252,9 @@ The Deca, an area that has direct intrest in student's well-being, wants to see 
 
 * **System reaction to the changes in the context:** The app immediately ends the user's session, deletes their personal data and activity history, and keeps only anonymous, aggregated stats that can't be traced back to them.
   
----
-### Quality scenario--High simultaneous usage during exam week
+--
 
-* **Scenario name:** High simultaneous usage during exam week.
+### Scenario 5 - High simultaneous usage during exam week
 
 * **Quality attributes involved in the scenario:** Scalability, Performance.
 
@@ -271,9 +264,9 @@ The Deca, an area that has direct intrest in student's well-being, wants to see 
 
 * **System reaction to the changes in the context:** The application prioritizes serving locally cached content and core offline features (breathing exercises, panic button) without delay, while non-critical requests to the Context Data Service are queued and processed as server capacity allows, ensuring no student experiences a slowdown during time-sensitive features.
 
----
-### Quality scenario--Accessibility for a student with limited motor precision during a panic attack
-* **Scenario name:** Accessibility for a student with limited motor precision during a panic attack.
+--
+
+### Scenario 6 - Accessibility for a student with limited motor precision during a panic attack
 
 * **Quality attributes involved in the scenario:** Usability, Accessibility.
 
@@ -283,10 +276,9 @@ The Deca, an area that has direct intrest in student's well-being, wants to see 
 
 * **System reaction to the changes in the context:** The app detects the pattern of failed taps near the panic button's location and automatically enlarges the tap target area and increases spacing from nearby elements, allowing the student to successfully activate the panic button on a subsequent attempt without needing precise accuracy.
 
----
-### Quality scenario--Reminders that are not annoying
+--
 
-* **Scenario name:** Reminders that are not annoying.
+### Scenario 7 - Reminders that are not annoying
 
 * **Quality attributes involved:** Usability.
 
@@ -296,8 +288,9 @@ The Deca, an area that has direct intrest in student's well-being, wants to see 
 
 * **System reaction:** The app does not send the same notification again and waits until the next scheduled reminder. Germán can still open the app and do an activity whenever he wants.
 
----
-### Quality scenario--Privacy when filtering analytics data
+--
+
+### Scenario 8 -Privacy when filtering analytics data
 
 * **Scenario name:** Privacy when filtering analytics data.
 
@@ -308,3 +301,15 @@ The Deca, an area that has direct intrest in student's well-being, wants to see 
 * **Changes in the context:** The staff member filters the information by department and date, and only a few students appear in the results.
 
 * **System reaction:** The dashboard only shows group results. It does not show names, individual answers, or information that could identify a student.
+
+--
+
+### Scenario 9 - Traffic spike during finals week
+
+* **Quality attributes:** Scalability, Performance
+
+* **App status and context:** It's the first day of finals week, and thousands of students across campus open the app within the same hour to log a mood check-in.
+
+* **Changes in the context:** The backend receives a sudden, sustained spike in concurrent write requests to the Context Data Service.
+
+* **System reaction:** The backend queues and batches incremental writes instead of processing each one synchronously, auto-scales the affected service, and the mobile app shows an optimistic local confirmation to the user immediately, even if the server-side write is still processing.
