@@ -358,3 +358,5 @@ Esteban knows that physical activity is really important to wellness but he has 
 * **Changes in the context:** An unexpected operating system memory clear causes the application to crash abruptly before the user taps "Save".
 
 * **System reaction to the changes in the context:** The app continuously auto-saves draft inputs in secure local temporary storage; upon relaunching, it detects the ungraceful exit, seamlessly restores the unsaved text, and presents a non-intrusive prompt allowing the user to resume right where they left off.
+
+## 10. Ethics video
