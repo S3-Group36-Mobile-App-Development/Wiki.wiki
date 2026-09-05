@@ -11,7 +11,7 @@ University students often experience stress, constant pressure and emotional dif
 **Proposed solution:**  
 Our proposed solution is a mobile application that helps university students incorporate mental wellness practices into their daily routines through short, intuitive, and personalized activities, while also providing guidance on obtaining professional support when needed and displaying important information about self-care. Also an app that will increase community awareness and will promote wellbeing, mental health care, support networks and community support.
 
-**Revenue model:**
+**Revenue model:**  
 We want to inprove the wellness of all our users so we propose an app with free access for the users so our proposed revenue model consist on two ways of raising funds. The first one consist on donations by the users how are happy with the application and want to contribute to the mantinance of the app, these donations are voluntary and arent required to have full access to the features of the app. The second way of rising funds is to sell the app to institutions that are interested in the wellness of their members. At first, we are interested on helping university students, so the first institutions we will aproach are universities, but this is not the limit for the app. We can aproach business that are interest on the wellness of their workers. For last, if the app is successfull we would be interested on reaching a deal with the goverment as a way of helping pubic policies. 
 
 **Value proposal:**  
@@ -204,6 +204,13 @@ Daniela is a university student who often forgets to take care of herself when s
 ### -Reviewing tendencies before a wellness campaign
 
 The Deca, an area that has direct intrest in student's well-being, wants to see aggregated, anonymized tendencies in student engagement and mood to decide where to focus the university's next wellness campaign. A week before finals, the coordinator logs into the analytics dashboard from her laptop. She filters engagement data by department and time period, and sees a spike in mood check-ins reporting stress in the engineering department during exam weeks. She exports the summary to share with the student wellness office. This because program decisions need to be based on real usage patterns, not assumptions, and the coordinator needs an accessible, non-invasive way to view trends without ever seeing individual student data.
+
+### -Messaging a friend how is not having a great day
+
+Juana is a university student who cares a lot about her friends. During a especially stressfull week, such a test week, realices that some of her friends are not having a great time and are on a lot of stress. She sends a motivational message through the app to her friends. This helps her to strengthen the friendship and it also helps Juana´s friends to know that there is a friend they can count on.
+
+### -Recomending physical activities that match with the users agenda
+Esteban knows that physical activity is really important to wellness but he has a busy agenda and cant find the time to do physical activity. He fills the physical preference survey in the app and shows his activities calendar to the app, base in these information the app recomends a physical activity that is on Esteban´s interest and that can fit in his agenda. This ways Esteban gets a customized recommendation to an activity that he can do to help inprove his wellbeing.
 
 ---
 
