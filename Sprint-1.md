@@ -313,3 +313,23 @@ The Deca, an area that has direct intrest in student's well-being, wants to see 
 * **Changes in the context:** The backend receives a sudden, sustained spike in concurrent write requests to the Context Data Service.
 
 * **System reaction:** The backend queues and batches incremental writes instead of processing each one synchronously, auto-scales the affected service, and the mobile app shows an optimistic local confirmation to the user immediately, even if the server-side write is still processing.
+
+--
+
+### Scenario 10 - Displaying Content in the User's Preferred Language
+
+* **Quality attributes:** Internationalization, Usability
+
+* **App status and context:** An exchange student whose phone's system language is set to French opens the application for the first time; the application currently only has content available in English and Spanish.
+
+* **Changes in the context:** The user opens the application and begins a guided breathing exercise, expecting the instructions and interface text to match their phone's language.
+
+* **System reaction:** The application detects the device's system language and, since French is not yet supported, uses English by default instead of displaying untranslated or multilingual text. It also displays a small notification informing the user that they can switch between currently supported languages in the settings.
+
+--
+
+### Scenario 11 - Name
+
+--
+
+### Scenario 12 - Name
