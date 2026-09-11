@@ -18,6 +18,6 @@
 ## Sprints
 - [[Sprint 1]]
 
-## Micro Sprints (S1)
+## Micro Sprints (S2)
 
 - [[MS6]]
