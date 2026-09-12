@@ -49,8 +49,9 @@ The reason these navigation tools were chosen is that we want to have personal m
 <img width="240" height="507" alt="image" src="https://github.com/user-attachments/assets/4e285727-5326-44bf-8666-39e7d176e174" />
 
 Then the navegation is base on cards, from the home users can access activities and information provided by the app.
-The reason is that this design is very intuitive, the colors and images used help the users to know which activities are available
+The reason is that this design is very intuitive, the colors and images used help the users to know which activities are available.
 
+<img width="337" height="727" alt="image" src="https://github.com/user-attachments/assets/3579b02f-9a38-432c-8653-02461f6ad6a8" />
 
 
 Also, we will implement a bottom navigation bar from which it would be easy to access the preference the home and the activities of the day.
