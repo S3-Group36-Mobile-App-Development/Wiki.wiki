@@ -9,9 +9,8 @@
 ## 2. UI/UX Design
 
 ### 2.1 Color Palette and Rationale
-| Color Palette | Justification |
-|--------------|---------------|
-| ![Color Palette][img] | This color palette was chosen with colors in mind that convey calm and are not stimulating to the user. Each color aligns with that purpose in its meaning:
+![Color Palette][img]
+This color palette was chosen with colors in mind that convey calm and are not stimulating to the user. Each color aligns with that purpose in its meaning:
 * Eucalyptus: Conveys serenity, freshness, and balance. As a subtle grayish green, it evokes a strong connection to nature, mental calm, renewal, and health.
 * Peach: Conveys warmth, optimism, and approachability. It is a welcoming and friendly color that evokes softness, sweetness, moderate joy, and a positive yet unoverwhelming energy.
 * Pistachio: Conveys vitality, originality, and freshness. As a brighter, yellowish green, it brings dynamism, creativity, youthfulness, and a sense of natural, healthy energy.
