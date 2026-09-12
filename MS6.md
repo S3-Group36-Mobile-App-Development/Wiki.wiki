@@ -17,11 +17,11 @@
 
 
 This color palette was chosen with colors in mind that transmit calm and are not stimulating to the user. Each color aligns with that purpose in its meaning:
-* Eucalyptus: Conveys serenity, freshness, and balance. As a subtle grayish green, it evokes a strong connection to nature, mental calm, renewal, and health.
-* Peach: Conveys warmth, optimism, and approachability. It is a welcoming and friendly color that evokes softness, sweetness, moderate joy, and a positive yet unoverwhelming energy.
-* Pistachio: Conveys vitality, originality, and freshness. As a brighter, yellowish green, it brings dynamism, creativity, youthfulness, and a sense of natural, healthy energy.
-* Ivory: Conveys elegance, purity, and sophistication. It is a softer and warmer alternative to pure white, evoking calm, understated luxury, timelessness, and minimalism.
-* Clay: Conveys stability, honesty, and comfort. As an earthy tone, it connects with roots, craftsmanship, and solidity, creating very welcoming, rustic, and organic atmosphere
+* **Eucalyptus:** Transmit serenity, freshness, and balance. As a subtle grayish green, it evokes a strong connection to nature, mental calm, renewal, and health.
+* **Peach:** Conveys warmth, optimism, and approachability. It is a welcoming and friendly color that evokes softness, sweetness, moderate joy, and a positive yet unoverwhelming energy.
+* **Pistachio:** Transmit vitality, originality, and freshness. As a brighter, yellowish green, it brings dynamism, creativity, youthfulness, and a sense of natural, healthy energy.
+* **Ivory:** Conveys elegance, purity, and sophistication. It is a softer and warmer alternative to pure white, evoking calm, understated luxury, timelessness, and minimalism.
+* **Clay:** Transmitstability, honesty, and comfort. As an earthy tone, it connects with roots, craftsmanship, and solidity, creating very welcoming, rustic, and organic atmosphere
 
 
 ### 2.2 Fonts
