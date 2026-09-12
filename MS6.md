@@ -38,7 +38,29 @@ This color palette was chosen with colors in mind that transmit calm and are not
 
 
 
+
 ### 2.5 Navigational Patterns
+For navegation in the app first the user has to go on a linear flow to sing in/up and have access to the funtionalities of the app
+The reason these navigation tools were chosen is that we want to have personal messages and recomendations that fit the users needs, for this we need to have the user information 
+
+
+<img width="240" height="507" alt="image" src="https://github.com/user-attachments/assets/4e285727-5326-44bf-8666-39e7d176e174" />
+
+Then the navegation is base on cards, from the home users can access activities and information provided by the app.
+The reason is that this design is very intuitive, the colors and images used help the users to know which activities are available
+
+
+
+Also, we will implement a bottom navigation bar from which it would be easy to access the preference the home and the activities of the day.
+This way the home, with the activities, is always available so the user can change what its doing. The activities button gives the user a compendium of how its day has gone. Finally the profile button gives access to users personal information, here the user can change preferences.  
+
+<img width="486" height="117" alt="Captura de pantalla 2026-09-11 202641" src="https://github.com/user-attachments/assets/d9efe5fd-d2af-4e63-a014-5ec27617ca87" />
+
+.
+
+
+<img width="242" height="513" alt="Captura de pantalla 2026-09-11 202700" src="https://github.com/user-attachments/assets/de59ad76-dcac-4df8-8f26-2b943f75c769" />
+
 
 
 
