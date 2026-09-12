@@ -37,8 +37,8 @@ This color palette was chosen with colors in mind that transmit calm and are not
 
 ### 2.4 UI Prototype
 
-
-
+[Prototype](https://www.figma.com/proto/9U54ckIbgF83k9FnKVUycf/Propuesta-M%C3%B3viles?node-id=0-1&t=G4UrQlLBAsxXm9t0-1)
+[Figma of prototype](https://www.figma.com/design/9U54ckIbgF83k9FnKVUycf/Propuesta-M%C3%B3viles?node-id=0-1&t=G4UrQlLBAsxXm9t0-1)
 
 ### 2.5 Navigational Patterns
 For navegation in the app first the user has to go on a linear flow to sing in/up and have access to the funtionalities of the app
