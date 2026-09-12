@@ -19,7 +19,8 @@ This color palette was chosen with colors in mind that transmit calm and are not
 * **Peach:** Conveys warmth, optimism, and approachability. It is a welcoming and friendly color that evokes softness, sweetness, moderate joy, and a positive yet unoverwhelming energy.
 * **Pistachio:** Transmit vitality, originality, and freshness. As a brighter, yellowish green, it brings dynamism, creativity, youthfulness, and a sense of natural, healthy energy.
 * **Ivory:** Conveys elegance, purity, and sophistication. It is a softer and warmer alternative to pure white, evoking calm, understated luxury, timelessness, and minimalism.
-* **Clay:** Transmit stability, honesty, and comfort. As an earthy tone, it connects with roots, craftsmanship, and solidity, creating very welcoming, rustic, and organic atmosphere
+* **Clay:** Transmit stability, honesty, and comfort. As an earthy tone, it connects with roots, craftsmanship, and solidity, creating very welcoming, rustic, and organic atmosphere.
+
 
 
 ### 2.2 Fonts
@@ -40,6 +41,7 @@ This color palette was chosen with colors in mind that transmit calm and are not
 [Prototype mobile view](https://www.figma.com/proto/9U54ckIbgF83k9FnKVUycf/Propuesta-M%C3%B3viles?node-id=0-1&t=G4UrQlLBAsxXm9t0-1)
  
 [Figma of prototype](https://www.figma.com/design/9U54ckIbgF83k9FnKVUycf/Propuesta-M%C3%B3viles?node-id=0-1&t=G4UrQlLBAsxXm9t0-1)
+
 
 ### 2.5 Navigational Patterns
 For navegation in the app first the user has to go on a linear flow to sing in/up and have access to the funtionalities of the app
@@ -65,6 +67,3 @@ This way the home, with the activities, is always available so the user can chan
 <img width="242" height="513" alt="Captura de pantalla 2026-09-11 202700" src="https://github.com/user-attachments/assets/de59ad76-dcac-4df8-8f26-2b943f75c769" />
 
 
-
-
----
