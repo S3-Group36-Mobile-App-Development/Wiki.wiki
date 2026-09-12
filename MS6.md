@@ -17,8 +17,7 @@
 * Pistachio: Conveys vitality, originality, and freshness. As a brighter, yellowish green, it brings dynamism, creativity, youthfulness, and a sense of natural, healthy energy.
 * Ivory: Conveys elegance, purity, and sophistication. It is a softer and warmer alternative to pure white, evoking calm, understated luxury, timelessness, and minimalism.
 * Clay: Conveys stability, honesty, and comfort. As an earthy tone, it connects with roots, craftsmanship, and solidity, creating very welcoming, rustic, and organic atmosphere
-
-Translated with DeepL.com (free version)|
+|
 
 [img]: https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/f1d8895ec867ce83d837607b2fbad6160466f4d6/Micro%20Sprints/Micro%20Sprint%206/Paleta%20de%20Colores.png
 
