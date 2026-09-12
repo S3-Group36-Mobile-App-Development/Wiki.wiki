@@ -32,6 +32,7 @@ This color palette was chosen with colors in mind that transmit calm and are not
 
 ### 2.3 Icons and Images
 
+![elements](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%206/ElementsOfUI.png)
 
 
 ### 2.4 UI Prototype
