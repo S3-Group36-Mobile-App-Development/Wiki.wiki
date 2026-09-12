@@ -11,7 +11,9 @@
 ### 2.1 Color Palette and Rationale
 | Color Palette | Justification |
 |--------------|---------------|
-| [[https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/f1d8895ec867ce83d837607b2fbad6160466f4d6/Micro%20Sprints/Micro%20Sprint%206/Paleta%20de%20Colores.png|width=150px]] | Hola |
+| ![Color Palette][mi-imagen] | Hola |
+
+[mi-imagen]: https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/f1d8895ec867ce83d837607b2fbad6160466f4d6/Micro%20Sprints/Micro%20Sprint%206/Paleta%20de%20Colores.png
 
 
 
