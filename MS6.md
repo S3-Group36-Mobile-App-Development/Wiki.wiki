@@ -24,6 +24,10 @@ This color palette was chosen with colors in mind that transmit calm and are not
 
 ### 2.2 Fonts
 
+| Font | Use | Example|
+|---|---|---|
+| Short Stack | Font for the text on main buttons and view titles |![Short Stack](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%206/Short%20Stack.png)|
+| Livvic | Font for flashcard text or standard view text |![Livvic](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Micro%20Sprints/Micro%20Sprint%206/Livvic.png)|
 
 
 ### 2.3 Icons and Images
