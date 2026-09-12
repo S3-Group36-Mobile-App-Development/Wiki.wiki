@@ -19,7 +19,7 @@ This color palette was chosen with colors in mind that transmit calm and are not
 * **Peach:** Conveys warmth, optimism, and approachability. It is a welcoming and friendly color that evokes softness, sweetness, moderate joy, and a positive yet unoverwhelming energy.
 * **Pistachio:** Transmit vitality, originality, and freshness. As a brighter, yellowish green, it brings dynamism, creativity, youthfulness, and a sense of natural, healthy energy.
 * **Ivory:** Conveys elegance, purity, and sophistication. It is a softer and warmer alternative to pure white, evoking calm, understated luxury, timelessness, and minimalism.
-* **Clay:** Transmitstability, honesty, and comfort. As an earthy tone, it connects with roots, craftsmanship, and solidity, creating very welcoming, rustic, and organic atmosphere
+* **Clay:** Transmit stability, honesty, and comfort. As an earthy tone, it connects with roots, craftsmanship, and solidity, creating very welcoming, rustic, and organic atmosphere
 
 
 ### 2.2 Fonts
