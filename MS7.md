@@ -30,7 +30,7 @@ This is just a reference to guide the construction of the backlog in each reposi
 
 ## Implemented MVVM 
 
-The example structure for the `mood check-in` feature is implemented using MVVM in Flutter, as follows:
+The example structure for the `mood_checkin` feature is implemented using MVVM in Flutter, as follows:
 
 ```text
 lib/
