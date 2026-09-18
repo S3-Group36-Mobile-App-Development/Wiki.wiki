@@ -21,3 +21,4 @@
 ## Micro Sprints (S2)
 
 - [[MS6]]
+- [[MS7]]
