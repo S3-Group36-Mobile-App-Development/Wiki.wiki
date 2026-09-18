@@ -30,7 +30,7 @@ This is just a reference to guide the construction of the backlog in each reposi
 
 ## Implemented MVVM 
 
-The example structure for the `mood check-in` functionality is implemented using MVVM in Flutter, as follows:
+The example structure for the `mood check-in` feature is implemented using MVVM in Flutter, as follows:
 
 ```text
 lib/
@@ -45,6 +45,24 @@ lib/
 test/
 └── mood_checkin_viewmodel_test.dart
 ```
+
+The example structure for the `mood_checkin` feature was implemented using MVVM in Kotlin (Android), as follows:
+
+```text
+app/src/
+├── main/java/com/zenmind/
+│   ├── MainActivity.kt
+│   ├── home/HomeScreen.kt
+│   └── features/
+│       └── moodcheckin/
+│           ├── model/       MoodState.kt, MoodCheckin.kt
+│           ├── data/        MoodRepository.kt (contrato), FakeMoodRepository.kt
+│           ├── viewmodel/   MoodCheckinViewModel.kt
+│           └── view/        MoodCheckinScreen.kt
+└── test/java/com/zenmind/
+    └── MoodCheckinViewModelTest.kt
+```
+
 ---
 
 # Complemented Value Proposition
