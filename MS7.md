@@ -17,6 +17,9 @@ This is just a reference to guide the construction of the backlog in each reposi
 |||||
 |||||
 
+[Flutter's Product Backlog](https://github.com/orgs/S3-Group36-Mobile-App-Development/projects/1)  
+[Kotlin's Product Backlog]()  
+
 
 ## Architectural Desing
 
