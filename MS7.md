@@ -100,7 +100,7 @@ flowchart TB
 
 ### Deployment diagram
 ### Class diagram
-<img width="2326" height="1472" alt="image" src="https://github.com/user-attachments/assets/6afd580d-da95-476c-a441-22671bb2a34a" />
+<img width="2326" height="800" alt="image" src="https://github.com/user-attachments/assets/6afd580d-da95-476c-a441-22671bb2a34a" />
 
 ### Rational behind Architectural Desing decisions
 
