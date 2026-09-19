@@ -104,6 +104,17 @@ flowchart TB
 <img width="2326" height="800" alt="image" src="https://github.com/user-attachments/assets/6afd580d-da95-476c-a441-22671bb2a34a" />
 
 ### Rational behind Architectural Desing decisions
+We chose NestJS due to its modular structure based on decorators, which fits perfectly onto the five blocks defined in the backlog: Users, Well-being, Support/Panic, Activity, Analytics. Each member can work on their own module without affecting others. We also chose Prisma due to its typed autocomplete and easier migrations. PostgreSQL was chosen because the model is relational and because it let us gather analytics using database views.
+
+We chose JWT because we wanted clients to keep functioning offline without depending on a "live" session.
+
+The ViewModel calling the phone's calling service directly was chosen to avoid depending on internet working to call a contact during a crisis.
+
+When a user doesn't want their data saved, that data just stays on the phone and never reaches the backend..
+
+In the class diagram, `User` composes `Check-in`, `Panic`, `SupportContact`, and `Activity log`. We decided this because deleting the account wipes everything tied to that person instead of leaving orphaned data floating around.
+
+Finally, we used MVVM with a Repository as the only thing that talks to the API, because this let us test the ViewModels without needing a real connection, and gave us a single place to decide whether a piece of data gets sent to the backend or just stays stored locally.
 
 ## Implemented MVVM 
 
