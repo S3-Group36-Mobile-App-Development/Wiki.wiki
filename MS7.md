@@ -30,6 +30,76 @@ This is just a reference to guide the construction of the backlog in each reposi
 ## Architectural Desing
 
 ### Components diagram
+```mermaid
+flowchart TB
+    %% Los clientes nunca hablan con la base de datos: todo pasa por la API
+
+    subgraph CLIENTES["Clientes móviles"]
+        subgraph KOTLIN["App Android - Kotlin (MVVM)"]
+            K_VIEW["View<br/>Pantallas"]
+            K_VM["ViewModel<br/>Estado de pantalla"]
+            K_REPO["Repository<br/>Cliente HTTP"]
+            K_LOCAL[("Almacenamiento local<br/>Datos sin consentimiento<br/>y audios propios")]
+            K_VIEW --> K_VM
+            K_VM --> K_REPO
+            K_REPO --> K_LOCAL
+        end
+
+        subgraph FLUTTER["App Flutter (MVVM)"]
+            F_VIEW["View<br/>Pantallas"]
+            F_VM["ViewModel<br/>Estado de pantalla"]
+            F_REPO["Repository<br/>Cliente HTTP"]
+            F_LOCAL[("Almacenamiento local<br/>Datos sin consentimiento<br/>y audios propios")]
+            F_VIEW --> F_VM
+            F_VM --> F_REPO
+            F_REPO --> F_LOCAL
+        end
+    end
+
+    DIALER["Servicio de llamadas<br/>del dispositivo"]
+
+    K_VM -->|"llama a contacto<br/>o línea de emergencia"| DIALER
+    F_VM -->|"llama a contacto<br/>o línea de emergencia"| DIALER
+
+    subgraph BACKEND["Backend - NestJS + TypeScript (Docker)"]
+        API["API REST versionada<br/>Documentación Swagger"]
+
+        subgraph MODULOS["Módulos funcionales"]
+            M_USR["Usuarios, perfil<br/>y rachas"]
+            M_BIEN["Check-in, Respira, Protocolos,<br/>Flashcards, Juegos y Audios"]
+            M_APOYO["Botón de pánico, contactos<br/>y líneas de emergencia"]
+            M_ACT["Actividad<br/>del usuario"]
+            M_ANA["Analítica institucional<br/>y telemetría"]
+        end
+
+        PRISMA["Prisma ORM<br/>Migraciones y seed"]
+
+        API --> M_USR
+        API --> M_BIEN
+        API --> M_APOYO
+        API --> M_ACT
+        API --> M_ANA
+
+        M_USR --> PRISMA
+        M_BIEN --> PRISMA
+        M_APOYO --> PRISMA
+        M_ACT --> PRISMA
+        M_ANA --> PRISMA
+    end
+
+    subgraph PERSISTENCIA["Persistencia"]
+        DB[("PostgreSQL<br/>Tablas de la aplicación")]
+        VISTAS["Vistas de analítica<br/>vista_actividad_usuario<br/>resumen_actividad_departamento"]
+        DB -.->|"alimenta"| VISTAS
+    end
+
+    K_REPO -->|"HTTPS / JSON"| API
+    F_REPO -->|"HTTPS / JSON"| API
+    PRISMA -->|"SQL"| DB
+    M_ANA -.->|"lee agregados"| VISTAS
+    M_ACT -.->|"lee"| VISTAS
+```
+
 ### Deployment diagram
 ### Class diagram
 ### Rational behind Architectural Desing decisions
