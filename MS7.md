@@ -10,10 +10,10 @@ This is just a reference to guide the construction of the backlog in each reposi
 
 | Feature | Description | Acceptance criteria| Repository |
 |---|---|---|---|
-|||||
-|||||
-|||||
-|||||
+|Core & Auth|Set up NestJS/Prisma, DB and migrations, JWT+Argon2 authentication and user profile.| App and Docker start; register/login/refresh return tokens; GET/PATCH/DELETE /usuarios/me with cascade delete. |backend|
+|Well-being|Daily check-in, panic button, Respira, Support and Protocols.|One check-in/day; contacts + panic events with response time; breathing sessions; emergency lines; protocols with steps.|backend|
+|Content & Activity|Flashcards, Games, Audios and unified Activity tab.|Public catalogs; sessions/views require auth; paginated GET /actividad feed for the user.|backend|
+|Analytics & Wrap-up|Telemetry, institutions/analytics, privacy, Swagger and deploy.|Events → 202; summary with k-anonymity ≥5; 403 without consent; Swagger at /api/docs; Docker OK.|backend|
 |||||
 |||||
 
