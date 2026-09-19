@@ -155,7 +155,10 @@ app/src/
 
 # Complemented Value Proposition
 * _How do the smart features help to generate value?_
+The Daily Check-in creates the habit because it makes progress visible through a streak and a calendar with past check-ins, incentivizing users to maintain regularity in the process of bettering their well-being. Also, both Flashcards and the Activity feed configure according to what the student has looked at before, to feel unique and personalized to each individual. Finally, Analytics turns raw usage data into anonymized summaries that the Decanatura can use, like noticing which weeks are more stressful for which majors, without ever seeing one specific student's data.
+
 * _How do the CAS features help to generate value?_
+The panic button and support network go directly to the phone's call/message function instead of passing through the backend, to ensure that students in a crisis can contact someone regardless of internet. Also, breathing exercises use vibrations (haptic feedback) synchronized to the breathing phases to keep the student's focus without having them look at the screen.
 
 ---
 
