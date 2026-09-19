@@ -104,7 +104,7 @@ flowchart TB
 <img width="2326" height="800" alt="image" src="https://github.com/user-attachments/assets/6afd580d-da95-476c-a441-22671bb2a34a" />
 
 ### Rational behind Architectural Desing decisions
-We chose NestJS due to its modular structure based on decorators, which fits perfectly onto the five blocks defined in the backlog: Users, Well-being, Support/Panic, Activity, Analytics. Each member can work on their own module without affecting others. We also chose Prisma due to its typed autocomplete and easier migrations. PostgreSQL was chosen because the model is relational and because it let us gather analytics using database views.
+We chose NestJS due to its modular structure based on decorators, which fits perfectly onto the five internal modules of the backend: Users, Well-being, Support/Panic, Activity, Analytics. Each member can work on their own module without affecting others. We also chose Prisma due to its typed autocomplete and easier migrations. PostgreSQL was chosen because the model is relational and because it let us gather analytics using database views.
 
 We chose JWT because we wanted clients to keep functioning offline without depending on a "live" session.
 
