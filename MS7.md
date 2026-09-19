@@ -150,7 +150,7 @@ app/src/
 
 # Complete Native Prototype
 
+[Prototype with full views](https://www.figma.com/design/9U54ckIbgF83k9FnKVUycf/Propuesta-M%C3%B3viles?node-id=0-1&t=xSAcm1u0bkQsia68-1)
 
-
-
+[Prototype in mobile](https://www.figma.com/proto/9U54ckIbgF83k9FnKVUycf/Propuesta-M%C3%B3viles?node-id=0-1&t=xSAcm1u0bkQsia68-1)
 
