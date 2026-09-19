@@ -112,7 +112,7 @@ The ViewModel calling the phone's calling service directly was chosen to avoid d
 
 When a user doesn't want their data saved, that data just stays on the phone and never reaches the backend..
 
-In the class diagram, `User` composes `Check-in`, `Panic`, `SupportContact`, and `Activity log`. We decided this because deleting the account wipes everything tied to that person instead of leaving orphaned data floating around.
+In the class diagram, User composes Check-in, Panic, SupportContact, and Activity log. We decided this because deleting the account wipes everything tied to that person instead of leaving orphaned data floating around.
 
 Finally, we used MVVM with a Repository as the only thing that talks to the API, because this let us test the ViewModels without needing a real connection, and gave us a single place to decide whether a piece of data gets sent to the backend or just stays stored locally.
 
