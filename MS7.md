@@ -32,8 +32,6 @@ This is just a reference to guide the construction of the backlog in each reposi
 ### Components diagram
 ```mermaid
 flowchart TB
-    %% Los clientes nunca hablan con la base de datos: todo pasa por la API
-
     subgraph CLIENTES["Clientes móviles"]
         subgraph KOTLIN["App Android - Kotlin (MVVM)"]
             K_VIEW["View<br/>Pantallas"]
