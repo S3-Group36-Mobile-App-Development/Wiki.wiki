@@ -23,8 +23,8 @@ This is just a reference to guide the construction of the backlog in each reposi
 
 
 [Flutter's Product Backlog](https://github.com/orgs/S3-Group36-Mobile-App-Development/projects/1/views/1)  
-[Kotlin's Product Backlog]()   
-[Backend's Product Backlog]()  
+[Kotlin's Product Backlog](https://github.com/orgs/S3-Group36-Mobile-App-Development/projects/3)   
+[Backend's Product Backlog](https://github.com/orgs/S3-Group36-Mobile-App-Development/projects/2)  
 
 
 ## Architectural Desing
