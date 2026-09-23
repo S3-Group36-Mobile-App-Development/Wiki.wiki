@@ -17,6 +17,7 @@
 
 ## Sprints
 - [[Sprint 1]]
+- [[Sprint 2]]
 
 ## Micro Sprints (S2)
 
