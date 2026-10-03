@@ -1,10 +1,10 @@
 # Sprint 2 - Deliverable
 ## 1. Implemented business questions
-|Business Question Implemented|Asignee and subgroup|Type and rational|
+|Business Question|Asignee and subgroup|Type and rational|
 |---|---|---|
 |How can I log in authenticate my self in the app?|Marlon Londoño (Flutter) and Alejandro Celis (Kotlin)|Type 2: because|
-|How can I practice breathing exercises so I can be calm and relax?|Laura Barrero (Flutter) and Estefania Quijano (Kotlin) |Type 2: because|
-|Where can I get recommendations based on my actual mood?|German Jimenez (Flutter) and Leonardo Rueda (Kotlin)|Type 2: because|
+|How can I practice breathing exercises so I can be calm and relax?|Laura Barrero (Flutter) and Estefania Quijano (Kotlin) |Type2: because|
+|How can I get advice based on the way im feeling?|Germán Jiménez(Flutter) and Leonardo Rueda (Kotlin)|Type 2: because it is answered through the interaction of the user with the app, specifically with the check-in page.|
 
 ## 2. Analytics pipeline
 ![analytics pipeline](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%202/analytics%20pipeline.drawio.png)
