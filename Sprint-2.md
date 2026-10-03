@@ -219,11 +219,16 @@ Both apps communicate with the REST API using HTTPS and JSON. The backend runs i
 
 Rationale. We used this structure to keep the mobile apps, backend, and database separated. This makes the system easier to organize, maintain, and use from both mobile implementations.
 
+### Class diagram
+<img width="2326" height="800" alt="image" src="https://github.com/user-attachments/assets/6afd580d-da95-476c-a441-22671bb2a34a" />
+
+This diagram shows the classes that are going to be implemented. With these classes the app will have all the entities it needs to implement the features decided, its important to notice that the diagram shown is for the complete app, in this sprint the app in no finished so it only uses part of the classes exposed on this diagram 
+Rationale: In the class diagram, User composes Check-in, Panic, SupportContact, and Activity log. We decided this because deleting the account wipes everything tied to that person instead of leaving orphaned data floating around.
 
 ## List of implemented features
 | Feature | Author |
 |---|---|
 | | Marlon | 
 | | Laura | 
-| | German | 
+| Check-in | German | 
 
