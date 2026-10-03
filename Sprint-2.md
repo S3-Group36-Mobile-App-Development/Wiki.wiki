@@ -203,8 +203,10 @@ The main improvements identified are:
 |Business Question|Asignee and subgroup|Type and rational|
 |---|---|---|
 |How can I log in authenticate my self in the app?|Marlon Londoño (Flutter) and Alejandro Celis (Kotlin)|Type 2: because|
-|How can I practice breathing exercises so I can be calm and relax?|Laura Barrero (Flutter) and Estefania Quijano (Kotlin) |Type2: because|
+|How can I practice breathing exercises so I can be calm and relax?|Laura Barrero (Flutter) and Estefania Quijano (Kotlin) |Type2: because it is answered through a daily functionality that is contained in the guided breathing view in the app.|
 |How can I get advice based on the way im feeling?|Germán Jiménez(Flutter) and Leonardo Rueda (Kotlin)|Type 2: because it is answered through the interaction of the user with the app, specifically with the check-in page.|
+
+**Note:** These three questions were not explicit in the deliverable of the sprint 1, but are questions that were contemplated since the beggining of the ideate stage for the features that we wanted the app to have which were, as well, included in the prototype constructed.
 
 ## 2. Analytics pipeline diagram
 ![analytics pipeline](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%202/analytics%20pipeline.drawio.png)
