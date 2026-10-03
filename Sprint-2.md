@@ -222,7 +222,6 @@ flowchart TD
     B --> C[(eventos_telemetria_app)]
     A -->|Crashes| D[Firebase Crashlytics<br/>custom key: pantalla]
     C --> F[(Render PostgreSQL - zenmind-db)]
-    E --> F
     F --> G[Looker Studio<br/>custom SQL, live connection]
 ```
 
