@@ -206,7 +206,7 @@ The main improvements identified are:
 |How can I practice breathing exercises so I can be calm and relax?|Laura Barrero (Flutter) and Estefania Quijano (Kotlin) |Type2: because|
 |How can I get advice based on the way im feeling?|Germán Jiménez(Flutter) and Leonardo Rueda (Kotlin)|Type 2: because it is answered through the interaction of the user with the app, specifically with the check-in page.|
 
-## 2. Analytics pipeline
+## 2. Analytics pipeline diagram
 ![analytics pipeline](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%202/analytics%20pipeline.drawio.png)
 
 ## 3. Architectural design
