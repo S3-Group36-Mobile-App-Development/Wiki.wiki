@@ -265,3 +265,6 @@ MVVM keeps screens separate from logic, so each part is easier to test. Backend 
 | Guided breathing excercises | Estefania Quijano | 
 | Check-in questionary | Leonardo Rueda| 
 | Pop-up of recommendation for mood selected in the Check-in | Leonardo Rueda | 
+
+# Ethics Video
+(Video Link)[https://canva.link/0bz5tmh0l2d0sgy]
