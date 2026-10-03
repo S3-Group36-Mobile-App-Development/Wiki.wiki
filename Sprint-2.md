@@ -216,26 +216,6 @@ The main improvements identified are:
 ## 2. Analytics pipeline diagram
 ![analytics pipeline](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%202/analytics%20pipeline.drawio.png)
 
-```mermaid
-flowchart TD
-    A[Android app] -->|Screen views| B[POST /api/v1/telemetria/eventos]
-    B --> C[(eventos_telemetria_app)]
-    A -->|Crashes| D[Firebase Crashlytics<br/>custom key: pantalla]
-    C --> F[(Render PostgreSQL - zenmind-db)]
-    F --> G[Looker Studio<br/>custom SQL, live connection]
-```
-
-- **Collection:** the app sends a `vista_pantalla` event every time a screen opens (Navigation Compose listener). Crashes are reported by Firebase Crashlytics, tagged with the screen where they happened.
-- **Storage:** the shared backend (NestJS + PostgreSQL on Render).
-- **Processing & visualization:** one custom SQL query per BQ in Looker Studio. The dashboard updates automatically.
-- Analytics only use ids and aggregated data (no names or emails).
-- Telemetry events are anonymous.
-- Type 4 only includes users who accepted the data-consent checkbox at registration, and only shows groups of **5 or more users** (k-anonymity), so no student can be identified.
-
-**Dashboard:** [ZenMind – Business Questions](https://datastudio.google.com/reporting/b05bbeaf-2691-482c-9f43-112a93467483)
-
-**Crashlytics:** ![Crashlytics](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%202/Crashlytics.png)
-
 ## 3. Architectural design
 ### Deployment diagram
 ![Deployment diagram](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/6bc716e9d6911868b163fc2caef4b9d52e52f266/Micro%20Sprints/Micro%20Sprint%207/Deployment%20diagram.png)
@@ -295,3 +275,9 @@ MVVM keeps screens separate from logic, so each part is easier to test. Backend 
 
 # Ethics Video
 [Video Link](https://youtu.be/C3NiOOA5BG4)
+
+# Dashboard 
+[ZenMind – Business Questions](https://datastudio.google.com/reporting/b05bbeaf-2691-482c-9f43-112a93467483)
+
+#Crashlytics
+![Crashlytics](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%202/Crashlytics.png)
