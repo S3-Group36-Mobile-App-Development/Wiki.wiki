@@ -216,6 +216,26 @@ The main improvements identified are:
 ## 2. Analytics pipeline diagram
 ![analytics pipeline](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%202/analytics%20pipeline.drawio.png)
 
+Android app (Kotlin)
+├─ Screen views ──▶ POST /api/v1/telemetria/eventos ──▶ table eventos_telemetria_app
+├─ Crashes ───────▶ Firebase Crashlytics (custom key "pantalla" = current screen)
+└─ Features ──────▶ check-ins, breathing sessions, etc. ──▶ their own tables
+│
+Render PostgreSQL (zenmind-db)
+│
+Looker Studio (custom SQL queries, live connection)
+
+- **Collection:** the app sends a `vista_pantalla` event every time a screen opens (Navigation Compose listener). Crashes are reported by Firebase Crashlytics, tagged with the screen where they happened.
+- **Storage:** the shared backend (NestJS + PostgreSQL on Render).
+- **Processing & visualization:** one custom SQL query per BQ in Looker Studio. The dashboard updates automatically.
+- Analytics only use ids and aggregated data (no names or emails).
+- Telemetry events are anonymous.
+- Type 4 only includes users who accepted the data-consent checkbox at registration, and only shows groups of **5 or more users** (k-anonymity), so no student can be identified.
+
+**Dashboard:** [ZenMind – Business Questions](https://datastudio.google.com/reporting/b05bbeaf-2691-482c-9f43-112a93467483)
+
+**Chrashlytics:**
+
 ## 3. Architectural design
 ### Deployment diagram
 ![Deployment diagram](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/6bc716e9d6911868b163fc2caef4b9d52e52f266/Micro%20Sprints/Micro%20Sprint%207/Deployment%20diagram.png)
@@ -268,7 +288,10 @@ MVVM keeps screens separate from logic, so each part is easier to test. Backend 
 | Movement detection for enabling or disabling breathing exercises | Estefania Quijano |
 | Guided breathing excercises | Estefania Quijano | 
 | Check-in questionary | Leonardo Rueda| 
-| Pop-up of recommendation for mood selected in the Check-in | Leonardo Rueda | 
+| Mood-based flashcard recommendation | Leonardo Rueda | 
+| Screen-view telemetry to the backend | Leonardo Rueda | 
+| Crash reporting with Firebase Crashlytics | Leonardo Rueda | 
+| Analytics dashboard in Looker Studio | Alejandro Celis | 
 
 # Ethics Video
 [Video Link](https://youtu.be/C3NiOOA5BG4)
