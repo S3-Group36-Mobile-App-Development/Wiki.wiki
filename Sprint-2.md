@@ -223,7 +223,12 @@ Rationale. We used this structure to keep the mobile apps, backend, and database
 <img width="2326" height="800" alt="image" src="https://github.com/user-attachments/assets/6afd580d-da95-476c-a441-22671bb2a34a" />
 
 This diagram shows the classes that are going to be implemented. With these classes the app will have all the entities it needs to implement the features decided, its important to notice that the diagram shown is for the complete app, in this sprint the app in no finished so it only uses part of the classes exposed on this diagram 
+<img width="342" height="248" alt="Clases drawio" src="https://github.com/user-attachments/assets/4adf7f60-bd19-4abf-9eb1-8d051c6a6593" />
+This diagram is what we implemented on this spring.
+
 Rationale: In the class diagram, User composes Check-in, Panic, SupportContact, and Activity log. We decided this because deleting the account wipes everything tied to that person instead of leaving orphaned data floating around.
+
+
 
 ### Components diagram
 <img width="2326" alt="Diagrama Componentes" src="https://github.com/user-attachments/assets/7a1c3703-72c2-4408-8683-bf135b7e8c4e" />
