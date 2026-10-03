@@ -216,14 +216,16 @@ The main improvements identified are:
 ## 2. Analytics pipeline diagram
 ![analytics pipeline](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%202/analytics%20pipeline.drawio.png)
 
-Android app (Kotlin)
-├─ Screen views ──▶ POST /api/v1/telemetria/eventos ──▶ table eventos_telemetria_app
-├─ Crashes ───────▶ Firebase Crashlytics (custom key "pantalla" = current screen)
-└─ Features ──────▶ check-ins, breathing sessions, etc. ──▶ their own tables
-│
-Render PostgreSQL (zenmind-db)
-│
-Looker Studio (custom SQL queries, live connection)
+```mermaid
+flowchart TD
+    A[Android app - Kotlin] -->|Screen views| B[POST /api/v1/telemetria/eventos]
+    B --> C[(eventos_telemetria_app)]
+    A -->|Crashes| D[Firebase Crashlytics<br/>custom key: pantalla]
+    A -->|Features| E[(check-ins, breathing sessions, etc.)]
+    C --> F[(Render PostgreSQL - zenmind-db)]
+    E --> F
+    F --> G[Looker Studio<br/>custom SQL, live connection]
+```
 
 - **Collection:** the app sends a `vista_pantalla` event every time a screen opens (Navigation Compose listener). Crashes are reported by Firebase Crashlytics, tagged with the screen where they happened.
 - **Storage:** the shared backend (NestJS + PostgreSQL on Render).
