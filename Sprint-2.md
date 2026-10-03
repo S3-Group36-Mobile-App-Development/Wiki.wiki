@@ -206,6 +206,10 @@ The main improvements identified are:
 |How can I log in authenticate my self in the app?|Marlon Londoño (Flutter) and Alejandro Celis (Kotlin)|Type 2: because it is answered with the very first interaction of the user, necessary to use all its features, that is is the log in view.|
 |How can I practice breathing exercises so I can be calm and relax?|Laura Barrero (Flutter) and Estefania Quijano (Kotlin) |Type2: because it is answered through a daily functionality that is contained in the guided breathing view in the app.|
 |How can I get advice based on the way im feeling?|Germán Jiménez(Flutter) and Leonardo Rueda (Kotlin)|Type 2: because it is answered through the interaction of the user with the app, specifically with the check-in page.|
+|What screen has the highest crash rate in the app's navigation flow?|Alejandro Celis (Kotlin) and Leonardo Rueda (Kotlin)|Type 1: answered with telemetry: screen views sent to the backend and crashes reported by Firebase Crashlytics, tagged by screen.|
+|How frequently is the guided breathing feature used?|Alejandro Celis (Kotlin) and Leonardo Rueda (Kotlin)|Type 3: answered in the Looker Studio dashboard from the breathing sessions stored in the backend.|
+|Does the user truly complete the daily check-in every single day?|Alejandro Celis (Kotlin) and Leonardo Rueda (Kotlin)|Type 3: answered in the dashboard with the % of days with a check-in and the current/longest streak.|
+|During which weeks of the semester is usage most frequent, grouped by the student's major?|Alejandro Celis (Kotlin) and Leonardo Rueda (Kotlin)|Type 4: answered in the dashboard (week × major), only with consenting users and groups of 5+.|
 
 **Note:** These three questions were not explicit in the deliverable of the sprint 1, but are questions that were contemplated since the beggining of the ideate stage for the features that we wanted the app to have which were, as well, included in the prototype constructed.
 
