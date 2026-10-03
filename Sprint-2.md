@@ -226,7 +226,7 @@ This diagram shows the classes that are going to be implemented. With these clas
 Rationale: In the class diagram, User composes Check-in, Panic, SupportContact, and Activity log. We decided this because deleting the account wipes everything tied to that person instead of leaving orphaned data floating around.
 
 ### Components diagram
-<img width="5084" height="8192" alt="Diagrama Componentes" src="https://github.com/user-attachments/assets/58c64bc1-60fb-4f77-827c-626f20aedc5c" />
+<img width="2326" height="800" alt="Diagrama Componentes" src="https://github.com/user-attachments/assets/58c64bc1-60fb-4f77-827c-626f20aedc5c" />
 
 This diagram shows how the system is organized. Two mobile apps (Kotlin and Flutter) use the same MVVM structure and send requests over HTTPS to a NestJS backend. The backend splits the work into modules (users, well-being, panic and support, activity, analytics) that store data in PostgreSQL through Prisma. Analytics views summarize that data. Data from users who did not give consent stays on the phone, and calls to contacts or emergency lines use the phone's call service directly.
 MVVM keeps screens separate from logic, so each part is easier to test. Backend modules let each member work on their own part. Direct calls work even without internet, which matters in a crisis.
