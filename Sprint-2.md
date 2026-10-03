@@ -211,7 +211,7 @@ The main improvements identified are:
 |Does the user truly complete the daily check-in every single day?|Alejandro Celis (Kotlin) and Leonardo Rueda (Kotlin)|Type 3: answered in the dashboard with the % of days with a check-in and the current/longest streak.|
 |During which weeks of the semester is usage most frequent, grouped by the student's major?|Alejandro Celis (Kotlin) and Leonardo Rueda (Kotlin)|Type 4: answered in the dashboard (week × major), only with consenting users and groups of 5+.|
 
-**Note:** These three questions were not explicit in the deliverable of the sprint 1, but are questions that were contemplated since the beggining of the ideate stage for the features that we wanted the app to have which were, as well, included in the prototype constructed.
+**Note:** These questions were not explicit in the deliverable of the sprint 1, but are questions that were contemplated since the beggining of the ideate stage for the features that we wanted the app to have which were, as well, included in the prototype constructed.
 
 ## 2. Analytics pipeline diagram
 ![analytics pipeline](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%202/analytics%20pipeline.drawio.png)
