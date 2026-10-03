@@ -1,1 +1,201 @@
 Sprint 2
+
+# Usability Testing – Consolidated Findings
+
+## AI Usage Statement
+
+The course guidelines establish that Generative AI may be used for brainstorming, outlining, and generating ideas, but AI-generated content should generally not be included directly in final deliverables.
+
+**For this activity, the professor explicitly authorized the use of Generative AI to support the consolidation and analysis of the usability interviews and surveys.** AI was therefore used to organize, synthesize, and structure the information collected by the team. The original evidence comes from the interviews, surveys, prototype evaluation, and previous project artifacts.
+
+---
+
+## 1. Objective
+
+The purpose of this usability evaluation was to validate the Zenmed prototype with potential users, focusing on:
+
+- Visual perception: colors, illustrations and typography.
+- Usability and navigation.
+- Relevance of the proposed functionalities.
+- Opportunities for improvement before implementation.
+
+The evaluation is related to the Sprint 1 value proposition: supporting university students in managing stress and anxiety through accessible self-care tools, useful information, emotional tracking and access to a support network.
+
+---
+
+## 2. Method
+
+The evaluation included:
+
+- **2 semi-structured usability interviews.**
+- **6 survey responses.**
+
+Because some interview participants may also have completed the survey, the results are reported as two interviews and six survey responses rather than assuming eight independent participants.
+
+The interviews evaluated the prototype while participants commented on colors, typography, navigation and functionalities. The survey complemented these observations with quantitative and open-ended responses.
+
+This follows the usability-testing process discussed in class, where user perceptions and observations are analyzed to identify improvements.
+
+---
+
+## 3. Participant Context
+
+Survey participants came from different academic areas:
+
+| Faculty | Responses |
+|---|---:|
+| Engineering | 2 |
+| Business / Administration | 2 |
+| Medicine | 1 |
+| Economics | 1 |
+| **Total** | **6** |
+
+Five participants were between semesters 1 and 3, while one was above semester 7.
+
+Five out of six participants reported personally experiencing or knowing someone close to them who experiences anxiety or other psychological difficulties.
+
+The average reported anxiety level during the semester was **4.0/10**.
+
+---
+
+## 4. Main Results
+
+| Indicator | Result |
+|---|---:|
+| Average comfort with the color palette | **4.4 / 5** |
+| Considered all functionalities relevant | **5 / 6** |
+| Considered some functionalities relevant | **1 / 6** |
+| Would use the application | **5 / 6** |
+| Maybe would use it | **1 / 6** |
+
+Participants generally described the interface as **simple, intuitive, well distributed and visually appropriate**.
+
+---
+
+## 5. Main Findings
+
+### Visual identity
+
+The colors and illustrations successfully communicate **calmness and friendliness**. Participants particularly associated green tones with tranquility, while the illustrations were considered attractive and appropriate for a mental-health application.
+
+The current visual direction should therefore be preserved.
+
+### Color hierarchy
+
+Participants considered stronger colors such as red appropriate for emergency actions, especially the panic button, but less appropriate for elements such as messages or flashcards.
+
+Colors should therefore communicate both emotion and priority:
+
+- Calm colors → general well-being.
+- Accent colors → important actions.
+- Alert colors → emergency functionality.
+
+### Typography
+
+Typography was the clearest usability issue.
+
+Participants considered the current font visually appropriate but indicated that the text sometimes required additional effort to read and could be slightly larger.
+
+The next iteration should preserve the general typography while increasing body-text size and strengthening the hierarchy between titles, descriptions and actions.
+
+### Navigation
+
+Navigation was perceived as intuitive and simple. One participant specifically highlighted that the six main elements were clearly distributed and that the application did not feel complex.
+
+This supports maintaining the current navigation structure.
+
+### Support network and panic button
+
+The **support network** and **panic functionality** were among the most positively perceived features.
+
+Participants quickly understood their purpose and valued having direct access to trusted or emergency contacts.
+
+These functionalities should remain central elements of Zenmed.
+
+### Emergency interactions
+
+One important observation was that users experiencing intense stress may not want or be able to read long messages.
+
+Therefore:
+
+- Normal situations can include flashcards, educational information and explanations.
+- Emergency situations should prioritize short instructions, large actions, guided breathing and immediate access to contacts.
+
+### Daily Check
+
+The Daily Check was considered useful for following emotional progress.
+
+Participants also suggested:
+
+- Optional sharing of emotional progress with trusted contacts.
+- Reminders asking users how they feel.
+
+Any sharing of emotional information should remain optional and controlled by the user.
+
+### Visual contrast
+
+One participant identified insufficient contrast in one of the illustrations, particularly a white fox against its background.
+
+This can be solved by adjusting the background, outline, shadow or illustration colors without changing the overall visual identity.
+
+---
+
+## 6. Consolidated Design Decisions
+
+| Priority | Decision |
+|---|---|
+| High | Increase text size and improve typographic hierarchy |
+| High | Reserve alert colors mainly for emergency actions |
+| High | Simplify interaction during high-stress situations |
+| High | Preserve support-network and panic functionalities |
+| Medium | Improve contrast between primary and secondary actions |
+| Medium | Correct contrast problems in specific illustrations |
+| Medium | Preserve the current navigation structure |
+| Medium | Explore optional Daily Check sharing |
+| Medium | Explore Daily Check reminders |
+| Low | Continue refining motivational messages |
+
+---
+
+## 7. Relationship with Previous Work
+
+The findings reinforce the main concepts established during Sprint 1:
+
+- **Guided breathing:** useful as an immediate calming mechanism.
+- **Support network:** provides quick access to trusted people.
+- **Panic functionality:** clearly communicates emergency use.
+- **Daily Check:** supports emotional self-monitoring.
+- **Information cards:** useful for prevention and learning, but secondary during emergencies.
+
+The results also provide evidence for the UI/UX decisions required in MS6 and MS7 regarding colors, typography, icons, illustrations, prototype views and navigation.
+
+---
+
+## 8. Limitations
+
+This was an exploratory usability evaluation.
+
+The survey included only six responses, most participants were in early semesters, and the sample should not be considered representative of the entire university population.
+
+Interview and survey participants may overlap.
+
+Additionally, some prototype interactions were not fully functional. Therefore, the evaluation primarily measures **perceived usability, visual design and functional relevance**, rather than task completion time, error rates or interaction performance.
+
+A future evaluation with the implemented application should measure these aspects.
+
+---
+
+## 9. Conclusion
+
+The usability evaluation supports continuing with Zenmed's current design direction.
+
+Participants generally perceived the application as **calm, friendly, simple and intuitive**, and most considered the proposed functionalities relevant and indicated that they would use the application.
+
+The main improvements identified are:
+
+- Increase typography readability.
+- Improve contrast and visual hierarchy.
+- Reduce cognitive load during emergency interactions.
+- Preserve the support network, panic button, Daily Check and guided breathing as key functionalities.
+
+Overall, the results validate the main value proposition while identifying specific UI/UX improvements for the next implementation iteration.
