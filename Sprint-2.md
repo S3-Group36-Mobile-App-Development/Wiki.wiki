@@ -199,3 +199,18 @@ The main improvements identified are:
 - Preserve the support network, panic button, Daily Check and guided breathing as key functionalities.
 
 Overall, the results validate the main value proposition while identifying specific UI/UX improvements for the next implementation iteration.
+---
+# Sprint 2 - Deliverable
+## Implemented business questions
+
+## Analytics pipeline
+![analytics pipeline](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%202/analytics%20pipeline.drawio.png)
+
+## Architectural design
+
+## List of implemented features
+| Feature | Author |
+|---|---|
+| | Marlon | 
+| | Laura | 
+| | German | 
