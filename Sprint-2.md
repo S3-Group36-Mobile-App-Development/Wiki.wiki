@@ -1,32 +1,3 @@
-# Sprint 2 - Deliverable
-## 1. Implemented business questions
-|Business Question|Asignee and subgroup|Type and rational|
-|---|---|---|
-|How can I log in authenticate my self in the app?|Marlon Londoño (Flutter) and Alejandro Celis (Kotlin)|Type 2: because|
-|How can I practice breathing exercises so I can be calm and relax?|Laura Barrero (Flutter) and Estefania Quijano (Kotlin) |Type2: because|
-|How can I get advice based on the way im feeling?|Germán Jiménez(Flutter) and Leonardo Rueda (Kotlin)|Type 2: because it is answered through the interaction of the user with the app, specifically with the check-in page.|
-
-## 2. Analytics pipeline
-![analytics pipeline](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%202/analytics%20pipeline.drawio.png)
-
-## Architectural design
-
-## List of implemented features
-| Feature | Author |
-|---|---|
-| | Marlon | 
-| | Laura | 
-| | German | 
-
-### Deployment diagram
-![Deployment diagram](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/6bc716e9d6911868b163fc2caef4b9d52e52f266/Micro%20Sprints/Micro%20Sprint%207/Deployment%20diagram.png)
-
-This diagram shows how the ZenMind mobile apps connect to the backend.
-
-Both apps communicate with the REST API using HTTPS and JSON. The backend runs in a Docker container and uses Prisma to connect to a PostgreSQL database. The apps can also save some information locally on the device.
-
-Rationale. We used this structure to keep the mobile apps, backend, and database separated. This makes the system easier to organize, maintain, and use from both mobile implementations.
-
 # Usability Testing – Consolidated Findings
 
 ## AI Usage Statement
@@ -224,3 +195,35 @@ The main improvements identified are:
 - Improve contrast and visual hierarchy.
 - Reduce cognitive load during emergency interactions.
 - Preserve the support network, panic button, Daily Check and guided breathing as key functionalities.
+
+---
+
+# Sprint 2 - Deliverable
+## 1. Implemented business questions
+|Business Question|Asignee and subgroup|Type and rational|
+|---|---|---|
+|How can I log in authenticate my self in the app?|Marlon Londoño (Flutter) and Alejandro Celis (Kotlin)|Type 2: because|
+|How can I practice breathing exercises so I can be calm and relax?|Laura Barrero (Flutter) and Estefania Quijano (Kotlin) |Type2: because|
+|How can I get advice based on the way im feeling?|Germán Jiménez(Flutter) and Leonardo Rueda (Kotlin)|Type 2: because it is answered through the interaction of the user with the app, specifically with the check-in page.|
+
+## 2. Analytics pipeline
+![analytics pipeline](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%202/analytics%20pipeline.drawio.png)
+
+## 3. Architectural design
+### Deployment diagram
+![Deployment diagram](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/6bc716e9d6911868b163fc2caef4b9d52e52f266/Micro%20Sprints/Micro%20Sprint%207/Deployment%20diagram.png)
+
+This diagram shows how the ZenMind mobile apps connect to the backend.
+
+Both apps communicate with the REST API using HTTPS and JSON. The backend runs in a Docker container and uses Prisma to connect to a PostgreSQL database. The apps can also save some information locally on the device.
+
+Rationale. We used this structure to keep the mobile apps, backend, and database separated. This makes the system easier to organize, maintain, and use from both mobile implementations.
+
+
+## List of implemented features
+| Feature | Author |
+|---|---|
+| | Marlon | 
+| | Laura | 
+| | German | 
+
