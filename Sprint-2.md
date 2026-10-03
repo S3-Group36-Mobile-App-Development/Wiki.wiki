@@ -232,19 +232,26 @@ Rationale: In the class diagram, User composes Check-in, Panic, SupportContact, 
 This diagram shows how the system is organized. Two mobile apps (Kotlin and Flutter) use the same MVVM structure and send requests over HTTPS to a NestJS backend. The backend splits the work into modules (users, well-being, panic and support, activity, analytics) that store data in PostgreSQL through Prisma. Analytics views summarize that data. Data from users who did not give consent stays on the phone, and calls to contacts or emergency lines use the phone's call service directly.
 MVVM keeps screens separate from logic, so each part is easier to test. Backend modules let each member work on their own part. Direct calls work even without internet, which matters in a crisis.
 
-## List of implemented features
+## 4. List of implemented features
 
-Flutter Team
+**Flutter Team**
 | Feature | Author |
 |---|---|
-| Log in and authentication | Marlon | 
-| Guided breathing excercises | Laura | 
-| Check-in | German | 
+| Log in as an existing user| Marlon Londoño | 
+| Log in as guest user | Marlon Londoño | 
+| Log in with google account and athentication | Marlon Londoño |
+| Movement detection for enabling or disabling breathing exercises | Laura Barrero |
+| Guided breathing excercises | Laura Barrero | 
+| Check-in questionary | German Jimenez | 
+| Pop-up of recommendation for mood selected in the Check-in | German Jimenez | 
 
-Kotlin Team
+**Kotlin Team**
 | Feature | Author |
 |---|---|
-| Log in and authentication | Alejandro Celis | 
-| Guided breathing excercises | Estefanía Quijano | 
-| Check-in | Leonardo Rueda | 
-
+| Log in as an existing user| Alejando Celis | 
+| Log in as guest user | Alejando Celis| 
+| Log in with google account and athentication | Alejando Celis|
+| Movement detection for enabling or disabling breathing exercises | Estefania Quijano |
+| Guided breathing excercises | Estefania Quijano | 
+| Check-in questionary | Leonardo Rueda| 
+| Pop-up of recommendation for mood selected in the Check-in | Leonardo Rueda | 
