@@ -279,5 +279,5 @@ MVVM keeps screens separate from logic, so each part is easier to test. Backend 
 # Dashboard 
 [ZenMind – Business Questions](https://datastudio.google.com/reporting/b05bbeaf-2691-482c-9f43-112a93467483)
 
-#Crashlytics
+# Crashlytics
 ![Crashlytics](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%202/Crashlytics.png)
