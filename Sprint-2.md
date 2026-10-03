@@ -1,5 +1,3 @@
-# Spring 2
-
 ## Architectural Desing
 
 ### Deployment diagram
