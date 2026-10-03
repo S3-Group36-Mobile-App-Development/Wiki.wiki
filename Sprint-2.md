@@ -21,6 +21,12 @@
 ### Deployment diagram
 ![Deployment diagram](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/6bc716e9d6911868b163fc2caef4b9d52e52f266/Micro%20Sprints/Micro%20Sprint%207/Deployment%20diagram.png)
 
+This diagram shows how the ZenMind mobile apps connect to the backend.
+
+Both apps communicate with the REST API using HTTPS and JSON. The backend runs in a Docker container and uses Prisma to connect to a PostgreSQL database. The apps can also save some information locally on the device.
+
+Rationale. We used this structure to keep the mobile apps, backend, and database separated. This makes the system easier to organize, maintain, and use from both mobile implementations.
+
 # Usability Testing – Consolidated Findings
 
 ## AI Usage Statement
