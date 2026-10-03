@@ -218,7 +218,7 @@ The main improvements identified are:
 
 ```mermaid
 flowchart TD
-    A[Android app - Kotlin] -->|Screen views| B[POST /api/v1/telemetria/eventos]
+    A[Android app] -->|Screen views| B[POST /api/v1/telemetria/eventos]
     B --> C[(eventos_telemetria_app)]
     A -->|Crashes| D[Firebase Crashlytics<br/>custom key: pantalla]
     A -->|Features| E[(check-ins, breathing sessions, etc.)]
