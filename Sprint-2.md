@@ -18,8 +18,6 @@
 | | Laura | 
 | | German | 
 
-## Architectural Desing
-
 ### Deployment diagram
 ![Deployment diagram](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/6bc716e9d6911868b163fc2caef4b9d52e52f266/Micro%20Sprints/Micro%20Sprint%207/Deployment%20diagram.png)
 
