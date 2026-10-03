@@ -228,7 +228,7 @@ Rationale: In the class diagram, User composes Check-in, Panic, SupportContact, 
 ## List of implemented features
 | Feature | Author |
 |---|---|
-| | Marlon | 
-| | Laura | 
+| Log in and authentication | Marlon | 
+| Guided breathing excercises | Laura | 
 | Check-in | German | 
 
