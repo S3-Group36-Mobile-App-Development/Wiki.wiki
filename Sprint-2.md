@@ -221,7 +221,6 @@ flowchart TD
     A[Android app] -->|Screen views| B[POST /api/v1/telemetria/eventos]
     B --> C[(eventos_telemetria_app)]
     A -->|Crashes| D[Firebase Crashlytics<br/>custom key: pantalla]
-    A -->|Features| E[(check-ins, breathing sessions, etc.)]
     C --> F[(Render PostgreSQL - zenmind-db)]
     E --> F
     F --> G[Looker Studio<br/>custom SQL, live connection]
