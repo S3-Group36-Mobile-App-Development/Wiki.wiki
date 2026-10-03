@@ -204,9 +204,14 @@ The main improvements identified are:
 Overall, the results validate the main value proposition while identifying specific UI/UX improvements for the next implementation iteration.
 ---
 # Sprint 2 - Deliverable
-## Implemented business questions
+## 1. Implemented business questions
+|Business Question|Asignee and subgroup|Type and rational|
+|---|---|---|
+|How can I log in authenticate my self in the app?|Marlon Londoño (Flutter) and Alejandro Celis (Kotlin)|Type 2: because|
+|How can I practice breathing exercises so I can be calm and relax?|Laura Barrero (Flutter) and Estefania Quijano (Kotlin) |Type2: because|
+||||
 
-## Analytics pipeline
+## 2. Analytics pipeline
 ![analytics pipeline](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%202/analytics%20pipeline.drawio.png)
 
 ## Architectural design
