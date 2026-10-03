@@ -199,10 +199,11 @@ The main improvements identified are:
 ---
 
 # Sprint 2 - Deliverable
+
 ## 1. Implemented business questions
 |Business Question|Asignee and subgroup|Type and rational|
 |---|---|---|
-|How can I log in authenticate my self in the app?|Marlon Londoño (Flutter) and Alejandro Celis (Kotlin)|Type 2: because|
+|How can I log in authenticate my self in the app?|Marlon Londoño (Flutter) and Alejandro Celis (Kotlin)|Type 2: because it is answered with the very first interaction of the user, necessary to use all its features, that is is the log in view.|
 |How can I practice breathing exercises so I can be calm and relax?|Laura Barrero (Flutter) and Estefania Quijano (Kotlin) |Type2: because it is answered through a daily functionality that is contained in the guided breathing view in the app.|
 |How can I get advice based on the way im feeling?|Germán Jiménez(Flutter) and Leonardo Rueda (Kotlin)|Type 2: because it is answered through the interaction of the user with the app, specifically with the check-in page.|
 
