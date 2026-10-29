@@ -55,4 +55,4 @@ For all the features where it made sense to implement eventual connectivity, we 
 ## Caching strategies
 | Strategy | Feature with it | Why? |
 |---|---|---|
-| Check-in | | |
+|  | Check-in | |
