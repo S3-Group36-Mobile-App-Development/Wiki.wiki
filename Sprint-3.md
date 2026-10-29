@@ -51,3 +51,8 @@ For all the features where it made sense to implement eventual connectivity, we 
 | | Flutter (Dart) | Respira | |
 | | Kotlin | Juegos | | 
 | | Flutter (Dart) | Juegos | |
+
+## Caching strategies
+| Strategy | Feature with it | Why? |
+|---|---|---|
+| Check-in | | |
