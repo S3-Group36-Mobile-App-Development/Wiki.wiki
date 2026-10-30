@@ -34,7 +34,7 @@ For all the features where it made sense to implement eventual connectivity, we 
 | Feature | Why? |
 |---|---|
 | Check-in| |
-| Breathing | It made sense to have this trategy in this feature because it is a way to guarantee that the user will have access to at least one of the guided exercices, so if it is ofline it has one in local, and it can still use the feature, and when it goes back online it will bring the other options from the backend. Also because we want to register the usage and sometimes rating of the feature which, if is done ofline, it will temporaly be saved in local and when back online it will be sent to backend. |
+| Breathing | It made sense to have this trategy in this feature because it is a way to guarantee that the user will have access to at least one of the guided exercices, so if it is ofline it has one locally, and it can still use the feature, and when it goes back online it will bring the other options from the backend. Also because we want to register the usage and sometimes rating of the feature which, if is done ofline, it will temporaly be saved locally and when back online it will be sent to backend. |
 | Flashcards | |
 | Games | |
 | Protocols | |
@@ -43,7 +43,7 @@ For all the features where it made sense to implement eventual connectivity, we 
 | Feature with it | Strategy | Why? |
 |---|---|---|
 | Check-in | | |
-| Breathing | | It made sense to apply this trategy in this feature because we want to guarantee that the user will have access to at least one of the guided exercices, idealy its prefered exercice. If it is localy, the user does not depend on being online to be able to do an exercice. As well, it is important to guarantee this access in case of an emergency or situation of stress in which it is necessary immediate response of the app. |
+| Breathing | | It made sense to apply this trategy in this feature because we want to guarantee that the user will have access to at least one of the guided exercices, idealy its prefered exercice. If it is locally, the user does not depend on being online to be able to do an exercice. As well, it is important to guarantee this access in case of an emergency or situation of stress in which it is necessary immediate response of the app. |
 | Flashcards | | |
 | Games | | |
 
