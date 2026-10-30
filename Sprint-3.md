@@ -33,7 +33,7 @@
 For all the features we decided to implement: **Ofline-First + eventual sincronization with Sync Queue**
 | Feature | Why? |
 |---|---|
-| Check-in| |
+| Check-in| It made sense to have this strategy in this feature because the best moment to register how you feel is the moment you feel it, and that can happen anywhere, even without internet. If the check-in depended on the connection, the user could lose what they wrote or give up and not register their day. With this strategy the check-in is saved on the phone and sent later, so the user never loses their record or their streak. |
 | Breathing | It made sense to have this trategy in this feature because it is a way to guarantee that the user will have access to at least one of the guided exercices, so if it is ofline it has one locally, and it can still use the feature, and when it goes back online it will bring the other options from the backend. Also because we want to register the usage and sometimes rating of the feature which, if is done ofline, it will temporaly be saved locally and when back online it will be sent to backend. |
 | Flashcards | |
 | Games | For this functionality it made sense to have this strategy because we want to be able to save information about each session played by the user. The game itself does not need conectivity, but to save the time of the session and eventually calculate the avarage time of the user, eventual connectivity asures us that even if the user is ofline, the data will be stored locally and when it's back online it will be synchronized in the backend.|
@@ -42,7 +42,7 @@ For all the features we decided to implement: **Ofline-First + eventual sincroni
 ## Local storage strategies
 | Strategy | Feature with it | Why? |
 |---|---|---|
-| | Check-in | |
+|Local Data Base (Room) | Check-in | It made sense to apply this strategy in this feature because we want the user to always know if they already did their check-in today and to see their card, even without internet. Saving the check-ins on the phone also lets guest users use the feature and keep their streak, and makes sure a check-in made offline is not lost before it is sent. |
 | Local Data Base (SQLite) | Breathing | It made sense to apply this trategy in this feature because we want to guarantee that the user will have access to at least one of the guided exercices, idealy its prefered exercice. If it is locally, the user does not depend on being online to be able to do an exercice. As well, it is important to guarantee this access in case of an emergency or situation of stress in which it is necessary immediate response of the app. |
 | | Flashcards | |
 | | Games | | |
@@ -58,5 +58,5 @@ For all the features we decided to implement: **Ofline-First + eventual sincroni
 ## Caching strategies
 | Strategy | Feature with it | Why? |
 |---|---|---|
-|  | Check-in | |
+|LruCache (in memory)| Check-in | It made sense to apply this strategy in this feature because the recommended card is the same for the same mood, so the user should not have to wait for it every time. Keeping it in memory makes the card appear right away, saves mobile data, and lets the user still see their recommendation if they lose the connection.|
 |  | Protocols | |
