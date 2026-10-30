@@ -30,7 +30,7 @@
 | | | |
 
 ## Eventual connectivity strategies
-For all the features where it made sense to implement eventual connectivity, we decided to do: **Ofline-First + eventual sincronization with Sync Queue**
+For all the features we decided to implement: **Ofline-First + eventual sincronization with Sync Queue**
 | Feature | Why? |
 |---|---|
 | Check-in| |
@@ -40,12 +40,12 @@ For all the features where it made sense to implement eventual connectivity, we 
 | Protocols | |
 
 ## Local storage strategies
-| Feature with it | Strategy | Why? |
+| Strategy | Feature with it | Why? |
 |---|---|---|
-| Check-in | | |
-| Breathing | Local Data Base (SQLite) | It made sense to apply this trategy in this feature because we want to guarantee that the user will have access to at least one of the guided exercices, idealy its prefered exercice. If it is locally, the user does not depend on being online to be able to do an exercice. As well, it is important to guarantee this access in case of an emergency or situation of stress in which it is necessary immediate response of the app. |
-| Flashcards | | |
-| Games | | |
+| | Check-in | |
+| Local Data Base (SQLite) | Breathing | It made sense to apply this trategy in this feature because we want to guarantee that the user will have access to at least one of the guided exercices, idealy its prefered exercice. If it is locally, the user does not depend on being online to be able to do an exercice. As well, it is important to guarantee this access in case of an emergency or situation of stress in which it is necessary immediate response of the app. |
+| | Flashcards | |
+| | Games | | |
 
 ## Multi-threading strategies
 | Strategy | Language | Feature with it | Why? |
@@ -59,3 +59,4 @@ For all the features where it made sense to implement eventual connectivity, we 
 | Strategy | Feature with it | Why? |
 |---|---|---|
 |  | Check-in | |
+|  | Protocols | |
