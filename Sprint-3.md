@@ -50,7 +50,7 @@ For all the features where it made sense to implement eventual connectivity, we 
 ## Multi-threading strategies
 | Strategy | Language | Feature with it | Why? |
 |---|---|---|---|
-| | Kotlin | Respira | |
+| | Kotlin | Respira | This strategy is implemented using Kotlin's coroutines, which allow us to establish a logical flow between the callbacks sent by the accelerometer and those received by the coroutine. Three simultaneous processes are running: a timer, a sensor, and a third process that detects movement to determine whether to restart the session. This is important because these processes cannot pause the main thread; they run simultaneously with different delays. |
 | | Flutter (Dart) | Respira | |
 | | Kotlin | Juegos | | 
 | | Flutter (Dart) | Juegos | |
