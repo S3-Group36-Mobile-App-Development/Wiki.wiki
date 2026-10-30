@@ -36,7 +36,7 @@ For all the features where it made sense to implement eventual connectivity, we 
 | Check-in| |
 | Breathing | It made sense to have this trategy in this feature because it is a way to guarantee that the user will have access to at least one of the guided exercices, so if it is ofline it has one locally, and it can still use the feature, and when it goes back online it will bring the other options from the backend. Also because we want to register the usage and sometimes rating of the feature which, if is done ofline, it will temporaly be saved locally and when back online it will be sent to backend. |
 | Flashcards | |
-| Games | |
+| Games | For this functionality it made sense to have this strategy because we want to be able to save information about each session played by the user. The game itself does not need conectivity, but to save the time of the session and eventually calculate the avarage time of the user, eventual connectivity asures us that even if the user is ofline, the data will be stored locally and when it's back online it will be synchronized in the backend.|
 | Protocols | |
 
 ## Local storage strategies
