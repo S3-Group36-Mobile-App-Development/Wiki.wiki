@@ -28,7 +28,7 @@
 | "Respira" | Feature that provides guided excercises for users in stress or anxiety situations. | Corrected (taking into account Sprint 2 feedback)|
 | Authentication | Feature that allows users to regirster, log-in and authenticate in the app.  | Corrected (taking into account Sprint 2 feedback)|
 | Check-in | Feature that allows users to answer a daily survey to check-in and register their status and emotions.  | Corrected (taking into account Sprint 2 feedback)|
-| "Flashcards" | Feature that provides de users usefull and practical information about mental health care, self-care habbits and strategies like the PAP (primeros auxilios psigológicos). | New |
+| "Protocolos" | Feature that provides the users usefull and certified protocols with information about correct response in difficult situations and strategies like the PAP (primeros auxilios psigológicos). | New |
 | "Juegos" | Feature that provides focusing games for the users. | New |
 
 
@@ -37,8 +37,9 @@
 |---|---|---|
 | How can I get advice based on the way I'm feeling? | Type 2: because it is answered through the interaction of the user with the app, specifically with the check-in page. | Germán Jiménez (Flutter) and Leonardo Rueda (Kotlin) |
 | Does the user truly complete the daily check-in every single day? | Type 3: answered in the dashboard with the % of days with a check-in and the current/longest streak. | Alejandro Celis (Kotlin) and Leonardo Rueda (Kotlin) |
-| How frequently is the guided breathing feature used? | Type 3: This question is answered by connecting the backend so that it keeps track of how many times the feature is used, and the session is completed.  | Laura (Flutter) and Estefania (Kotlin) |
-| How can I create and save my personalized protocols so I can use them whenever I need them? | 
+| How frequently is the guided breathing feature used? | Type 3: This question is answered by connecting the backend so that it keeps track of how many times the feature is used, and the session is completed.  | Laura Barrero (Flutter) and Estefania (Kotlin) |
+| How does the users perceive how useful are the breathing exercices provided in the app? | Type 4: | Laura Barrero (Flutter)|
+| How can I create and save my personalized protocols so I can use them whenever I need them? | Type 2: because it is answered through the interaction of the user with the app, specifically with one of the functionalities. | Marlon Londoño (Flutter) and Alejandro Celis (Kotlin)|
 
 **Note**: Some of the questions above were not defined in Sprint 1, but were implemented and analized to be able to complete the asigments for this sprint.
 
@@ -61,10 +62,10 @@ For all the features we decided to implement: **Ofline-First + eventual synchron
 ## Multi-threading strategies
 | Strategy | Language | Feature with it | Why? |
 |---|---|---|---|
-| Corrutinas | Kotlin | Respira | This strategy is implemented using Kotlin's coroutines, which allow us to establish a logical flow between the callbacks sent by the accelerometer and those received by the coroutine. Three simultaneous processes are running: a timer, a sensor, and a third process that detects movement to determine whether to restart the session. This is important because these processes cannot pause the main thread; they run simultaneously with different delays. |
-| Isolates | Flutter (Dart) | Respira | |
-| | Kotlin | Juegos | | 
-| Isolates | Flutter (Dart) | Juegos | We used isolates in the games feature to generate the bubble positions for each round. Before a game starts, we need to place several bubbles on the screen without letting them overlap, and finding valid spots means trying random positions and checking the distance to the others many times. Running all those attempts on the main thread could make the screen freeze for a moment, so we moved that work to a separate isolate with Isolate.run. The isolate calculates all the positions and returns them, so the UI stays smooth and the game starts without any lag.|
+| Corrutinas | Kotlin | Breathing | This strategy is implemented using Kotlin's coroutines, which allow us to establish a logical flow between the callbacks sent by the accelerometer and those received by the coroutine. Three simultaneous processes are running: a timer, a sensor, and a third process that detects movement to determine whether to restart the session. This is important because these processes cannot pause the main thread; they run simultaneously with different delays. |
+| Isolates | Flutter (Dart) | Breathing | |
+| | Kotlin | Games| | 
+| Isolates | Flutter (Dart) | Games | We used isolates in the games feature to generate the bubble positions for each round. Before a game starts, we need to place several bubbles on the screen without letting them overlap, and finding valid spots means trying random positions and checking the distance to the others many times. Running all those attempts on the main thread could make the screen freeze for a moment, so we moved that work to a separate isolate with Isolate.run. The isolate calculates all the positions and returns them, so the UI stays smooth and the game starts without any lag.|
 
 ## Caching strategies
 | Strategy | Feature with it | Why? |
