@@ -1,6 +1,14 @@
 # Eventual Connectivity strategy
 
 ### Eventual connectivity scenarios
+|Scenario description | How the app behaves | Evidence |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+| | | |
+
+### Breathing (Kotlin) - Estefanía Quijano
 |Scenario description | How the app behaves |
 |---|---|
 | The user completes a breathing exercise with internet | The session is saved on the phone and sent to the backend right away. The exercise's global usage count goes up by one. The user does not see any technical detail, the flow stays calm and uninterrupted. |
@@ -8,16 +16,8 @@
 | The internet comes back | The user does not have to do anything: a background worker detects the connection and sends the pending sessions automatically, even if the user already left the breathing screen. Once sent, the local record is marked as synced (synced = 1). |
 #### Evidence
 
-<img width="1920" height="619" alt="Captura de pantalla (1216)" src="https://github.com/user-attachments/assets/9a6d934f-1e40-4dba-a1c6-ca398c392265" />
-<img width="1920" height="625" alt="Captura de pantalla (1217)" src="https://github.com/user-attachments/assets/a82a2fa9-b3fc-404f-b078-0da1171207e4" />
-
-### Breathing (Kotlin) - Estefanía Quijano
-|Scenario description | How the app behaves | Evidence |
-|---|---|---|
-| | | |
-| | | |
-| | | |
-| | | |
+<img width="1920" alt="Captura de pantalla (1216)" src="https://github.com/user-attachments/assets/9a6d934f-1e40-4dba-a1c6-ca398c392265" />
+<img width="1920" alt="Captura de pantalla (1217)" src="https://github.com/user-attachments/assets/a82a2fa9-b3fc-404f-b078-0da1171207e4" />
 
 ### Check-in (Kotlin) — Leonardo Rueda
 
