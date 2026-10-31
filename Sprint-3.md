@@ -2,7 +2,7 @@
 
 ### Eventual connectivity scenarios
 |Scenario description | How the app behaves |
-|---|---|---|
+|---|---|
 | The user completes a breathing exercise with internet | The session is saved on the phone and sent to the backend right away. The exercise's global usage count goes up by one. The user does not see any technical detail, the flow stays calm and uninterrupted. |
 | The user completes a breathing exercise without internet | The session is saved on the phone first, so nothing is lost. It is marked as pending (synced = 0) and queued to be sent later. The exercise finishes normally and the user is not blocked by the lack of connection. |
 | The internet comes back | The user does not have to do anything: a background worker detects the connection and sends the pending sessions automatically, even if the user already left the breathing screen. Once sent, the local record is marked as synced (synced = 1). |
