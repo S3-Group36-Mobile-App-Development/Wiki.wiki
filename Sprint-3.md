@@ -10,7 +10,7 @@
 
 ### Check-in (Kotlin) — Leonardo Rueda
 
-| Scenario description | How the app behaves | Evidence |
+| Scenario description | How the app behaves | Diagram |
 |---|---|---|
 | The user opens Check-in without internet | A banner at the top tells the user there is no connection, and they can close it. The screen still works: the user can choose how they feel and save it, or see the check-in they already did today. | [Screenshot](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%203/checkin-kotlin/checkin1.jpeg?raw=true) |
 | The user saves a check-in without internet | The check-in is saved on the phone, so nothing is lost. A message tells the user it will be sent when the internet comes back, and the screen shows it is pending. | [Screenshot 1](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%203/checkin-kotlin/checkin3.jpeg?raw=true) · [Screenshot 2](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%203/checkin-kotlin/checkin4.jpeg?raw=true) |
