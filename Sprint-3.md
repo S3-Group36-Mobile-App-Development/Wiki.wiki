@@ -13,7 +13,7 @@ Across ZenMind we adopted a single, consistent connectivity strategy: **offline-
 | 2 | Connection comes back when finishing a breathing exercice | After one or more sessions were saved offline, the device regains connectivity. | WorkManager detects the network and runs the sync worker automatically, with no action from the user and even if they left the breathing screen. Each pending session is sent (create + complete) and then marked synced = 1. The exercise's global usage count is updated in the backend. | Anti-pattern: redirection/sync without connectivity check. Avoided by a NetworkType.CONNECTED constraint so the worker only runs when there is a real connection. | Deferred sync with retrieval of pending rows: the worker queries all rows where synced = 0, uploads them, and updates their state on success. | Same breathing session records read from Room (the pending ones) and sent to the backend. |
 | 3 | Upload of data from breathing fails or is interrupted | The worker is running but the backend call fails (server error) or the connection drops mid-sync. | The failed record is kept as pending (it is only marked synced = 1 when both backend calls succeed). The worker returns retry(), so WorkManager retries later with exponential backoff. No session is duplicated locally and nothing is lost. | Anti-pattern: marking data as synced before confirmation. Avoided by marking synced only after a successful response. | Retry with backoff. Pending rows remain in Room until confirmed; unique work (KEEP) prevents queuing duplicate sync tasks for the same data. | Pending breathing session records remaining in Room until successfully uploaded. |
 
-### Check-in (Kotlin)
+### Check-in
 
 | Scenario description | How the app behaves | Diagram |
 |---|---|---|
@@ -22,7 +22,7 @@ Across ZenMind we adopted a single, consistent connectivity strategy: **offline-
 | The internet comes back | The user does not have to do anything: the check-in is sent automatically, even if they are in another screen. A message confirms it was sent. | [GIF](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%203/checkin-kotlin/checkin5.gif) |
 | Guest user | The guest can still do their check-in. It is saved only on their phone, and they can see their streak. | [Screenshot 1](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%203/checkin-kotlin/checkin8.jpeg?raw=true) · [Screenshot 2](https://github.com/S3-Group36-Mobile-App-Development/Wiki/blob/main/Sprints/Sprint%203/checkin-kotlin/checkin6.jpeg?raw=true) |
 
-### Games (Kotlin)
+### Games
 
 | ID | Title | Event Description | System Response | Possible Antipatterns | Caching and Retrieving Strategy | Stored Data Type |
 |---|---|---|---|---|---|---|
