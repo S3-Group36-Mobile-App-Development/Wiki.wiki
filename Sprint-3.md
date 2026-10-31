@@ -34,7 +34,7 @@
 |---|---|---|
 | How can I get advice based on the way I'm feeling? | Type 2: because it is answered through the interaction of the user with the app, specifically with the check-in page. | Germán Jiménez (Flutter) and Leonardo Rueda (Kotlin) |
 | Does the user truly complete the daily check-in every single day? | Type 3: answered in the dashboard with the % of days with a check-in and the current/longest streak. | Alejandro Celis (Kotlin) and Leonardo Rueda (Kotlin) |
-| | | |
+| How frequently is the guided breathing feature used? | Type 3: This question is answered by connecting the backend so that it keeps track of how many times the feature is used, and the session is completed.  | Laura (Flutter) and Estefania (Kotlin) |
 
 ## Eventual connectivity strategies
 For all the features we decided to implement: **Ofline-First + eventual synchronization with Sync Queue**
