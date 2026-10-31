@@ -37,7 +37,7 @@
 | | | |
 
 ## Eventual connectivity strategies
-For all the features we decided to implement: **Ofline-First + eventual sincronization with Sync Queue**
+For all the features we decided to implement: **Ofline-First + eventual synchronization with Sync Queue**
 | Feature | Why? |
 |---|---|
 | Check-in| It made sense to have this strategy in this feature because the best moment to register how you feel is the moment you feel it, and that can happen anywhere, even without internet. If the check-in depended on the connection, the user could lose what they wrote or give up and not register their day. With this strategy the check-in is saved on the phone and sent later, so the user never loses their record or their streak. |
