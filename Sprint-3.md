@@ -32,8 +32,8 @@
 ## Business Questions
 | BQ | Type and Rational | Asignee (subgroup) |
 |---|---|---|
-| Does the user truly complete the daily check-in every single day? | **Type 3.** We want to know if students really make Check-in a daily habit or if they stop using it after a few days. The app sends an event each time the user opens Check-in, saves a check-in (with the mood and whether it was saved online, offline or as guest) and with their current streak. With this we can see how many days in a row users keep their check-in and when they drop it, and decide if we need reminders or changes to the feature. | Kotlin — Leonardo Rueda |
-| Where can I find advices or recommended habits to care for my mental health? | **Type 2.** When the user saves how they feel, the app answers this question for them right away: it shows a recommended card for their mood (for example, anxiety or stress) and, when they feel anxious, suggests a breathing exercise. The user gets advice at the moment they need it, without having to look for it. | Kotlin — Leonardo Rueda |
+| How can I get advice based on the way I'm feeling? | Type 2: because it is answered through the interaction of the user with the app, specifically with the check-in page. | Germán Jiménez (Flutter) and Leonardo Rueda (Kotlin) |
+| Does the user truly complete the daily check-in every single day? | Type 3: answered in the dashboard with the % of days with a check-in and the current/longest streak. | Alejandro Celis (Kotlin) and Leonardo Rueda (Kotlin) |
 | | | |
 
 ## Eventual connectivity strategies
