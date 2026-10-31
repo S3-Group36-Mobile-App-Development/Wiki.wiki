@@ -64,4 +64,4 @@ For all the features we decided to implement: **Ofline-First + eventual synchron
 | Strategy | Feature with it | Why? |
 |---|---|---|
 |LRU Cache (in memory)| Check-in | It made sense to apply this strategy in this feature because the recommended card is the same for the same mood, so the user should not have to wait for it every time. Keeping it in memory makes the card appear right away, saves mobile data, and lets the user still see their recommendation if they lose the connection.|
-|  | Protocols | |
+| LRU Cache (in memory) | Protocols | We used an in-memory LRU cache in the protocols feature because users often open the same protocols more than once. The cache keeps the most recently used protocols in memory (up to a fixed capacity), and every time a protocol is read it moves to the front, so the least recently used one is dropped when the cache is full. This way the app doesn't have to read from the local database every time, the protocols load faster, and the user gets a smoother experience when going back to them.|
