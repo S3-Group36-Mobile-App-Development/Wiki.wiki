@@ -8,6 +8,12 @@
 | | | |
 | | | |
 
+| ID | Title | Event Description | System Response | Possible Antipatterns | Caching and Retrieving Strategy | Stored Data Type |
+|---|---|---|---|---|---|---|
+| 1 | Complete a session offline | The user finishes a full breathing exercise while the device has no internet connection (Wi-Fi or mobile). | The session is written to the local Room database first and marked as pending (synced = 0). The exercise finishes normally and the user is not blocked. A sync task is queued to run later. | Anti-pattern: data loss on network failure. Avoided by writing locally before any network call, so the usage record is never lost. | Write-local-first. The completed session is stored in Room immediately; the upload is deferred to a background worker with a network constraint. | A breathing session record: local id, ejercicioId, completedAt (timestamp), synced flag. |
+| 2 | Connection comes back | After one or more sessions were saved offline, the device regains connectivity. | WorkManager detects the network and runs the sync worker automatically, with no action from the user and even if they left the breathing screen. Each pending session is sent (create + complete) and then marked synced = 1. The exercise's global usage count is updated in the backend. | Anti-pattern: redirection/sync without connectivity check. Avoided by a NetworkType.CONNECTED constraint so the worker only runs when there is a real connection. | Deferred sync with retrieval of pending rows: the worker queries all rows where synced = 0, uploads them, and updates their state on success. | Same breathing session records read from Room (the pending ones) and sent to the backend. |
+| 3 | Upload fails or is interrupted | The worker is running but the backend call fails (server error) or the connection drops mid-sync. | The failed record is kept as pending (it is only marked synced = 1 when both backend calls succeed). The worker returns retry(), so WorkManager retries later with exponential backoff. No session is duplicated locally and nothing is lost. | Anti-pattern: marking data as synced before confirmation. Avoided by marking synced only after a successful response. | Retry with backoff. Pending rows remain in Room until confirmed; unique work (KEEP) prevents queuing duplicate sync tasks for the same data. | Pending breathing session records remaining in Room until successfully uploaded. |
+
 ### Check-in (Kotlin) — Leonardo Rueda
 
 | Scenario description | How the app behaves | Diagram |
