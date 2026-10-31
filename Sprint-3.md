@@ -12,7 +12,7 @@
 
 | Scenario description | How the app behaves | Evidence |
 |---|---|---|
-| The user opens Check-in without internet (for example, on the bus or in a classroom with no signal) | A banner at the top tells the user there is no connection, and they can close it. The screen still works: the user can choose how they feel and save it, or see the check-in they already did today. | _(screenshot)_ |
+| The user opens Check-in without internet | A banner at the top tells the user there is no connection, and they can close it. The screen still works: the user can choose how they feel and save it, or see the check-in they already did today. | _(screenshot)_ |
 | The user saves a check-in without internet | The check-in is saved on the phone, so nothing is lost. A message tells the user it will be sent when the internet comes back, and the screen shows it is pending. | _(screenshot)_ |
 | The internet comes back | The user does not have to do anything: the check-in is sent automatically, even if they are in another screen. A message confirms it was sent. | _(video)_ |
 | Guest user | The guest can still do their check-in. It is saved only on their phone, and they can see their streak. | _(screenshot)_ |
