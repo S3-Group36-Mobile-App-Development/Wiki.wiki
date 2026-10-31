@@ -1,12 +1,9 @@
+**Shortcuts for issues and kanban**
+[Kanban Flutter Sprint 3](https://github.com/orgs/S3-Group36-Mobile-App-Development/projects/1/views/2)
+
 # Eventual Connectivity strategy
 
 ## Eventual connectivity scenarios
-|Scenario description | How the app behaves | Evidence |
-|---|---|---|
-| | | |
-| | | |
-| | | |
-| | | |
 
 | ID | Title | Event Description | System Response | Possible Antipatterns | Caching and Retrieving Strategy | Stored Data Type |
 |---|---|---|---|---|---|---|
@@ -41,6 +38,9 @@
 | How can I get advice based on the way I'm feeling? | Type 2: because it is answered through the interaction of the user with the app, specifically with the check-in page. | Germán Jiménez (Flutter) and Leonardo Rueda (Kotlin) |
 | Does the user truly complete the daily check-in every single day? | Type 3: answered in the dashboard with the % of days with a check-in and the current/longest streak. | Alejandro Celis (Kotlin) and Leonardo Rueda (Kotlin) |
 | How frequently is the guided breathing feature used? | Type 3: This question is answered by connecting the backend so that it keeps track of how many times the feature is used, and the session is completed.  | Laura (Flutter) and Estefania (Kotlin) |
+| How can I create and save my personalized protocols so I can use them whenever I need them? | 
+
+**Note**: Some of the questions above were not defined in Sprint 1, but were implemented and analized to be able to complete the asigments for this sprint.
 
 ## Eventual connectivity strategies
 For all the features we decided to implement: **Ofline-First + eventual synchronization with Sync Queue**
