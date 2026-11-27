@@ -24,3 +24,63 @@ Compared with the original proposal, the final implementation covers the main pi
 | Profile | Preserve support-network and panic functionalities | |
 
 ## 5. Functionalities per teammate
+
+### Estefanía Quijano (Kotlin)
+### 5.1 Features Delivered (Sprints 2, 3 & 4)
+
+| Feature | Sprint | Description |
+| :--- | :--- | :--- |
+| **Guided breathing exercises** | Sprint 2 | Guided breathing screen with timer and pause, resume and finish controls. |
+| **Breathing session paused by movement** | Sprint 2 | The accelerometer detects movement and pauses the session; if there is no movement, it continues. |
+| **Breathing exercise catalog** | Sprint 3 | Catalog of exercises served by the backend, available from a local copy. |
+| **Favorite breathing exercise** | Sprint 3 | The user's favorite exercise is remembered and opens first. |
+| **Offline breathing sessions with sync** | Sprint 3 | Completed sessions are saved locally and sent to the backend when there is connection. |
+| **Panic button** | Sprint 3 | The trusted contact is stored locally and the call goes through the phone's dialer. |
+| **Flashcards** | Sprint 4 | Cards fetched from the backend and kept in cache. |
+
+---
+
+### 5.2 Business Questions (BQs)
+
+| BQ | Made by | Type | Rationale |
+| :--- | :--- | :--- | :--- |
+| **How can I practice breathing exercises so I can be calm and relax?** | Estefanía Quijano (Kotlin) and Laura Barrero (Flutter) | Type 2 | Answered through the guided breathing view the user interacts with. *(Sprint 2)* |
+| **How frequently is the guided breathing feature used?** | Estefanía Quijano (Kotlin) and Laura Barrero (Flutter) | Type 3 | Answered by recording completed sessions in the backend. *(Sprint 3)* |
+| **Where can I find advices or recommended habits to care for my mental health?** | Estefanía Quijano (Kotlin) | Type 2 | Answered through the flashcards the user browses. *(Sprint 4)* |
+| **Which information cards have the lowest usefulness ratings?** | Estefanía Quijano (Kotlin) | Type 3 | Answered by collecting the ratings users give to each flashcard and aggregating them in the backend, so the team can identify which cards are least useful and improve them. (Sprint 4)* |
+
+---
+
+### 5.3 Eventual Connectivity Strategies
+
+| Feature | Strategy | Why |
+| :--- | :--- | :--- |
+| **Breathing sessions (Sprint 3)** | Offline-first with Room. The session is saved locally as pending and uploaded when the connection returns. | A student may need to breathe without internet, and the usage record should not be lost. |
+| **Flashcards (Sprint 4)** | Read-only. Each request tries the backend first and falls back to cache if it fails. | The cards stay available offline and refresh when the connection returns. There are no pending writes, so it is not a full sync strategy. |
+
+---
+
+### 5.4 Local Storage Strategies
+
+| Strategy | Feature | Why |
+| :--- | :--- | :--- |
+| **Room** | Breathing sessions | Sessions survive without connection until they are synced. |
+| **Room** | Panic button | The trusted contact must be available in a crisis without internet. |
+| **SharedPreferences** | Favorite exercise | It is a single small value, so a database would be excessive. |
+
+---
+
+### 5.5 Multi-Threading Strategies
+
+| Strategy | Feature | Why |
+| :--- | :--- | :--- |
+| **Kotlin coroutines** | Breathing | Three concurrent tasks: the one that drives the interface animation, the accelerometer listener, and the one that pauses the session according to movement. None of them can block the main thread. |
+
+---
+
+### 5.6 Caching Strategies
+
+| Strategy | Feature | Why |
+| :--- | :--- | :--- |
+| **Catalog cache** | Breathing (Sprint 3) | The catalog opens without waiting for the network. |
+| **Flashcards cache, network-first** | Flashcards (Sprint 4) | Each call updates from the backend and shows the cache if the update fails, so the user always sees cards. |
