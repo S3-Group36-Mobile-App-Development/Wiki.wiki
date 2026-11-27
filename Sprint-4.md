@@ -17,7 +17,7 @@ Compared with the original proposal, the final implementation covers the main pi
 
 ## 4. New Views
 | View | Flutter / Kotlin | BQ |
-|---|---|
+|---|---|---|
 | Flashcard | Laura Barrero and Estefanía Quijano | What is the approval rate for each card? (Type 4) |
 | Panic Buttom | Laura Barrero and Estefanía Quijano | Do not apply | |
 | Protocolos | Simplify interaction during high-stress situations | |
