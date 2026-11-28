@@ -38,8 +38,8 @@ Compared with the original proposal, the final implementation covers the main pi
 | **Favorite breathing exercise** | 3 | The user's favorite exercise is remembered, saved locally and opens first when it's desconected. | Laura Barrero |
 | **Rate breathing session experience** | 3 | After the user has finished a breathing session, there is a posibility to rate his or her experience, giving us an important opinion about the actual help provided by the exercice. | Laura Barrero |
 | **Protocols** | 3 | Group of different protocols that are certified and recomended profesionaly for psycological emergencies, displayed and saved locally if there is no connection. | Marlon Londoño |
-| **Create personalized Protocol** and edit after created | 3 | | Marlon Londoño |
-| **Games** | 3 | | Marlon Londoño |
+| **Create personalized Protocol** and edit after created | 3 | The user is able to create a personalized protocol to adapt the different recomended steps to a step by step fully aligned with their needs and the strategies that work for them. This is saved in cache for fast and easy edit after creating it. | Marlon Londoño |
+| **Games** | 3 | Game sessions with different patterns in the board to always surprise the user when playing a session. The results for every session are registerd in the backend, if the user is disconnected it will save locally and lates synchronized when connected. | Marlon Londoño |
 || 3 || Germán Jimenez |
 | **Flashcards** | 4 | Cards with helpful information about self-care, community care and good daily habbits for the users, fetched from the backend and kept in local storage. | Laura Barrero |
 | **Save important flashcards** chosen by the user | 4 | | Laura Barrero |
@@ -64,7 +64,7 @@ Compared with the original proposal, the final implementation covers the main pi
 | How frequently is the guided breathing feature used? | Type 4 |  | Estefanía Quijano |
 | Where can I find advices or recommended habits to care for my mental health? | Type 2 |  | Estefanía Quijano |
 | Which information cards have the lowest usefulness ratings? | Type 3 | Ratings users give to each flashcard and aggregating them in the backend, so the team can identify which cards are least useful and improve them or eliminate them. | Estefanía Quijano |
-| How many times are clicked the diferent wellness features buttons? | Type 3 | | Laura Barrero |
+| How many times are clicked the diferent wellness features buttons? | Type 3 | Knowing and understanding this number will give the team an idea about which bottons are being more used and which are falling behind with their purpose and therefore be able to make decisions about the placement of them in the home page or if the functionality behind them are truely contributing to the app. | Laura Barrero |
 
 
 ## c. Eventual Connectivity Strategies
