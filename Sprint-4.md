@@ -25,23 +25,23 @@ Compared with the original proposal, the final implementation covers the main pi
 | Profile | Flutter and Kotlin | Germán Jimenez and Alejandtro Celis |
 
 
-# 5. Functionalities per teammate
+# 5. Descriptions and specifications of implementation
 
 ## a. List of implemented features (Sprints 2, 3 and 4)
 ### Flutter
 | Feature | Sprint | Description | Asignee |
 |---|---|---|---|
-| **Log-in and registration** with autentication | 2 | | Marlon Londoño |
-| **Guided breathing exercises** with movement sensor | 2 |Guided breathing screen with timer and pause, resume and finish controls. The accelerometer detects movement and restricts the session while is not still; if there is no movement, it allows the user to start. | Laura Barrero |
+| **Log-in and registration** with autentication | 2 | View with every option to log-in to the app as guest, register as new user or log-in with autentication for an existent user in the backend. | Marlon Londoño |
+| **Guided breathing exercises** with movement sensor | 2 | Guided breathing view with animation, timer and pause, resume and finish controls. The accelerometer detects movement and restricts the session while is not still; if there is no movement, it allows the user to start. | Laura Barrero |
 | **Daily check-in** | 2 | | Germán Jimenez |
 | **Breathing exercise catalog** and offline breathing sessions with sync | 3 | Catalog of different exercises served by the backend, available from a local copy. Completed sessions are saved locally and sent to the backend when there is connection. | Laura Barrero |
 | **Favorite breathing exercise** | 3 | The user's favorite exercise is remembered, saved locally and opens first when it's desconected. | Laura Barrero |
 | **Rate breathing session experience** | 3 | After the user has finished a breathing session, there is a posibility to rate his or her experience, giving us an important opinion about the actual help provided by the exercice. | Laura Barrero |
-| **Protocols** | 3 | | Marlon Londoño |
+| **Protocols** | 3 | Group of different protocols that are certified and recomended profesionaly for psycological emergencies, displayed and saved locally if there is no connection. | Marlon Londoño |
 | **Create personalized Protocol** and edit after created | 3 | | Marlon Londoño |
 | **Games** | 3 | | Marlon Londoño |
 || 3 || Germán Jimenez |
-| **Flashcards** | 4 | Cards with helpful information for the users, fetched from the backend and kept in local storage. | Laura Barrero |
+| **Flashcards** | 4 | Cards with helpful information about self-care, community care and good daily habbits for the users, fetched from the backend and kept in local storage. | Laura Barrero |
 | **Save important flashcards** chosen by the user | 4 | | Laura Barrero |
 | **Panic button** | 4 | | Marlon Londoño |
 | **Support network** | 4 | | Marlon Londoño |
