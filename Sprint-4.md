@@ -132,3 +132,7 @@ Without the key, every visible item was recomposed each time the order changed. 
 Analysis
 
 The change removes work that produced no visible difference: the same topic cards were being drawn again only because they moved. The cost is one lambda parameter and no extra memory or complexity. The id is already unique in our data model, which makes it a safe key. It also prevents state loss in items when the list changes, since each item keeps its identity.
+
+To test this implementation we use a buttom like this:
+<img width="720" alt="2" src="https://github.com/user-attachments/assets/3e1dac6c-1562-4db3-add1-5de7ce1be61a" />
+<img width="720" alt="1" src="https://github.com/user-attachments/assets/be7aaab5-06c9-4484-af1a-a3658190eb0e" />
