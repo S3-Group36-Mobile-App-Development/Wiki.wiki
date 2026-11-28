@@ -123,8 +123,8 @@ The tool also tells us that the time that takes to paint the images is reduced:
 |**Photos for the daily check in and eventual sync**| 3 |The user can take photos of the day and save them. Also, the daily check in is save locally in case the backend can not be reach| Germán Jimenez |
 | **Flashcards** | 4 | Cards with helpful information about self-care, community care and good daily habbits for the users, fetched from the backend and kept in local storage. | Laura Barrero |
 | **Save important flashcards** chosen by the user | 4 | The user can save locally the flashcard of his or her preference so they are always available, even when the user loses connectivity. | Laura Barrero |
-| **Panic button** | 4 | | Marlon Londoño |
-| **Support network** | 4 | | Marlon Londoño |
+| **Panic button** | 4 | A direct emergency button that stores a trusted contact in local storage and calls it through the phone's dialer, so a student in crisis can reach someone even without internet. The contact can be added, edited or removed, and the view warns when there is no connection. | Marlon Londoño |
+| **Support network** | 4 | A network of trusted people and emergency hotlines. Personal support contacts are fetched from the backend and kept locally; the user can create and edit contacts, and chosen contacts are downloaded so they stay available offline. Hotlines and contacts can be called from the phone's dialer. Contacts created or edited without connection are saved as pending and synced when the internet returns.| Marlon Londoño |
 | **Profile** | 4 |Shows the user's name, email, current and longest streak, institution and major. The user can edit their name, choose their institution and major, give or remove consent to share anonymous data, log out and delete their account. Edits made without internet are saved on the phone and sent when the connection returns. Guests see their local streak and an invitation to create an account. | Germán Jimenez |
 
 
