@@ -6,7 +6,7 @@
 
 ---
 
-## 2. Value Proposition 
+# 2. Value Proposition 
 Our value proposition promised university students an accessible, reliable and personalized tool to manage academic stress, build self-care habits and react to moments of anxiety. The implemented features deliver the core of that promise. Guided breathing gives an immediate calming mechanism, and alerts the user to their movement to encourage greater focus during the exercise. The daily check-in tracks emotional progress with streaks and recommends a flashcard based on the selected mood, which covers personalization and habit building. The flashcards give short, concrete actions without long lists of options. "Protocolos" offers psychological first aid content and lets users create their own protocols, and the attention games add a low-pressure way to release stress. The panic button stores the trusted contact in local storage and calls through the phone's dialer, so a student in crisis can reach someone even without internet. The offline-first strategy with eventual synchronization supports the "when they need it" part of the promise across the whole app.
 
 The business questions show the value is also measurable. Type 2 questions (login, advice by mood, personalized protocols) are answered through user interaction. Type 3 and 4 questions (breathing frequency, check-in completion, usage by week and major) are answered in the dashboard. This supports the institutional side of our revenue model: universities can buy the app because it gives them anonymized trends for planning wellness campaigns. Usability testing also supports the design: 5 of 6 respondents would use the app, 5 of 6 found all functionalities relevant, and the palette scored 4.4/5. The support network and panic functionality were among the most valued features, although the sample is small and the test was done on a prototype.
@@ -15,7 +15,7 @@ Compared with the original proposal, the final implementation covers the main pi
 
 ---
 
-## 4. New Views
+# 4. New Views
 | View | Language(s) | Asignee(s) |
 |---|---|---|
 | Flashcard | Flutter and Kotlin | Laura Barrero and Estefanía Quijano |
@@ -25,26 +25,32 @@ Compared with the original proposal, the final implementation covers the main pi
 | Profile | Flutter and Kotlin | Germán Jimenez and Alejandtro Celis |
 
 
-## 5. Functionalities per teammate
+# 5. Functionalities per teammate
 
-What is the approval rate for each card? (Type 4)
-### Estefanía Quijano (Kotlin)
-### 5.1 Features Delivered (Sprints 2, 3 & 4)
+## a. List of implemented features (Sprints 2, 3 and 4)
+### Flutter
+| Feature | Sprint | Description | Asignee |
+|---|---|---|---|
+| **Guided breathing exercises** with movement sensor | Sprint 2 |Guided breathing screen with timer and pause, resume and finish controls. The accelerometer detects movement and restricts the session while is not still; if there is no movement, it allows the user to start. | Laura Barrero |
+| **Breathing exercise catalog** and offline breathing sessions with sync | Sprint 3 | Catalog of different exercises served by the backend, available from a local copy. Completed sessions are saved locally and sent to the backend when there is connection. | Laura Barrero |
+| **Favorite breathing exercise** | Sprint 3 | The user's favorite exercise is remembered, saved locally and opens first when it's desconected. | Laura Barrero |
+| **Rate breathing session experience** | Sprint 3 | After the user has finished a breathing session, there is a posibility to rate his or her experience, giving us an important opinion about the actual help provided by the exercice. | Laura Barrero |
+| **Flashcards** | Sprint 4 | Cards with helpful information for the users, fetched from the backend and kept in local storage. | Laura Barrero |
 
-| Feature | Sprint | Description |
-| :--- | :--- | :--- |
-| **Guided breathing exercises** | Sprint 2 | Guided breathing screen with timer and pause, resume and finish controls. |
-| **Breathing session paused by movement** | Sprint 2 | The accelerometer detects movement and pauses the session; if there is no movement, it continues. |
-| **Breathing exercise catalog** | Sprint 3 | Catalog of exercises served by the backend, available from a local copy. |
-| **Favorite breathing exercise** | Sprint 3 | The user's favorite exercise is remembered and opens first. |
-| **Offline breathing sessions with sync** | Sprint 3 | Completed sessions are saved locally and sent to the backend when there is connection. |
-| **Panic button** | Sprint 3 | The trusted contact is stored locally and the call goes through the phone's dialer. |
-| **Flashcards** | Sprint 4 | Cards fetched from the backend and kept in cache. |
+### Kotlin
+| Feature | Sprint | Description | Asignee |
+|---|---|---|---|
+| **Guided breathing exercises** with movement sensor | Sprint 2 |Guided breathing screen with timer and pause, resume and finish controls. The accelerometer detects movement and pauses the session; if there is no movement, it continues. | Estefania Quijano |
+| **Breathing exercise catalog** and offline breathing sessions with sync | Sprint 3 | Catalog of different exercises served by the backend, available from a local copy. Completed sessions are saved locally and sent to the backend when there is connection. | Estefania Quijano |
+| **Favorite breathing exercise** | Sprint 3 | The user's favorite exercise is remembered, saved locally and opens first. | Estefanía Quijano |
+| **Panic button** | Sprint 3 | The trusted contact is stored locally and the call goes through the phone's dialer. | Estefania Quijano |
+| **Flashcards** | Sprint 4 | Cards with helpful information for the users, fetched from the backend and kept in cache. | Estefania Quijano |
 
----
+
 
 ### 5.2 Business Questions (BQs)
 
+What is the approval rate for each card? (Type 4)
 | BQ | Made by | Type | Rationale |
 | :--- | :--- | :--- | :--- |
 | **How can I practice breathing exercises so I can be calm and relax?** | Estefanía Quijano (Kotlin) and Laura Barrero (Flutter) | Type 2 | Answered through the guided breathing view the user interacts with. *(Sprint 2)* |
