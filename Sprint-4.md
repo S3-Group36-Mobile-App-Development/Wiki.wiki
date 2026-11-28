@@ -33,19 +33,20 @@ Compared with the original proposal, the final implementation covers the main pi
 |---|---|---|---|
 | **Log-in and registration** with autentication | 2 | View with every option to log-in to the app as guest, register as new user or log-in with autentication for an existent user in the backend. | Marlon Londoño |
 | **Guided breathing exercises** with movement sensor | 2 | Guided breathing view with animation, timer and pause, resume and finish controls. The accelerometer detects movement and restricts the session while is not still; if there is no movement, it allows the user to start. | Laura Barrero |
-| **Daily check-in** | 2 | | Germán Jimenez |
+| **Daily check-in** | 2 | Daily survey where the user chooses how they feel and receives a recommended flashcard for that mood. It also keeps the current and longest streak of days with a check-in.| Germán Jimenez |
 | **Breathing exercise catalog** and offline breathing sessions with sync | 3 | Catalog of different exercises served by the backend, available from a local copy. Completed sessions are saved locally and sent to the backend when there is connection. | Laura Barrero |
 | **Favorite breathing exercise** | 3 | The user's favorite exercise is remembered, saved locally and opens first when it's desconected. | Laura Barrero |
 | **Rate breathing session experience** | 3 | After the user has finished a breathing session, there is a posibility to rate his or her experience, giving us an important opinion about the actual help provided by the exercice. | Laura Barrero |
 | **Protocols** | 3 | Group of different protocols that are certified and recomended profesionaly for psycological emergencies, displayed and saved locally if there is no connection. | Marlon Londoño |
 | **Create personalized Protocol** and edit after created | 3 | The user is able to create a personalized protocol to adapt the different recomended steps to a step by step fully aligned with their needs and the strategies that work for them. This is saved in cache for fast and easy edit after creating it. | Marlon Londoño |
 | **Games** | 3 | Game sessions with different patterns in the board to always surprise the user when playing a session. The results for every session are registerd in the backend, if the user is disconnected it will save locally and lates synchronized when connected. | Marlon Londoño |
-|| 3 || Germán Jimenez |
+|**Photos for the daily check in and eventual sync**| 3 |The user can take photos of the day and save them. Also, the daily check in is save locally in case the backend can not be reach| Germán Jimenez |
 | **Flashcards** | 4 | Cards with helpful information about self-care, community care and good daily habbits for the users, fetched from the backend and kept in local storage. | Laura Barrero |
 | **Save important flashcards** chosen by the user | 4 | | Laura Barrero |
 | **Panic button** | 4 | | Marlon Londoño |
 | **Support network** | 4 | | Marlon Londoño |
-| **Profile** | 4 | | Germán Jimenez |
+| **Profile** | 4 |Shows the user's name, email, current and longest streak, institution and major. The user can edit their name, choose their institution and major, give or remove consent to share anonymous data, log out and delete their account. Edits made without internet are saved on the phone and sent when the connection returns. Guests see their local streak and an invitation to create an account. | Germán Jimenez |
+
 
 ### Kotlin
 | Feature | Sprint | Description | Asignee |
@@ -65,6 +66,7 @@ Compared with the original proposal, the final implementation covers the main pi
 | Where can I find advices or recommended habits to care for my mental health? | Type 2 |  | Estefanía Quijano |
 | Which information cards have the lowest usefulness ratings? | Type 3 | Ratings users give to each flashcard and aggregating them in the backend, so the team can identify which cards are least useful and improve them or eliminate them. | Estefanía Quijano |
 | How many times are clicked the diferent wellness features buttons? | Type 3 | Knowing and understanding this number will give the team an idea about which bottons are being more used and which are falling behind with their purpose and therefore be able to make decisions about the placement of them in the home page or if the functionality behind them are truely contributing to the app. | Laura Barrero |
+|Which majors experience the most anxiety and stress during the semester?|Type 4|The profile is where the student registers their major and gives consent to share anonymous data. The backend crosses the check-ins marked as Ansioso or Estresado with the major of each consenting student, grouped by week, and only shows groups of 5 or more students so nobody can be identified. This helps the university plan wellness campaigns for the majors and weeks with the most stress.|Germán Jiménez|
 
 
 ## c. Eventual Connectivity Strategies
@@ -73,6 +75,7 @@ Compared with the original proposal, the final implementation covers the main pi
 | :--- | :--- | :--- |
 | **Breathing sessions (Sprint 3)** | Offline-first with Room. The session is saved locally as pending and uploaded when the connection returns. | A student may need to breathe without internet, and the usage record should not be lost. |
 | **Flashcards (Sprint 4)** | Read-only. Each request tries the backend first and falls back to cache if it fails. | The cards stay available offline and refresh when the connection returns. There are no pending writes, so it is not a full sync strategy. |
+|**Profile (Sprint 4, Flutter)**|Offline-first. Edits save on the phone first then are saved in the backend|A student may want to update their profile anywhere, and the change should not be lost.|
 
 
 ## d. Local Storage Strategies
@@ -81,7 +84,8 @@ Compared with the original proposal, the final implementation covers the main pi
 | :--- | :--- | :--- |
 | **Room** | Breathing sessions | Sessions survive without connection until they are synced. |
 | **Room** | Panic button | The trusted contact must be available in a crisis without internet. |
-| **SharedPreferences** | Favorite exercise | It is a single small value, so a database would be excessive. |
+| **SharedPreferences** | Favorite exercise | It is a single small value, so a database would be excessive. | | **SharedPreferences** | Profile | The institutions and programs are save as small JSON documents that are deleted when the user logs out so the data does not get stored in the phone. |
+
 
 
 ## e. Multi-Threading Strategies
@@ -89,7 +93,7 @@ Compared with the original proposal, the final implementation covers the main pi
 | Strategy | Feature | Why |
 | :--- | :--- | :--- |
 | **Kotlin coroutines** | Breathing | Three concurrent tasks: the one that drives the interface animation, the accelerometer listener, and the one that pauses the session according to movement. None of them can block the main thread. |
-
+|Isolates and futures| Profile | They are used do the main trhad keeps drawing the profile while its informations is being load on a list to show the personal data.|
 
 ## f. Caching Strategies
 
