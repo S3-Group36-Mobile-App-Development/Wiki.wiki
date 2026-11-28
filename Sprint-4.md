@@ -143,6 +143,30 @@ CAPTURAS_DESPUES
 ### Analysis
 Bitmap memory dropped 66% and the image folder 94%, with no visible change on the Home. This matters most on low-end phones. In Check-in, no new formatters are created when the screen opens. The 8 remaining JSONObject come from other repositories that also read the token (Protocols, Games), which were not part of this change. The cost is a small lock on the date functions, which run only a few times per screen.
 
+## Feature Profile (Kotlin)
+
+In the profile screen, we show when the user joined ZenMind, for example, "November 2026". Before this change, Compose could call `joinedDate(profile.createdAt)` again when the screen recomposed. This function parses the date and creates date formatters even when the date is still the same.
+
+Before:
+
+```kotlin
+val joined = joinedDate(profile.createdAt)
+```
+
+After:
+
+```kotlin
+val joined = remember(profile.createdAt) {
+    joinedDate(profile.createdAt)
+}
+```
+
+With `remember`, Compose keeps the formatted date while `createdAt` stays the same. If the date changes, the function runs again. This is a small change in `ProfileScreen.kt`; it does not change what the user sees.
+
+**Measurement:** We did not run before-and-after profiling for this specific change because there was no device connected for the instrumented test. The unit tests and APK build passed, but we cannot give a measured speedup or percentage for this optimization.
+
+[ProfileScreen.kt](https://github.com/S3-Group36-Mobile-App-Development/Kotlin/blob/bee4c77a7dbe9a686305b8f2986965a15244d996/app/src/main/java/com/zenmind/kotlin/features/profile/view/ProfileScreen.kt)
+
 ---
 
 # 4. New Views
@@ -152,7 +176,8 @@ Bitmap memory dropped 66% and the image folder 94%, with no visible change on th
 | Panic Buttom | Flutter and Kotlin | Marlon Londoño and Leonardo Rueda|
 | Support network | Flutter | Marlon Londoño and Estefanía Quijano|
 | Protocols | Kotlin | Leonardo Rueda |
-| Profile | Flutter and Kotlin | Germán Jimenez and Alejandtro Celis |
+| Profile | Flutter and Kotlin | Germán Jimenez and Kotlin |
+| Edit Profile | Kotlin | Kotlin |
 
 
 # 5. Descriptions and specifications of implementation
@@ -193,6 +218,7 @@ Bitmap memory dropped 66% and the image folder 94%, with no visible change on th
 | **Create personalized protocol** | 4 | Users with an account create their own step-by-step protocol. Without connection it is saved as pending and synced later. | Leonardo Rueda |
 | **Panic button** | 4 | One trusted contact saved only on the phone (Room). The big button opens the dialer, so it works without internet. The contact can be added, edited or removed. | Leonardo Rueda |
 | **Flashcard by mood in Check-in** | 4 | Each mood maps to a backend flashcard topic. The card is kept in memory and in Room, so it shows offline. | Leonardo Rueda |
+| **Profile and Edit Profile** | 4 | The user can see their name, email, institution, major and streak. They can edit their name, institution and major. The profile works offline using local data, and edits are saved as pending until they can be sent. Guests see their own local information and an option to log in. | Kotlin |
 
 ## b. Business Questions for Sprint 4 (BQs)
 
@@ -217,6 +243,7 @@ Bitmap memory dropped 66% and the image folder 94%, with no visible change on th
 | **Protocols (Sprint 4, Kotlin)** | Offline-first. Shows Room first and refreshes from the backend. A protocol created offline is saved as pending and uploaded when the connection returns. | First aid content must be available in a crisis, and a created protocol should not be lost. |
 | **Panic button (Sprint 4, Kotlin)** | Local only. The contact never leaves the phone and the call uses the dialer. | A call does not need internet, and the contact is private data of a third person. |
 | **Check-in (Sprint 4, Kotlin)** | Pending check-ins are synced when the connection returns. If the server rejects one permanently, it stays on the phone and the user is told. | Avoids retrying forever and is honest with the user. |
+| **Profile (Sprint 4, Kotlin)** | Offline-first. Profile edits are saved in Room first. After the session is verified and internet returns, the app sends the pending name and institution changes separately. | Users can edit their profile without losing changes when they lose internet. |
 
 
 ## d. Local Storage Strategies
@@ -230,6 +257,8 @@ Bitmap memory dropped 66% and the image folder 94%, with no visible change on th
 | **Room** | Protocols (Kotlin) | List of protocols and pending created ones, with steps stored as JSON through a TypeConverter. |
 | **Room** | Panic button (Kotlin) | A single contact row that is available without internet. |
 | **Room** | Check-in recommended card (Kotlin) | The flashcard of the day is saved with the check-in, so it opens offline. |
+| **Room** | Profile and pending profile changes (Kotlin) | Saves the user profile, institution list, majors and pending edits by account, even after closing the app. |
+| **SharedPreferences and Android Keystore** | Profile session (Kotlin) | Keeps encrypted tokens and the current account id so the app can find the right local profile when offline. |
 
 
 ## e. Multi-Threading Strategies
@@ -239,6 +268,7 @@ Bitmap memory dropped 66% and the image folder 94%, with no visible change on th
 | **Kotlin coroutines** | Breathing | Three concurrent tasks: the one that drives the interface animation, the accelerometer listener, and the one that pauses the session according to movement. None of them can block the main thread. |
 |Isolates and futures| Profile | They are used do the main trhad keeps drawing the profile while its informations is being load on a list to show the personal data.|
 | **Coroutines with Dispatchers.IO (async / withContext)** | Protocols and Check-in (Kotlin) | Room reads and network calls run in IO threads while the UI keeps showing loading or cached data. The UI updates on the main thread. A Mutex prevents two syncs of pending protocols at the same time. |
+| **Kotlin coroutines (`viewModelScope`, `applicationScope`, `Dispatchers.IO`)** | Profile (Sprint 4, Kotlin) | The ViewModel starts tasks without freezing the screen. The Repository runs Room and network work on IO threads, and the app scope can try pending sync after the session is verified. |
 
 ## f. Caching Strategies
 
@@ -248,10 +278,30 @@ Bitmap memory dropped 66% and the image folder 94%, with no visible change on th
 | **Flashcards cache, network-first** | Flashcards (Sprint 4) | Each call updates from the backend and shows the cache if the update fails, so the user always sees cards. |
 | **LruCache (size 5) + Room** | Protocols (Kotlin) | Recently opened protocols open instantly from memory, then from Room, without waiting for the network. |
 | **LruCache + Room + network** | Check-in flashcard (Kotlin) | Two-level cache: memory first, then today's card in Room, and only then the backend. |
+| **ArrayMap + Mutex + Room** | Profile (Sprint 4, Kotlin) | ArrayMap keeps departments grouped by institution in memory, so we do not read the same list from Room every time. Mutex protects the memory cache, and Room keeps the catalog after restarting the app. |
 
+## g. Profile implementation (Sprint 4, Kotlin)
 
+### What was added
 
+We added a Profile screen and an Edit Profile screen in Jetpack Compose. The Profile screen shows the user's name, email, institution, major, current streak and best streak. Users can edit their name, institution and major. The guest profile uses local guest data and has a button to log in. The design follows the Flutter profile with similar cards, colors and icons.
 
+### How the data works
 
+`ProfileRepository` connects Retrofit and Room. The app downloads the profile from `GET /api/v1/usuarios/me` and stores a copy in Room. Later, the screen reads the local copy first, so it can open without internet. The institution catalog is also saved locally. For editing, the app uses the existing `PATCH /api/v1/usuarios/me` and `PUT /api/v1/usuarios/me/institucion` endpoints.
 
+If the user edits the profile offline, the changes are stored in `pending_profile_changes`. The confirmed profile and pending edits are kept separately. When the connection returns, the app checks the session before sending private requests. It only removes a pending change when the server confirms it. Each record is linked to its account id, so two accounts do not use each other's profile data.
 
+Room uses migrations 8 to 9, 9 to 10 and 10 to 11 for the profile tables and compatibility with the other Kotlin changes. These migrations add the required tables and columns without deleting existing game or check-in data.
+
+### Code
+
+- [ProfileRepository.kt](https://github.com/S3-Group36-Mobile-App-Development/Kotlin/blob/bee4c77a7dbe9a686305b8f2986965a15244d996/app/src/main/java/com/zenmind/kotlin/features/profile/data/ProfileRepository.kt) — local reads, ArrayMap and pending sync.
+- [ProfileViewModel.kt](https://github.com/S3-Group36-Mobile-App-Development/Kotlin/blob/bee4c77a7dbe9a686305b8f2986965a15244d996/app/src/main/java/com/zenmind/kotlin/features/profile/viewmodel/ProfileViewModel.kt) — screen state, form validation and coroutines.
+- [ProfileEntities.kt](https://github.com/S3-Group36-Mobile-App-Development/Kotlin/blob/bee4c77a7dbe9a686305b8f2986965a15244d996/app/src/main/java/com/zenmind/kotlin/features/profile/data/local/ProfileEntities.kt) and [ProfileDao.kt](https://github.com/S3-Group36-Mobile-App-Development/Kotlin/blob/bee4c77a7dbe9a686305b8f2986965a15244d996/app/src/main/java/com/zenmind/kotlin/features/profile/data/local/ProfileDao.kt) — local tables and queries.
+- [AppDatabase.kt](https://github.com/S3-Group36-Mobile-App-Development/Kotlin/blob/bee4c77a7dbe9a686305b8f2986965a15244d996/app/src/main/java/com/zenmind/kotlin/core/database/AppDatabase.kt) — Room migrations.
+- [ProfileScreen.kt](https://github.com/S3-Group36-Mobile-App-Development/Kotlin/blob/bee4c77a7dbe9a686305b8f2986965a15244d996/app/src/main/java/com/zenmind/kotlin/features/profile/view/ProfileScreen.kt) and [EditProfileScreen.kt](https://github.com/S3-Group36-Mobile-App-Development/Kotlin/blob/bee4c77a7dbe9a686305b8f2986965a15244d996/app/src/main/java/com/zenmind/kotlin/features/profile/view/EditProfileScreen.kt) — the new screens.
+
+### Tests
+
+The profile was tested on a real Android phone. We tested editing online and offline, restarting the app without internet, syncing after reconnection, guest mode, account separation and navigation. The Kotlin unit tests passed, and the debug APK built successfully. Instrumented tests compiled, but the latest migration tests could not run because the emulator ran out of memory. We do not report these tests as passed.
