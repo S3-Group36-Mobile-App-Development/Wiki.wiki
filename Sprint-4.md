@@ -31,20 +31,30 @@ Compared with the original proposal, the final implementation covers the main pi
 ### Flutter
 | Feature | Sprint | Description | Asignee |
 |---|---|---|---|
-| **Guided breathing exercises** with movement sensor | Sprint 2 |Guided breathing screen with timer and pause, resume and finish controls. The accelerometer detects movement and restricts the session while is not still; if there is no movement, it allows the user to start. | Laura Barrero |
-| **Breathing exercise catalog** and offline breathing sessions with sync | Sprint 3 | Catalog of different exercises served by the backend, available from a local copy. Completed sessions are saved locally and sent to the backend when there is connection. | Laura Barrero |
-| **Favorite breathing exercise** | Sprint 3 | The user's favorite exercise is remembered, saved locally and opens first when it's desconected. | Laura Barrero |
-| **Rate breathing session experience** | Sprint 3 | After the user has finished a breathing session, there is a posibility to rate his or her experience, giving us an important opinion about the actual help provided by the exercice. | Laura Barrero |
-| **Flashcards** | Sprint 4 | Cards with helpful information for the users, fetched from the backend and kept in local storage. | Laura Barrero |
+| **Log-in and registration** with autentication | 2 | | Marlon Londoño |
+| **Guided breathing exercises** with movement sensor | 2 |Guided breathing screen with timer and pause, resume and finish controls. The accelerometer detects movement and restricts the session while is not still; if there is no movement, it allows the user to start. | Laura Barrero |
+| **Daily check-in** | 2 | | Germán Jimenez |
+| **Breathing exercise catalog** and offline breathing sessions with sync | 3 | Catalog of different exercises served by the backend, available from a local copy. Completed sessions are saved locally and sent to the backend when there is connection. | Laura Barrero |
+| **Favorite breathing exercise** | 3 | The user's favorite exercise is remembered, saved locally and opens first when it's desconected. | Laura Barrero |
+| **Rate breathing session experience** | 3 | After the user has finished a breathing session, there is a posibility to rate his or her experience, giving us an important opinion about the actual help provided by the exercice. | Laura Barrero |
+| **Protocols** | 3 | | Marlon Londoño |
+| **Create personalized Protocol** and edit after created | 3 | | Marlon Londoño |
+| **Games** | 3 | | Marlon Londoño |
+|| 3 || Germán Jimenez |
+| **Flashcards** | 4 | Cards with helpful information for the users, fetched from the backend and kept in local storage. | Laura Barrero |
+| **Save important flashcards** chosen by the user** | 4 | | Laura Barrero |
+| **Panic button* | 4 | | Marlon Londoño |
+| **Support network** | 4 | | Marlon Londoño |
+| **Profile** | 4 | | Germán Jimenez |
 
 ### Kotlin
 | Feature | Sprint | Description | Asignee |
 |---|---|---|---|
-| **Guided breathing exercises** with movement sensor | Sprint 2 |Guided breathing screen with timer and pause, resume and finish controls. The accelerometer detects movement and pauses the session; if there is no movement, it continues. | Estefania Quijano |
-| **Breathing exercise catalog** and offline breathing sessions with sync | Sprint 3 | Catalog of different exercises served by the backend, available from a local copy. Completed sessions are saved locally and sent to the backend when there is connection. | Estefania Quijano |
-| **Favorite breathing exercise** | Sprint 3 | The user's favorite exercise is remembered, saved locally and opens first. | Estefanía Quijano |
-| **Panic button** | Sprint 3 | The trusted contact is stored locally and the call goes through the phone's dialer. | Estefania Quijano |
-| **Flashcards** | Sprint 4 | Cards with helpful information for the users, fetched from the backend and kept in cache. | Estefania Quijano |
+| **Guided breathing exercises** with movement sensor | 2 |Guided breathing screen with timer and pause, resume and finish controls. The accelerometer detects movement and pauses the session; if there is no movement, it continues. | Estefania Quijano |
+| **Breathing exercise catalog** and offline breathing sessions with sync | 3 | Catalog of different exercises served by the backend, available from a local copy. Completed sessions are saved locally and sent to the backend when there is connection. | Estefania Quijano |
+| **Favorite breathing exercise** | 3 | The user's favorite exercise is remembered, saved locally and opens first. | Estefanía Quijano |
+| **Panic button** | 3 | The trusted contact is stored locally and the call goes through the phone's dialer. | Estefania Quijano |
+| **Flashcards** | 4 | Cards with helpful information for the users, fetched from the backend and kept in cache. | Estefania Quijano |
 
 
 
