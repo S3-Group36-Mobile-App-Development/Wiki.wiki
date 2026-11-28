@@ -15,6 +15,86 @@ Compared with the original proposal, the final implementation covers the main pi
 
 ---
 
+# 3. Micro-Optimizations
+## Feature Flashcards (Kotlin)
+<img width="1920" alt="Captura de pantalla (1329)" src="https://github.com/user-attachments/assets/f70805fa-1d8c-44ba-b61a-fded804629f0" />
+<img width="1920" alt="Captura de pantalla (1331)" src="https://github.com/user-attachments/assets/c570c9fa-1c98-464b-b252-834815d3dde5" />
+
+The flashcards feature shows the list of topics in a LazyColumn. This list is refreshed from the backend every time the screen is opened, and the order or contents of the topics can change between refreshes. Because it is one of the screens a student opens when looking for quick guidance, we wanted to avoid unnecessary work every time the list changes.
+
+In the original implementation, the items were declared without a key:
+<img width="665" alt="Captura de pantalla 2026-11-28 004129" src="https://github.com/user-attachments/assets/167d67ed-5e12-404b-91b1-529b0353cdb6" />
+
+Without a key, Compose identifies each item by its position in the list. If the topics arrive in a different order, every position receives a different topic, so Compose runs the content of each item again even though the topics themselves have not changed.
+
+Optimization
+
+We gave each item a stable identity using the topic's id:
+<img width="501" alt="Captura de pantalla 2026-11-28 011900" src="https://github.com/user-attachments/assets/e4622934-5884-46bb-b3e8-aa1d11eef119" />
+
+With a key, Compose recognizes each item as the same one even when its position changes. It moves the existing item and skips its recomposition, since its tema parameter is unchanged.
+
+How we measured it
+
+We used the Layout Inspector of Android Studio with "Show recomposition counts" enabled, running the debug build on a physical Motorola edge 50. To force a reorder in a controlled way, we added a temporary debug button that reverses the displayed list. For each version we reset the counters, pressed the button once and recorded the counts of every FlashcardListItemCard. The only difference between the two runs is the key parameter. The debug button was removed afterwards.
+
+
+| Version | FlashcardListItemCard recompositions | FlashcardListItemCard skips |
+| :--- | :---: | :---: |
+| Without key | 2 | 0 |
+| With key | 0 | 2 |
+
+Without the key, every visible item was recomposed each time the order changed. With the key, no item was recomposed and all of them were skipped, because Compose only had to reposition them.
+
+Analysis
+
+The change removes work that produced no visible difference: the same topic cards were being drawn again only because they moved. The cost is one lambda parameter and no extra memory or complexity. The id is already unique in our data model, which makes it a safe key. It also prevents state loss in items when the list changes, since each item keeps its identity.
+
+To test this implementation we use a buttom like this:
+| | |
+|---|---|
+|<img width="720" alt="2" src="https://github.com/user-attachments/assets/3e1dac6c-1562-4db3-add1-5de7ce1be61a" />|<img width="720" alt="1" src="https://github.com/user-attachments/assets/be7aaab5-06c9-4484-af1a-a3658190eb0e" />|
+
+## Feature Home (Flutter)
+
+For this optimization we focus on the home. The home is the first page the user sees once it already log in this page is important because it has six icons that need to be painted in orden to see them.
+
+In the original implementation the images were loaded at their original size, this cause Flutter to keep an imageCache of this icons so the home screen missused memory.
+
+<img width="610" height="1356" alt="WhatsApp Image 2026-11-28 at 12 35 55 AM" src="https://github.com/user-attachments/assets/ca6bd773-92a1-4c87-85dd-6f697bd2ed83" />
+
+To measure this we used Flutter DevTools on a physical phone (Xiaomi 2406APNFAG) and used the tool "Highlight Oversized Images"
+
+<img width="888" height="136" alt="Captura de pantalla 2026-11-27 194041" src="https://github.com/user-attachments/assets/ca6ba909-733c-478a-b7de-5e8d0909ca18" />
+
+Once the tool is used it showed:
+
+<img width="610" height="1356" alt="WhatsApp Image 2026-11-27 at 8 17 25 PM (1)" src="https://github.com/user-attachments/assets/d3dd523e-d081-46d7-a60b-e0c5836d4c33" />
+
+The inverted images shown that the image was bigger than the used in the button, this affected the performance of the app as shown 
+
+<img width="2190" height="1022" alt="Captura de pantalla 2026-11-27 200949" src="https://github.com/user-attachments/assets/41dccaac-3b6b-49c1-8ad4-b32201583ce6" />
+
+To fix this we tell Flutter the sizze each image should be drawn at, calculated from the logical size and the device pixel ratio.
+
+<img width="1122" height="182" alt="Captura de pantalla 2026-11-28 022816" src="https://github.com/user-attachments/assets/86114e6c-316a-458e-9bcb-58b6a5c52346" />
+
+(At home_buttons.dart)
+
+This way we control the size of the images, anchoLogico for width and altoLogico for height, once implemented we run the tool again and it shown:
+
+<img width="610" height="1356" alt="WhatsApp Image 2026-11-28 at 1 04 50 AM" src="https://github.com/user-attachments/assets/eed482cc-e844-40bf-ad9a-bf2004ce828d" />
+
+And finally:
+
+<img width="610" height="1356" alt="WhatsApp Image 2026-11-28 at 2 47 04 AM" src="https://github.com/user-attachments/assets/449a0fc3-3d7a-42d1-aa54-d0d8b0d72681" />
+
+The tool also tells us that the time that takes to paint the images is reduced:
+
+<img width="1574" height="1226" alt="Captura de pantalla 2026-11-28 011832" src="https://github.com/user-attachments/assets/989e9b8d-0f81-4d7a-8791-280910a0b3fe" />
+
+---
+
 # 4. New Views
 | View | Language(s) | Asignee(s) |
 |---|---|---|
@@ -42,7 +122,7 @@ Compared with the original proposal, the final implementation covers the main pi
 | **Games** | 3 | Game sessions with different patterns in the board to always surprise the user when playing a session. The results for every session are registerd in the backend, if the user is disconnected it will save locally and lates synchronized when connected. | Marlon Londoño |
 |**Photos for the daily check in and eventual sync**| 3 |The user can take photos of the day and save them. Also, the daily check in is save locally in case the backend can not be reach| Germán Jimenez |
 | **Flashcards** | 4 | Cards with helpful information about self-care, community care and good daily habbits for the users, fetched from the backend and kept in local storage. | Laura Barrero |
-| **Save important flashcards** chosen by the user | 4 | | Laura Barrero |
+| **Save important flashcards** chosen by the user | 4 | The user can save locally the flashcard of his or her preference so they are always available, even when the user loses connectivity. | Laura Barrero |
 | **Panic button** | 4 | | Marlon Londoño |
 | **Support network** | 4 | | Marlon Londoño |
 | **Profile** | 4 |Shows the user's name, email, current and longest streak, institution and major. The user can edit their name, choose their institution and major, give or remove consent to share anonymous data, log out and delete their account. Edits made without internet are saved on the phone and sent when the connection returns. Guests see their local streak and an invitation to create an account. | Germán Jimenez |
@@ -102,82 +182,6 @@ Compared with the original proposal, the final implementation covers the main pi
 | **Catalog cache** | Breathing (Sprint 3) | The catalog opens without waiting for the network. |
 | **Flashcards cache, network-first** | Flashcards (Sprint 4) | Each call updates from the backend and shows the cache if the update fails, so the user always sees cards. |
 
-# Micro-Optimizations
-## Feature Flashcards (Kotlin)
-<img width="1920" alt="Captura de pantalla (1329)" src="https://github.com/user-attachments/assets/f70805fa-1d8c-44ba-b61a-fded804629f0" />
-<img width="1920" alt="Captura de pantalla (1331)" src="https://github.com/user-attachments/assets/c570c9fa-1c98-464b-b252-834815d3dde5" />
-
-The flashcards feature shows the list of topics in a LazyColumn. This list is refreshed from the backend every time the screen is opened, and the order or contents of the topics can change between refreshes. Because it is one of the screens a student opens when looking for quick guidance, we wanted to avoid unnecessary work every time the list changes.
-
-In the original implementation, the items were declared without a key:
-<img width="665" alt="Captura de pantalla 2026-11-28 004129" src="https://github.com/user-attachments/assets/167d67ed-5e12-404b-91b1-529b0353cdb6" />
-
-Without a key, Compose identifies each item by its position in the list. If the topics arrive in a different order, every position receives a different topic, so Compose runs the content of each item again even though the topics themselves have not changed.
-
-Optimization
-
-We gave each item a stable identity using the topic's id:
-<img width="501" alt="Captura de pantalla 2026-11-28 011900" src="https://github.com/user-attachments/assets/e4622934-5884-46bb-b3e8-aa1d11eef119" />
-
-With a key, Compose recognizes each item as the same one even when its position changes. It moves the existing item and skips its recomposition, since its tema parameter is unchanged.
-
-How we measured it
-
-We used the Layout Inspector of Android Studio with "Show recomposition counts" enabled, running the debug build on a physical Motorola edge 50. To force a reorder in a controlled way, we added a temporary debug button that reverses the displayed list. For each version we reset the counters, pressed the button once and recorded the counts of every FlashcardListItemCard. The only difference between the two runs is the key parameter. The debug button was removed afterwards.
-
-
-| Version | FlashcardListItemCard recompositions | FlashcardListItemCard skips |
-| :--- | :---: | :---: |
-| Without key | 2 | 0 |
-| With key | 0 | 2 |
-
-Without the key, every visible item was recomposed each time the order changed. With the key, no item was recomposed and all of them were skipped, because Compose only had to reposition them.
-
-Analysis
-
-The change removes work that produced no visible difference: the same topic cards were being drawn again only because they moved. The cost is one lambda parameter and no extra memory or complexity. The id is already unique in our data model, which makes it a safe key. It also prevents state loss in items when the list changes, since each item keeps its identity.
-
-To test this implementation we use a buttom like this:
-<img width="720" alt="2" src="https://github.com/user-attachments/assets/3e1dac6c-1562-4db3-add1-5de7ce1be61a" />
-<img width="720" alt="1" src="https://github.com/user-attachments/assets/be7aaab5-06c9-4484-af1a-a3658190eb0e" />
-
-## Feature Home (Flutter)
-
-For this optimization we focus on the home. The home is the first page the user sees once it already log in this page is important because it has six icons that need to be painted in orden to see them.
-
-In the original implementation the images were loaded at their original size, this cause Flutter to keep an imageCache of this icons so the home screen missused memory.
-
-<img width="610" height="1356" alt="WhatsApp Image 2026-11-28 at 12 35 55 AM" src="https://github.com/user-attachments/assets/ca6bd773-92a1-4c87-85dd-6f697bd2ed83" />
-
-To measure this we used Flutter DevTools on a physical phone (Xiaomi 2406APNFAG) and used the tool "Highlight Oversized Images"
-
-<img width="888" height="136" alt="Captura de pantalla 2026-11-27 194041" src="https://github.com/user-attachments/assets/ca6ba909-733c-478a-b7de-5e8d0909ca18" />
-
-Once the tool is used it showed:
-
-<img width="610" height="1356" alt="WhatsApp Image 2026-11-27 at 8 17 25 PM (1)" src="https://github.com/user-attachments/assets/d3dd523e-d081-46d7-a60b-e0c5836d4c33" />
-
-The inverted images shown that the image was bigger than the used in the button, this affected the performance of the app as shown 
-
-<img width="2190" height="1022" alt="Captura de pantalla 2026-11-27 200949" src="https://github.com/user-attachments/assets/41dccaac-3b6b-49c1-8ad4-b32201583ce6" />
-
-To fix this we tell Flutter the sizze each image should be drawn at, calculated from the logical size and the device pixel ratio.
-
-<img width="1122" height="182" alt="Captura de pantalla 2026-11-28 022816" src="https://github.com/user-attachments/assets/86114e6c-316a-458e-9bcb-58b6a5c52346" />
-
-(At home_buttons.dart)
-
-This way we control the size of the images, anchoLogico for width and altoLogico for height, once implemented we run the tool again and it shown:
-
-<img width="610" height="1356" alt="WhatsApp Image 2026-11-28 at 1 04 50 AM" src="https://github.com/user-attachments/assets/eed482cc-e844-40bf-ad9a-bf2004ce828d" />
-
-And finally:
-
-<img width="610" height="1356" alt="WhatsApp Image 2026-11-28 at 2 47 04 AM" src="https://github.com/user-attachments/assets/449a0fc3-3d7a-42d1-aa54-d0d8b0d72681" />
-
-The tool also tells us that the time that takes to paint the images is reduced:
-
-<img width="1574" height="1226" alt="Captura de pantalla 2026-11-28 011832" src="https://github.com/user-attachments/assets/989e9b8d-0f81-4d7a-8791-280910a0b3fe" />
 
 
 
