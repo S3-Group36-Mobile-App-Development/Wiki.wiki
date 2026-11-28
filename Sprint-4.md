@@ -42,8 +42,8 @@ Compared with the original proposal, the final implementation covers the main pi
 | **Games** | 3 | | Marlon Londoño |
 || 3 || Germán Jimenez |
 | **Flashcards** | 4 | Cards with helpful information for the users, fetched from the backend and kept in local storage. | Laura Barrero |
-| **Save important flashcards** chosen by the user** | 4 | | Laura Barrero |
-| **Panic button* | 4 | | Marlon Londoño |
+| **Save important flashcards** chosen by the user | 4 | | Laura Barrero |
+| **Panic button** | 4 | | Marlon Londoño |
 | **Support network** | 4 | | Marlon Londoño |
 | **Profile** | 4 | | Germán Jimenez |
 
@@ -57,29 +57,25 @@ Compared with the original proposal, the final implementation covers the main pi
 | **Flashcards** | 4 | Cards with helpful information for the users, fetched from the backend and kept in cache. | Estefania Quijano |
 
 
+## b. Business Questions for Sprint 4 (BQs)
 
-### 5.2 Business Questions (BQs)
+| BQ | Type | Rationale | Asignee |
+|---|---|---|---|
+| How frequently is the guided breathing feature used? | Type 4 |  | Estefanía Quijano |
+| Where can I find advices or recommended habits to care for my mental health? | Type 2 |  | Estefanía Quijano |
+| Which information cards have the lowest usefulness ratings? | Type 3 | Ratings users give to each flashcard and aggregating them in the backend, so the team can identify which cards are least useful and improve them or eliminate them. | Estefanía Quijano |
+| How many times are clicked the diferent wellness features buttons? | Type 3 | | Laura Barrero |
 
-What is the approval rate for each card? (Type 4)
-| BQ | Made by | Type | Rationale |
-| :--- | :--- | :--- | :--- |
-| **How can I practice breathing exercises so I can be calm and relax?** | Estefanía Quijano (Kotlin) and Laura Barrero (Flutter) | Type 2 | Answered through the guided breathing view the user interacts with. *(Sprint 2)* |
-| **How frequently is the guided breathing feature used?** | Estefanía Quijano (Kotlin) and Laura Barrero (Flutter) | Type 3 | Answered by recording completed sessions in the backend. *(Sprint 3)* |
-| **Where can I find advices or recommended habits to care for my mental health?** | Estefanía Quijano (Kotlin) | Type 2 | Answered through the flashcards the user browses. *(Sprint 4)* |
-| **Which information cards have the lowest usefulness ratings?** | Estefanía Quijano (Kotlin) | Type 3 | Answered by collecting the ratings users give to each flashcard and aggregating them in the backend, so the team can identify which cards are least useful and improve them. (Sprint 4)* |
 
----
-
-### 5.3 Eventual Connectivity Strategies
+## c. Eventual Connectivity Strategies
 
 | Feature | Strategy | Why |
 | :--- | :--- | :--- |
 | **Breathing sessions (Sprint 3)** | Offline-first with Room. The session is saved locally as pending and uploaded when the connection returns. | A student may need to breathe without internet, and the usage record should not be lost. |
 | **Flashcards (Sprint 4)** | Read-only. Each request tries the backend first and falls back to cache if it fails. | The cards stay available offline and refresh when the connection returns. There are no pending writes, so it is not a full sync strategy. |
 
----
 
-### 5.4 Local Storage Strategies
+## d. Local Storage Strategies
 
 | Strategy | Feature | Why |
 | :--- | :--- | :--- |
@@ -87,17 +83,15 @@ What is the approval rate for each card? (Type 4)
 | **Room** | Panic button | The trusted contact must be available in a crisis without internet. |
 | **SharedPreferences** | Favorite exercise | It is a single small value, so a database would be excessive. |
 
----
 
-### 5.5 Multi-Threading Strategies
+## e. Multi-Threading Strategies
 
 | Strategy | Feature | Why |
 | :--- | :--- | :--- |
 | **Kotlin coroutines** | Breathing | Three concurrent tasks: the one that drives the interface animation, the accelerometer listener, and the one that pauses the session according to movement. None of them can block the main thread. |
 
----
 
-### 5.6 Caching Strategies
+## f. Caching Strategies
 
 | Strategy | Feature | Why |
 | :--- | :--- | :--- |
