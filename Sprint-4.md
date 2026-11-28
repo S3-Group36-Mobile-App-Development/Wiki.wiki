@@ -93,6 +93,56 @@ The tool also tells us that the time that takes to paint the images is reduced:
 
 <img width="1574" height="1226" alt="Captura de pantalla 2026-11-28 011832" src="https://github.com/user-attachments/assets/989e9b8d-0f81-4d7a-8791-280910a0b3fe" />
 
+## Feature Home and Daily Check-in (Kotlin)
+
+### 1. Home images and unused resources
+The Home is the first screen after login and draws six button images. They were PNG files much larger than the size they are shown at, and Android decodes every image into a full-size bitmap in memory. Lint also reported 12 unused resources: five black-and-white copies of the images and seven template colors.
+
+Optimization: we converted the six images to WebP at 512 px (the largest size they need) and removed the unused images and colors. The file names did not change, so the code did not change.
+
+| Image | Before (PNG) | After (WebP) |
+|---|---|---|
+| panic_button | 135.5 KB | 9.2 KB |
+| support_button | 142 KB | 4 KB |
+| games_button | 113.6 KB | 4.1 KB |
+| protocols_button | 106.5 KB | 6.4 KB |
+| flashcards_button | 98 KB | 7.5 KB |
+| breathing_button | 56.9 KB | 3.5 KB |
+
+### 2. Object reuse in Check-in
+Every time Check-in loaded, the repository created new SimpleDateFormat objects to compute today's date and the streak, and decoded the session token with a new JSONObject to get the user id.
+
+Optimization: the three date formatters are created once and reused. Since SimpleDateFormat is not thread-safe, the functions that use them are @Synchronized. The user id is cached together with the token it came from, and is only decoded again if the token changes (another user or logout).
+
+### How we measured it
+Debug build on a physical phone, with the same steps before and after:
+- Lint, "Unused resources".
+- Memory Profiler on the Home after forcing garbage collection.
+- Heap dump, filtering Bitmap (Native Size).
+- Allocation tracking while entering Check-in three times with a logged-in user, filtering SimpleDateFormat and JSONObject.
+- APK Analyzer on the debug APK.
+
+| Measurement | Before | After |
+|---|---|---|
+| Lint unused resources | 12 | 0 |
+| Memory Native / Graphics | 98.6 / 76.5 MB | 81.3 / 54.7 MB |
+| Bitmap native size (heap dump) | 31.3 MB | 10.7 MB |
+| SimpleDateFormat allocations (3 Check-ins) | 15 | 0 |
+| JSONObject allocations (3 Check-ins) | 24 | 8 |
+| APK size | 26.1 MB | 24.9 MB |
+| drawable-nodpi folder | 1.3 MB | 75.6 KB |
+
+**Before**
+
+CAPTURAS_ANTES
+
+**After**
+
+CAPTURAS_DESPUES
+
+### Analysis
+Bitmap memory dropped 66% and the image folder 94%, with no visible change on the Home. This matters most on low-end phones. In Check-in, no new formatters are created when the screen opens. The 8 remaining JSONObject come from other repositories that also read the token (Protocols, Games), which were not part of this change. The cost is a small lock on the date functions, which run only a few times per screen.
+
 ---
 
 # 4. New Views
@@ -134,9 +184,15 @@ The tool also tells us that the time that takes to paint the images is reduced:
 | **Guided breathing exercises** with movement sensor | 2 |Guided breathing screen with timer and pause, resume and finish controls. The accelerometer detects movement and pauses the session; if there is no movement, it continues. | Estefania Quijano |
 | **Breathing exercise catalog** and offline breathing sessions with sync | 3 | Catalog of different exercises served by the backend, available from a local copy. Completed sessions are saved locally and sent to the backend when there is connection. | Estefania Quijano |
 | **Favorite breathing exercise** | 3 | The user's favorite exercise is remembered, saved locally and opens first. | Estefanía Quijano |
-| **Panic button** | 3 | The trusted contact is stored locally and the call goes through the phone's dialer. | Estefania Quijano |
+| **Support network** | 3 | The trusted contact is stored locally and the call goes through the phone's dialer. | Estefania Quijano |
 | **Flashcards** | 4 | Cards with helpful information for the users, fetched from the backend and kept in cache. | Estefania Quijano |
-
+| **Home** | 2 | Main screen with the buttons to every feature of the app. | Leonardo Rueda |
+| **Daily check-in** | 2 | The user chooses how they feel once a day, sees their streak and gets a recommended flashcard. | Leonardo Rueda |
+| **Offline daily check-in** with sync | 3 | Check-ins are saved in Room and sent to the backend when the connection returns. Guests keep everything on the phone. | Leonardo Rueda and Germán Jiménez |
+| **Protocols** | 4 | Psychological first aid protocols from the backend, saved in Room and available offline. Opening a protocol registers a view. | Leonardo Rueda |
+| **Create personalized protocol** | 4 | Users with an account create their own step-by-step protocol. Without connection it is saved as pending and synced later. | Leonardo Rueda |
+| **Panic button** | 4 | One trusted contact saved only on the phone (Room). The big button opens the dialer, so it works without internet. The contact can be added, edited or removed. | Leonardo Rueda |
+| **Flashcard by mood in Check-in** | 4 | Each mood maps to a backend flashcard topic. The card is kept in memory and in Room, so it shows offline. | Leonardo Rueda |
 
 ## b. Business Questions for Sprint 4 (BQs)
 
@@ -147,6 +203,8 @@ The tool also tells us that the time that takes to paint the images is reduced:
 | Which information cards have the lowest usefulness ratings? | Type 3 | Ratings users give to each flashcard and aggregating them in the backend, so the team can identify which cards are least useful and improve them or eliminate them. | Estefanía Quijano |
 | How many times are clicked the diferent wellness features buttons? | Type 3 | Knowing and understanding this number will give the team an idea about which bottons are being more used and which are falling behind with their purpose and therefore be able to make decisions about the placement of them in the home page or if the functionality behind them are truely contributing to the app. | Laura Barrero |
 |Which majors experience the most anxiety and stress during the semester?|Type 4|The profile is where the student registers their major and gives consent to share anonymous data. The backend crosses the check-ins marked as Ansioso or Estresado with the major of each consenting student, grouped by week, and only shows groups of 5 or more students so nobody can be identified. This helps the university plan wellness campaigns for the majors and weeks with the most stress.|Germán Jiménez|
+| How can I respond correctly to attend a psychological emergency? | Type 2 | It is answered inside the app by the Protocols feature: the user opens a step-by-step first aid protocol, even without internet, and can create their own. | Leonardo Rueda |
+| How can I quickly contact someone for help when I'm struggling? | Type 2 | It is answered inside the app by the Panic button: one tap opens the dialer with the trusted contact saved on the phone, so it works without internet. | Leonardo Rueda |
 
 
 ## c. Eventual Connectivity Strategies
@@ -156,6 +214,9 @@ The tool also tells us that the time that takes to paint the images is reduced:
 | **Breathing sessions (Sprint 3)** | Offline-first with Room. The session is saved locally as pending and uploaded when the connection returns. | A student may need to breathe without internet, and the usage record should not be lost. |
 | **Flashcards (Sprint 4)** | Read-only. Each request tries the backend first and falls back to cache if it fails. | The cards stay available offline and refresh when the connection returns. There are no pending writes, so it is not a full sync strategy. |
 |**Profile (Sprint 4, Flutter)**|Offline-first. Edits save on the phone first then are saved in the backend|A student may want to update their profile anywhere, and the change should not be lost.|
+| **Protocols (Sprint 4, Kotlin)** | Offline-first. Shows Room first and refreshes from the backend. A protocol created offline is saved as pending and uploaded when the connection returns. | First aid content must be available in a crisis, and a created protocol should not be lost. |
+| **Panic button (Sprint 4, Kotlin)** | Local only. The contact never leaves the phone and the call uses the dialer. | A call does not need internet, and the contact is private data of a third person. |
+| **Check-in (Sprint 4, Kotlin)** | Pending check-ins are synced when the connection returns. If the server rejects one permanently, it stays on the phone and the user is told. | Avoids retrying forever and is honest with the user. |
 
 
 ## d. Local Storage Strategies
@@ -163,9 +224,12 @@ The tool also tells us that the time that takes to paint the images is reduced:
 | Strategy | Feature | Why |
 | :--- | :--- | :--- |
 | **Room** | Breathing sessions | Sessions survive without connection until they are synced. |
-| **Room** | Panic button | The trusted contact must be available in a crisis without internet. |
-| **SharedPreferences** | Favorite exercise | It is a single small value, so a database would be excessive. | | **SharedPreferences** | Profile | The institutions and programs are save as small JSON documents that are deleted when the user logs out so the data does not get stored in the phone. |
-
+| **Room** | Panic button (Flutter) | The trusted contact must be available in a crisis without internet. |
+| **SharedPreferences** | Favorite exercise | It is a single small value, so a database would be excessive. |
+| **SharedPreferences** | Profile | The institutions and programs are save as small JSON documents that are deleted when the user logs out so the data does not get stored in the phone. |
+| **Room** | Protocols (Kotlin) | List of protocols and pending created ones, with steps stored as JSON through a TypeConverter. |
+| **Room** | Panic button (Kotlin) | A single contact row that is available without internet. |
+| **Room** | Check-in recommended card (Kotlin) | The flashcard of the day is saved with the check-in, so it opens offline. |
 
 
 ## e. Multi-Threading Strategies
@@ -174,6 +238,7 @@ The tool also tells us that the time that takes to paint the images is reduced:
 | :--- | :--- | :--- |
 | **Kotlin coroutines** | Breathing | Three concurrent tasks: the one that drives the interface animation, the accelerometer listener, and the one that pauses the session according to movement. None of them can block the main thread. |
 |Isolates and futures| Profile | They are used do the main trhad keeps drawing the profile while its informations is being load on a list to show the personal data.|
+| **Coroutines with Dispatchers.IO (async / withContext)** | Protocols and Check-in (Kotlin) | Room reads and network calls run in IO threads while the UI keeps showing loading or cached data. The UI updates on the main thread. A Mutex prevents two syncs of pending protocols at the same time. |
 
 ## f. Caching Strategies
 
@@ -181,6 +246,8 @@ The tool also tells us that the time that takes to paint the images is reduced:
 | :--- | :--- | :--- |
 | **Catalog cache** | Breathing (Sprint 3) | The catalog opens without waiting for the network. |
 | **Flashcards cache, network-first** | Flashcards (Sprint 4) | Each call updates from the backend and shows the cache if the update fails, so the user always sees cards. |
+| **LruCache (size 5) + Room** | Protocols (Kotlin) | Recently opened protocols open instantly from memory, then from Room, without waiting for the network. |
+| **LruCache + Room + network** | Check-in flashcard (Kotlin) | Two-level cache: memory first, then today's card in Room, and only then the backend. |
 
 
 
