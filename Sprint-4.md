@@ -134,11 +134,24 @@ Debug build on a physical phone, with the same steps before and after:
 
 **Before**
 
-CAPTURAS_ANTES
+<img width="530" height="492" alt="Captura de pantalla 2026-11-28 023014" src="https://github.com/user-attachments/assets/4035814a-ab9f-4c92-adc9-d41b909ffbb2" />
+<img width="1830" height="575" alt="Captura de pantalla 2026-11-28 024809" src="https://github.com/user-attachments/assets/2279af89-05fd-4132-8c2c-923b74947c22" />
+<img width="1825" height="467" alt="Captura de pantalla 2026-11-28 024926" src="https://github.com/user-attachments/assets/da37bf95-5220-4b13-a2b3-f6292c73d84c" />
+<img width="1827" height="462" alt="Captura de pantalla 2026-11-28 025007" src="https://github.com/user-attachments/assets/cd42e8e1-7ddb-4218-92da-93d9ebeabe26" />
+<img width="1832" height="507" alt="Captura de pantalla 2026-11-28 025510" src="https://github.com/user-attachments/assets/0fba968d-4748-41a9-9fa4-cbde1801bc9a" />
+<img width="1337" height="857" alt="Captura de pantalla 2026-11-28 030233" src="https://github.com/user-attachments/assets/37cc4b7f-4f84-4b9d-b95b-51ff35aaf95b" />
+<img width="1330" height="425" alt="Captura de pantalla 2026-11-28 030345" src="https://github.com/user-attachments/assets/ed0f02a9-7592-4f42-9166-31e714676526" />
+
+
 
 **After**
 
-CAPTURAS_DESPUES
+<img width="1832" height="280" alt="Captura de pantalla 2026-11-28 031701" src="https://github.com/user-attachments/assets/188af9c1-bd86-440a-8822-4304caf9aed1" />
+<img width="1830" height="630" alt="Captura de pantalla 2026-11-28 031736" src="https://github.com/user-attachments/assets/2486535e-f9d1-44d8-9788-9c14740a067b" />
+<img width="1830" height="495" alt="Captura de pantalla 2026-11-28 032046" src="https://github.com/user-attachments/assets/0b46e563-c1bc-4a32-83b2-55eb3e2063d2" />
+<img width="1825" height="470" alt="Captura de pantalla 2026-11-28 032233" src="https://github.com/user-attachments/assets/73b22b53-4dcd-442d-9ecd-6799e0b5ff7b" />
+<img width="1452" height="807" alt="Captura de pantalla 2026-11-28 032344" src="https://github.com/user-attachments/assets/f04e885b-789d-424a-ae28-3ecd953804db" />
+<img width="1157" height="370" alt="Captura de pantalla 2026-11-28 032408" src="https://github.com/user-attachments/assets/18959dc1-9fa8-486b-a0d4-8a6e819d7e66" />
 
 ### Analysis
 Bitmap memory dropped 66% and the image folder 94%, with no visible change on the Home. This matters most on low-end phones. In Check-in, no new formatters are created when the screen opens. The 8 remaining JSONObject come from other repositories that also read the token (Protocols, Games), which were not part of this change. The cost is a small lock on the date functions, which run only a few times per screen.
@@ -285,3 +298,10 @@ With `remember`, Compose keeps the formatted date while `createdAt` stays the sa
 | **LruCache (size 5) + Room** | Protocols (Kotlin) | Recently opened protocols open instantly from memory, then from Room, without waiting for the network. |
 | **LruCache + Room + network** | Check-in flashcard (Kotlin) | Two-level cache: memory first, then today's card in Room, and only then the backend. |
 | **ArrayMap + Mutex + Room** | Profile (Sprint 4, Kotlin) | ArrayMap keeps departments grouped by institution in memory, so we do not read the same list from Room every time. Mutex protects the memory cache, and Room keeps the catalog after restarting the app. |
+
+# 6. Ethics Video
+
+[![Ethics Video Sprint 4](https://img.youtube.com/vi/mA16N9RhHFA/0.jpg)](https://youtu.be/mA16N9RhHFA)
+
+[Watch on YouTube](https://youtu.be/mA16N9RhHFA)
+
