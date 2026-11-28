@@ -235,6 +235,8 @@ With `remember`, Compose keeps the formatted date while `createdAt` stays the sa
 |Which majors experience the most anxiety and stress during the semester?|Type 4|The profile is where the student registers their major and gives consent to share anonymous data. The backend crosses the check-ins marked as Ansioso or Estresado with the major of each consenting student, grouped by week, and only shows groups of 5 or more students so nobody can be identified. This helps the university plan wellness campaigns for the majors and weeks with the most stress.|Germán Jiménez|
 | How can I respond correctly to attend a psychological emergency? | Type 2 | It is answered inside the app by the Protocols feature: the user opens a step-by-step first aid protocol, even without internet, and can create their own. | Leonardo Rueda |
 | How can I quickly contact someone for help when I'm struggling? | Type 2 | It is answered inside the app by the Panic button: one tap opens the dialer with the trusted contact saved on the phone, so it works without internet. | Leonardo Rueda |
+| How can I see my previous Bubble Game sessions and results? | Type 2 | The Bubble Game saves each finished session, so users can open their history and statistics to check their progress, even without internet. | Alejandro Celis |
+| How can I update my profile when I have no internet connection? | Type 2 | The Kotlin profile lets users change their name, institution and major offline. The changes are saved in Room and sent to the backend when the connection returns. | Alejandro Celis |
 
 
 ## c. Eventual Connectivity Strategies
@@ -283,31 +285,3 @@ With `remember`, Compose keeps the formatted date while `createdAt` stays the sa
 | **LruCache (size 5) + Room** | Protocols (Kotlin) | Recently opened protocols open instantly from memory, then from Room, without waiting for the network. |
 | **LruCache + Room + network** | Check-in flashcard (Kotlin) | Two-level cache: memory first, then today's card in Room, and only then the backend. |
 | **ArrayMap + Mutex + Room** | Profile (Sprint 4, Kotlin) | ArrayMap keeps departments grouped by institution in memory, so we do not read the same list from Room every time. Mutex protects the memory cache, and Room keeps the catalog after restarting the app. |
-
-## g. Profile implementation (Sprint 4, Kotlin)
-
-**Contributor:** Alejandro Celis
-
-### What was added
-
-We added a Profile screen and an Edit Profile screen in Jetpack Compose. The Profile screen shows the user's name, email, institution, major, current streak and best streak. Users can edit their name, institution and major. The guest profile uses local guest data and has a button to log in. The design follows the Flutter profile with similar cards, colors and icons.
-
-### How the data works
-
-`ProfileRepository` connects Retrofit and Room. The app downloads the profile from `GET /api/v1/usuarios/me` and stores a copy in Room. Later, the screen reads the local copy first, so it can open without internet. The institution catalog is also saved locally. For editing, the app uses the existing `PATCH /api/v1/usuarios/me` and `PUT /api/v1/usuarios/me/institucion` endpoints.
-
-If the user edits the profile offline, the changes are stored in `pending_profile_changes`. The confirmed profile and pending edits are kept separately. When the connection returns, the app checks the session before sending private requests. It only removes a pending change when the server confirms it. Each record is linked to its account id, so two accounts do not use each other's profile data.
-
-Room uses migrations 8 to 9, 9 to 10 and 10 to 11 for the profile tables and compatibility with the other Kotlin changes. These migrations add the required tables and columns without deleting existing game or check-in data.
-
-### Code
-
-- [ProfileRepository.kt](https://github.com/S3-Group36-Mobile-App-Development/Kotlin/blob/bee4c77a7dbe9a686305b8f2986965a15244d996/app/src/main/java/com/zenmind/kotlin/features/profile/data/ProfileRepository.kt) — local reads, ArrayMap and pending sync.
-- [ProfileViewModel.kt](https://github.com/S3-Group36-Mobile-App-Development/Kotlin/blob/bee4c77a7dbe9a686305b8f2986965a15244d996/app/src/main/java/com/zenmind/kotlin/features/profile/viewmodel/ProfileViewModel.kt) — screen state, form validation and coroutines.
-- [ProfileEntities.kt](https://github.com/S3-Group36-Mobile-App-Development/Kotlin/blob/bee4c77a7dbe9a686305b8f2986965a15244d996/app/src/main/java/com/zenmind/kotlin/features/profile/data/local/ProfileEntities.kt) and [ProfileDao.kt](https://github.com/S3-Group36-Mobile-App-Development/Kotlin/blob/bee4c77a7dbe9a686305b8f2986965a15244d996/app/src/main/java/com/zenmind/kotlin/features/profile/data/local/ProfileDao.kt) — local tables and queries.
-- [AppDatabase.kt](https://github.com/S3-Group36-Mobile-App-Development/Kotlin/blob/bee4c77a7dbe9a686305b8f2986965a15244d996/app/src/main/java/com/zenmind/kotlin/core/database/AppDatabase.kt) — Room migrations.
-- [ProfileScreen.kt](https://github.com/S3-Group36-Mobile-App-Development/Kotlin/blob/bee4c77a7dbe9a686305b8f2986965a15244d996/app/src/main/java/com/zenmind/kotlin/features/profile/view/ProfileScreen.kt) and [EditProfileScreen.kt](https://github.com/S3-Group36-Mobile-App-Development/Kotlin/blob/bee4c77a7dbe9a686305b8f2986965a15244d996/app/src/main/java/com/zenmind/kotlin/features/profile/view/EditProfileScreen.kt) — the new screens.
-
-### Tests
-
-The profile was tested on a real Android phone. We tested editing online and offline, restarting the app without internet, syncing after reconnection, guest mode, account separation and navigation. The Kotlin unit tests passed, and the debug APK built successfully. Instrumented tests compiled, but the latest migration tests could not run because the emulator ran out of memory. We do not report these tests as passed.
