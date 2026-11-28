@@ -1,7 +1,7 @@
 # Sprint 4 Documentation
 
 **Shortcuts for issues and kanban:**  
-[Kanban Flutter Sprint 4](https://github.com/orgs/S3-Group36-Mobile-App-Development/projects/1/views/2)  
+[Kanban Flutter Sprint 4](https://github.com/orgs/S3-Group36-Mobile-App-Development/projects/1/views/3)  
 [Kanban Kotlin Sprint 4](https://github.com/orgs/S3-Group36-Mobile-App-Development/projects/3/views/3)  
 
 ---
@@ -16,15 +16,18 @@ Compared with the original proposal, the final implementation covers the main pi
 ---
 
 ## 4. New Views
-| View | Flutter / Kotlin | BQ |
+| View | Language(s) | Asignee(s) |
 |---|---|---|
-| Flashcard | Laura Barrero and Estefanía Quijano | What is the approval rate for each card? (Type 4) |
-| Panic Buttom | Laura Barrero and Estefanía Quijano | Do not apply | |
-| Protocolos | Simplify interaction during high-stress situations | |
-| Profile | Preserve support-network and panic functionalities | |
+| Flashcard | Flutter and Kotlin | Laura Barrero and Estefanía Quijano |
+| Panic Buttom | Flutter and Kotlin | Marlon Londoño and Estefanía Quijano |
+| Support network | Flutter | Marlon Londoño |
+| Protocols | Kotlin | Leonardo Rueda |
+| Profile | Flutter and Kotlin | Germán Jimenez and Alejandtro Celis |
+
 
 ## 5. Functionalities per teammate
 
+What is the approval rate for each card? (Type 4)
 ### Estefanía Quijano (Kotlin)
 ### 5.1 Features Delivered (Sprints 2, 3 & 4)
 
