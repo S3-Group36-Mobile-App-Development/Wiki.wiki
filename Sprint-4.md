@@ -99,8 +99,8 @@ The tool also tells us that the time that takes to paint the images is reduced:
 | View | Language(s) | Asignee(s) |
 |---|---|---|
 | Flashcard | Flutter and Kotlin | Laura Barrero and Estefanía Quijano |
-| Panic Buttom | Flutter and Kotlin | Marlon Londoño and Estefanía Quijano |
-| Support network | Flutter | Marlon Londoño |
+| Panic Buttom | Flutter and Kotlin | Marlon Londoño and Leonardo Rueda|
+| Support network | Flutter | Marlon Londoño and Estefanía Quijano|
 | Protocols | Kotlin | Leonardo Rueda |
 | Profile | Flutter and Kotlin | Germán Jimenez and Alejandtro Celis |
 
