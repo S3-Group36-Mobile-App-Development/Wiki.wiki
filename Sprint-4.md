@@ -145,6 +145,8 @@ Bitmap memory dropped 66% and the image folder 94%, with no visible change on th
 
 ## Feature Profile (Kotlin)
 
+**Contributor:** Alejandro Celis
+
 In the profile screen, we show when the user joined ZenMind, for example, "November 2026". Before this change, Compose could call `joinedDate(profile.createdAt)` again when the screen recomposed. This function parses the date and creates date formatters even when the date is still the same.
 
 Before:
@@ -176,8 +178,8 @@ With `remember`, Compose keeps the formatted date while `createdAt` stays the sa
 | Panic Buttom | Flutter and Kotlin | Marlon Londoño and Leonardo Rueda|
 | Support network | Flutter | Marlon Londoño and Estefanía Quijano|
 | Protocols | Kotlin | Leonardo Rueda |
-| Profile | Flutter and Kotlin | Germán Jimenez and Kotlin |
-| Edit Profile | Kotlin | Kotlin |
+| Profile | Flutter and Kotlin | Germán Jimenez and Alejandro Celis |
+| Edit Profile | Kotlin | Alejandro Celis |
 
 
 # 5. Descriptions and specifications of implementation
@@ -218,7 +220,7 @@ With `remember`, Compose keeps the formatted date while `createdAt` stays the sa
 | **Create personalized protocol** | 4 | Users with an account create their own step-by-step protocol. Without connection it is saved as pending and synced later. | Leonardo Rueda |
 | **Panic button** | 4 | One trusted contact saved only on the phone (Room). The big button opens the dialer, so it works without internet. The contact can be added, edited or removed. | Leonardo Rueda |
 | **Flashcard by mood in Check-in** | 4 | Each mood maps to a backend flashcard topic. The card is kept in memory and in Room, so it shows offline. | Leonardo Rueda |
-| **Profile and Edit Profile** | 4 | The user can see their name, email, institution, major and streak. They can edit their name, institution and major. The profile works offline using local data, and edits are saved as pending until they can be sent. Guests see their own local information and an option to log in. | Kotlin |
+| **Profile and Edit Profile** | 4 | The user can see their name, email, institution, major and streak. They can edit their name, institution and major. The profile works offline using local data, and edits are saved as pending until they can be sent. Guests see their own local information and an option to log in. | Alejandro Celis |
 
 ## b. Business Questions for Sprint 4 (BQs)
 
@@ -281,6 +283,8 @@ With `remember`, Compose keeps the formatted date while `createdAt` stays the sa
 | **ArrayMap + Mutex + Room** | Profile (Sprint 4, Kotlin) | ArrayMap keeps departments grouped by institution in memory, so we do not read the same list from Room every time. Mutex protects the memory cache, and Room keeps the catalog after restarting the app. |
 
 ## g. Profile implementation (Sprint 4, Kotlin)
+
+**Contributor:** Alejandro Celis
 
 ### What was added
 
