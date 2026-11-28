@@ -97,3 +97,38 @@ Compared with the original proposal, the final implementation covers the main pi
 | :--- | :--- | :--- |
 | **Catalog cache** | Breathing (Sprint 3) | The catalog opens without waiting for the network. |
 | **Flashcards cache, network-first** | Flashcards (Sprint 4) | Each call updates from the backend and shows the cache if the update fails, so the user always sees cards. |
+
+# Micro-Optimizations
+## Feature Flashcards (Kotlin)
+<img width="1920" alt="Captura de pantalla (1329)" src="https://github.com/user-attachments/assets/f70805fa-1d8c-44ba-b61a-fded804629f0" />
+<img width="1920" alt="Captura de pantalla (1331)" src="https://github.com/user-attachments/assets/c570c9fa-1c98-464b-b252-834815d3dde5" />
+
+The flashcards feature shows the list of topics in a LazyColumn. This list is refreshed from the backend every time the screen is opened, and the order or contents of the topics can change between refreshes. Because it is one of the screens a student opens when looking for quick guidance, we wanted to avoid unnecessary work every time the list changes.
+
+In the original implementation, the items were declared without a key:
+<img width="665" alt="Captura de pantalla 2026-11-28 004129" src="https://github.com/user-attachments/assets/167d67ed-5e12-404b-91b1-529b0353cdb6" />
+
+Without a key, Compose identifies each item by its position in the list. If the topics arrive in a different order, every position receives a different topic, so Compose runs the content of each item again even though the topics themselves have not changed.
+
+Optimization
+
+We gave each item a stable identity using the topic's id:
+<img width="501" alt="Captura de pantalla 2026-11-28 011900" src="https://github.com/user-attachments/assets/e4622934-5884-46bb-b3e8-aa1d11eef119" />
+
+With a key, Compose recognizes each item as the same one even when its position changes. It moves the existing item and skips its recomposition, since its tema parameter is unchanged.
+
+How we measured it
+
+We used the Layout Inspector of Android Studio with "Show recomposition counts" enabled, running the debug build on a physical Motorola edge 50. To force a reorder in a controlled way, we added a temporary debug button that reverses the displayed list. For each version we reset the counters, pressed the button once and recorded the counts of every FlashcardListItemCard. The only difference between the two runs is the key parameter. The debug button was removed afterwards.
+
+
+| Version | FlashcardListItemCard recompositions | FlashcardListItemCard skips |
+| :--- | :---: | :---: |
+| Without key | 2 | 0 |
+| With key | 0 | 2 |
+
+Without the key, every visible item was recomposed each time the order changed. With the key, no item was recomposed and all of them were skipped, because Compose only had to reposition them.
+
+Analysis
+
+The change removes work that produced no visible difference: the same topic cards were being drawn again only because they moved. The cost is one lambda parameter and no extra memory or complexity. The id is already unique in our data model, which makes it a safe key. It also prevents state loss in items when the list changes, since each item keeps its identity.
