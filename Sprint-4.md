@@ -134,23 +134,11 @@ Debug build on a physical phone, with the same steps before and after:
 
 **Before**
 
-<img width="530" height="492" alt="Captura de pantalla 2026-11-28 023014" src="https://github.com/user-attachments/assets/cc793891-7768-45bc-ba39-bb6c5de38c79" />
-<img width="1830" height="575" alt="Captura de pantalla 2026-11-28 024809" src="https://github.com/user-attachments/assets/fe9658df-cb4c-4da5-80f7-9bf0e628e3b9" />
-<img width="1825" height="467" alt="Captura de pantalla 2026-11-28 024926" src="https://github.com/user-attachments/assets/1360576c-10cb-4b7c-917f-92a21610dfb6" />
-<img width="1827" height="462" alt="Captura de pantalla 2026-11-28 025007" src="https://github.com/user-attachments/assets/c3c7a262-a798-43e3-b63c-eddfb55ac3fe" />
-<img width="1832" height="507" alt="Captura de pantalla 2026-11-28 025510" src="https://github.com/user-attachments/assets/63431100-88ce-40c9-b6ab-b1e0b83cf03d" />
-<img width="1337" height="857" alt="Captura de pantalla 2026-11-28 030233" src="https://github.com/user-attachments/assets/c3abc8be-d60d-4afb-ba69-9252eab28fb3" />
-<img width="1330" height="425" alt="Captura de pantalla 2026-11-28 030345" src="https://github.com/user-attachments/assets/dc0769b7-c225-4bd4-832c-746aed8832a1" />
+CAPTURAS_ANTES
 
 **After**
 
-<img width="380" height="82" alt="Captura de pantalla 2026-11-28 031345" src="https://github.com/user-attachments/assets/ffb4ad26-91e0-459b-8d04-3e4885273bb8" />
-<img width="1830" height="630" alt="Captura de pantalla 2026-11-28 031736" src="https://github.com/user-attachments/assets/9715fed9-55c7-487d-b5d5-79de6666d3d0" />
-<img width="1830" height="365" alt="Captura de pantalla 2026-11-28 031943" src="https://github.com/user-attachments/assets/e2290aa6-fcb8-4874-8213-18ae8b820e84" />
-<img width="1830" height="495" alt="Captura de pantalla 2026-11-28 032046" src="https://github.com/user-attachments/assets/937ab58f-28bd-42ea-b48e-9f1cb76e91e7" />
-<img width="1825" height="470" alt="Captura de pantalla 2026-11-28 032233" src="https://github.com/user-attachments/assets/47b13f47-1a18-4199-ae0f-da934e85a8e2" />
-<img width="1452" height="807" alt="Captura de pantalla 2026-11-28 032344" src="https://github.com/user-attachments/assets/1972a0d7-35f3-409e-a5f6-25eb9512558c" />
-<img width="1157" height="370" alt="Captura de pantalla 2026-11-28 032408" src="https://github.com/user-attachments/assets/7d20eb7d-6f1b-457f-89c8-9a27a9a2e9c5" />
+CAPTURAS_DESPUES
 
 ### Analysis
 Bitmap memory dropped 66% and the image folder 94%, with no visible change on the Home. This matters most on low-end phones. In Check-in, no new formatters are created when the screen opens. The 8 remaining JSONObject come from other repositories that also read the token (Protocols, Games), which were not part of this change. The cost is a small lock on the date functions, which run only a few times per screen.
@@ -232,6 +220,8 @@ With `remember`, Compose keeps the formatted date while `createdAt` stays the sa
 | **Create personalized protocol** | 4 | Users with an account create their own step-by-step protocol. Without connection it is saved as pending and synced later. | Leonardo Rueda |
 | **Panic button** | 4 | One trusted contact saved only on the phone (Room). The big button opens the dialer, so it works without internet. The contact can be added, edited or removed. | Leonardo Rueda |
 | **Flashcard by mood in Check-in** | 4 | Each mood maps to a backend flashcard topic. The card is kept in memory and in Room, so it shows offline. | Leonardo Rueda |
+| **Log-in and registration** | 2 | Users can log in with an existing account, create a new account, or enter as guests. The app connects to the backend to manage the user session. | Alejandro Celis |
+| **Bubble Game** | 3 | A simple game where users tap bubbles on the screen. The app saves the game results locally, shows the history and statistics, and syncs pending sessions with the backend when the internet returns. | Alejandro Celis |
 | **Profile and Edit Profile** | 4 | The user can see their name, email, institution, major and streak. They can edit their name, institution and major. The profile works offline using local data, and edits are saved as pending until they can be sent. Guests see their own local information and an option to log in. | Alejandro Celis |
 
 ## b. Business Questions for Sprint 4 (BQs)
